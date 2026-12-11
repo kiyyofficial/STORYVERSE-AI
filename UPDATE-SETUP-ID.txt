@@ -1,0 +1,20 @@
+PANDUAN UPDATE STORYVERSE AI
+
+1. Buat repository GitHub publik untuk project ini.
+2. Jalankan GitHub Actions untuk membangun APK.
+3. Buat GitHub Release (contoh tag v1.1.0) dan unggah APK dengan nama STORYVERSE-AI.apk.
+4. Salin version.json.example menjadi version.json dan ubah:
+   - versionCode: angka yang selalu lebih besar setiap rilis.
+   - versionName: versi yang tampil di aplikasi.
+   - changelog: daftar perubahan.
+   - apkUrl: tautan langsung APK pada GitHub Release.
+5. Hosting version.json di URL HTTPS publik.
+6. Buka menu APP UPDATES di APK, tempel URL version.json, lalu tekan SIMPAN URL UPDATE.
+7. Pada versi berikutnya, naikkan versionCode dan versionName, unggah APK baru dengan nama sama, lalu perbarui version.json.
+
+PENTING:
+- applicationId harus tetap id.kiyy.storyverse.
+- APK pembaruan harus ditandatangani dengan signing key yang sama dengan APK sebelumnya.
+- Workflow project saat ini menghasilkan APK debug. Untuk distribusi publik, siapkan signing key release dan simpan sebagai GitHub Actions Secrets.
+- Aplikasi hanya memeriksa versi, membuka tautan unduhan, dan membagikan tautan. Android tetap meminta konfirmasi pengguna untuk memasang APK.
+- Jangan menaruh API key rahasia di dalam APK.
