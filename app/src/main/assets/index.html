@@ -122,6 +122,100 @@ body{background:radial-gradient(ellipse at 78% 0%,#30245b 0,transparent 34%),rad
   object-position: center 28%;
 }
 
+
+
+/* ===== STORYVERSE AI V5.3 — LIQUID GLASS NAVIGATION ===== */
+.nav {
+  position: fixed !important;
+  left: 12px !important;
+  right: 12px !important;
+  bottom: max(12px, env(safe-area-inset-bottom)) !important;
+  z-index: 999 !important;
+  background: linear-gradient(
+    145deg,
+    rgba(37, 30, 65, .82),
+    rgba(13, 13, 28, .76)
+  ) !important;
+  border: 1px solid rgba(205, 184, 255, .22) !important;
+  border-radius: 25px !important;
+  backdrop-filter: blur(30px) saturate(185%) !important;
+  -webkit-backdrop-filter: blur(30px) saturate(185%) !important;
+  box-shadow:
+    0 12px 38px rgba(0, 0, 0, .42),
+    inset 0 1px 1px rgba(255, 255, 255, .20),
+    inset 0 -1px 1px rgba(180, 140, 255, .10) !important;
+  overflow: hidden;
+}
+
+.nav::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    110deg,
+    transparent 10%,
+    rgba(255,255,255,.13) 45%,
+    transparent 75%
+  );
+  transform: translateX(-120%);
+  animation: liquidReflection 7s ease-in-out infinite;
+}
+
+.navin {
+  position: relative;
+  z-index: 1;
+}
+
+.nav button {
+  position: relative;
+  border-radius: 17px !important;
+  transition:
+    transform .28s ease,
+    background .28s ease,
+    box-shadow .28s ease !important;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.nav button:active {
+  transform: scale(.91) !important;
+}
+
+.nav button.active {
+  background: linear-gradient(
+    145deg,
+    rgba(177, 133, 255, .28),
+    rgba(112, 77, 190, .13)
+  ) !important;
+  box-shadow:
+    inset 0 1px 1px rgba(255,255,255,.22),
+    0 0 18px rgba(155, 100, 255, .18) !important;
+}
+
+.nav button.active i {
+  display: inline-block;
+  animation: navIconFloat 2.5s ease-in-out infinite;
+}
+
+@keyframes liquidReflection {
+  0%, 65% { transform: translateX(-120%); }
+  100% { transform: translateX(120%); }
+}
+
+@keyframes navIconFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-3px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav::after,
+  .nav button.active i {
+    animation: none !important;
+  }
+}
+/* ===== END V5.3 LIQUID GLASS ===== */
+
+
 </style></head><body><main class="app">
 <header class="top"><div class="brand"><div class="logo">✧</div><div><b>STORYVERSE AI</b><small>CREATIVE STORY STUDIO</small></div></div><div class="pill">● OFFLINE READY</div></header>
 <section id="updates" class="page"><button class="back" onclick="showPage('home')">← HOME</button>
