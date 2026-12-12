@@ -82,6 +82,14 @@ body{background:radial-gradient(ellipse at 78% 0%,#30245b 0,transparent 34%),rad
 .hero h1{font-size:30px}.panel,.storycard{border-color:#30364b;box-shadow:0 12px 28px #0003}.btn{background:linear-gradient(105deg,#8060d1,#a85bc5)}.control{background:#0b101b;border-color:#343b52}.stylecard.active{border-color:#b79cff;box-shadow:0 0 18px #a78bfa20}.charcard{background:linear-gradient(150deg,#2b2444,#111725 72%);border-color:#45405f}.footer{padding-bottom:5px}
 @media(max-width:380px){.app{padding-left:13px;padding-right:13px}.home-head h1{font-size:31px}.home-orb{width:60px;height:60px;font-size:32px}.feature-banner{height:205px}.feature-copy{width:65%;padding-left:13px}.feature-copy h2{font-size:21px}.art-face{right:25px}.art-coat{right:0}.mini-portrait{height:80px}.nav button{font-size:6px}}
 
+
+/* STORYVERSE AI character artwork */
+.feature-art.kai-art{background:linear-gradient(135deg,#17132b,#292044);overflow:hidden}
+.feature-art.kai-art .character-asset{width:100%;height:100%;object-fit:cover;object-position:center 28%;position:absolute;inset:0;border-radius:inherit}
+.mini-portrait{overflow:hidden;background:#211b39!important;position:relative}
+.mini-portrait img{width:100%;height:100%;object-fit:cover;display:block}
+.character-showcase .mini-character{overflow:hidden}
+
 </style></head><body><main class="app">
 <header class="top"><div class="brand"><div class="logo">✧</div><div><b>STORYVERSE AI</b><small>CREATIVE STORY STUDIO</small></div></div><div class="pill">● OFFLINE READY</div></header>
 <section id="updates" class="page"><button class="back" onclick="showPage('home')">← HOME</button>
@@ -92,7 +100,7 @@ body{background:radial-gradient(ellipse at 78% 0%,#30245b 0,transparent 34%),rad
 <div class="frame-note"><b>CARA UPDATE APK</b><br>1. Tekan Check for Update.<br>2. Jika tersedia, tekan Download APK Terbaru.<br>3. Buka file APK yang diunduh dan ikuti konfirmasi Android.<br>4. Gunakan application ID yang sama dan versionCode lebih tinggi agar pembaruan bisa dipasang di atas versi lama.</div></section>
 <section id="home" class="page active">
 <div class="home-head"><div><div class="eyebrow">✦ YOUR CREATIVE UNIVERSE</div><h1>Bring your<br><span>stories to life.</span></h1><p>Tempat ide berubah menjadi karakter, cerita, dan dunia baru.</p></div><div class="home-orb">✧</div></div>
-<div class="feature-banner"><div class="feature-copy"><span class="feature-tag">FEATURED CHARACTER</span><h2>KAI <em>STORM</em></h2><p>Penjelajah dimensi dengan kekuatan badai ungu.</p><button class="btn feature-btn" onclick="showPage('characters')">EXPLORE CHARACTER <span>↗</span></button></div><div class="feature-art kai-art"><div class="art-aura"></div><div class="art-hair"></div><div class="art-face"><i></i><b></b></div><div class="art-coat"></div><span class="art-spark s1">✦</span><span class="art-spark s2">✧</span></div><div class="feature-index">01 / 06</div></div>
+<div class="feature-banner"><div class="feature-copy"><span class="feature-tag">FEATURED CHARACTER</span><h2>KAI <em>STORM</em></h2><p>Penjelajah dimensi dengan kekuatan badai ungu.</p><button class="btn feature-btn" onclick="showPage('characters')">EXPLORE CHARACTER <span>↗</span></button></div><div class="feature-art kai-art"><img class="character-asset" src="characters/01-KAI-STORM.jpg" alt="Kai Storm"></div><div class="feature-index">01 / 06</div></div>
 <div class="section-row"><div class="section">CREATION STUDIO</div><span class="tiny">CHOOSE YOUR TOOL</span></div><div class="studio-grid">
 <button class="studio-tile story-tool" onclick="showPage('generator')"><span class="tool-icon">✎</span><span class="tool-arrow">↗</span><b>Story Creator</b><small>Bangun kisah original dari idemu.</small></button>
 <button class="studio-tile char-tool" onclick="showPage('characters')"><span class="tool-icon">♙</span><span class="tool-arrow">↗</span><b>Character Creator</b><small>Rancang karakter dengan AI.</small></button>
@@ -100,9 +108,9 @@ body{background:radial-gradient(ellipse at 78% 0%,#30245b 0,transparent 34%),rad
 <button class="studio-tile world-tool" onclick="showPage('world')"><span class="tool-icon">✧</span><span class="tool-arrow">↗</span><b>World Builder</b><small>Ciptakan semesta ceritamu.</small></button>
 </div>
 <div class="section-row"><div class="section">YOUR CHARACTERS</div><button class="text-link" onclick="showPage('characters')">VIEW ALL ↗</button></div><div class="character-showcase">
-<button class="mini-character rin" onclick="showPage('characters')"><span class="mini-portrait"><i></i></span><b>RIN AOI</b><small>THE MYSTIC</small></button>
-<button class="mini-character arga" onclick="showPage('characters')"><span class="mini-portrait"><i></i></span><b>ARGA ZENITH</b><small>THE WANDERER</small></button>
-<button class="mini-character luna" onclick="showPage('characters')"><span class="mini-portrait"><i></i></span><b>LUNA SKY</b><small>THE DREAMER</small></button>
+<button class="mini-character rin" onclick="showPage('characters')"><span class="mini-portrait"><img src="characters/02-RIN-AOI.jpg" alt="Rin Aoi"></span><b>RIN AOI</b><small>THE MYSTIC</small></button>
+<button class="mini-character arga" onclick="showPage('characters')"><span class="mini-portrait"><img src="characters/03-ARGA-ZENITH.jpg" alt="Arga Zenith"></span><b>ARGA ZENITH</b><small>THE WANDERER</small></button>
+<button class="mini-character luna" onclick="showPage('characters')"><span class="mini-portrait"><img src="characters/04-LUNA-SKY.jpg" alt="Luna Sky"></span><b>LUNA SKY</b><small>THE DREAMER</small></button>
 </div>
 <div class="section-row"><div class="section">YOUR CREATIVE RECORD</div><span class="tiny">LOCAL LIBRARY</span></div><div class="panel record-panel"><div class="stats"><div class="stat"><strong id="storyCount">0</strong><small>STORIES</small></div><div class="stat"><strong id="charCount">0</strong><small>CHARACTERS</small></div><div class="stat"><strong id="worldCount">0</strong><small>WORLDS</small></div></div><div class="progress"><span id="progressBar"></span></div><p class="tiny" style="margin:10px 0 0">Karyamu tersimpan langsung di perangkat ini.</p><button class="text-link" onclick="showPage('library')">OPEN MY LIBRARY ↗</button></div>
 <div class="home-shortcuts"><button onclick="showPage('updates')">↻ &nbsp; App Updates</button><button onclick="showPage('world')">✧ &nbsp; Explore Worlds</button></div>
