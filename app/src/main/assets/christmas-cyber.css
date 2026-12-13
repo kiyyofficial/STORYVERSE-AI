@@ -21,3 +21,168 @@ html,body{background-color:var(--x-bg)!important}body{background-image:radial-gr
 #sv-newyear-overlay{position:fixed;inset:0;z-index:10001;display:none;align-items:center;justify-content:center;text-align:center;padding:25px;background:radial-gradient(circle,#162a46ed,#050914f5 75%);color:white}#sv-newyear-overlay.show{display:flex;animation:svFadeIn .8s ease both}.sv-newyear-box{max-width:420px}.sv-newyear-box h2{font-size:clamp(32px,9vw,48px);line-height:1.05;color:#ffe6a1;text-shadow:0 0 25px #d6ae58aa;margin:10px 0}.sv-newyear-box p{font-size:12px;color:#d8e7f5;line-height:1.7}.sv-fireworks{font-size:48px;letter-spacing:8px;animation:svFirePulse 1s infinite alternate}@keyframes svFadeIn{from{opacity:0}to{opacity:1}}@keyframes svFirePulse{to{transform:scale(1.12);filter:drop-shadow(0 0 16px #ffd36c)}}
 @media(min-width:520px){.sv-char-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.sv-char-card img{height:190px}}@media(max-width:370px){.sv-char-card img{height:145px}.sv-clock{font-size:26px}}
 @media(prefers-reduced-motion:reduce){.sv-flake{animation:none!important}}
+
+/* === CHRISTMAS CYBER 2027: LIBRARY & APP UPDATES === */
+#library,
+#updates {
+  position: relative;
+  isolation: isolate;
+}
+
+#library .hero,
+#updates .hero {
+  padding: 22px 18px;
+  margin-bottom: 16px;
+  border: 1px solid #d6ae5866;
+  border-radius: 19px;
+  background:
+    radial-gradient(ellipse at 100% 0%, #087b6540, transparent 55%),
+    linear-gradient(130deg, #351727, #142238 62%, #102b2b);
+  box-shadow: 0 12px 28px #0007, inset 0 1px #ffffff12;
+}
+
+#library .hero h1,
+#updates .hero h1 {
+  color: #fff1d0;
+  letter-spacing: 1px;
+  text-shadow: 0 0 18px #d6ae5833;
+}
+
+#library .hero p,
+#updates .hero p {
+  color: #b9c9d8;
+  line-height: 1.7;
+}
+
+#library .eyebrow,
+#updates .eyebrow {
+  color: #e6c779;
+  letter-spacing: 2px;
+  font-weight: 900;
+}
+
+#library .section {
+  margin: 20px 2px 10px;
+  padding-left: 10px;
+  border-left: 3px solid #d6ae58;
+  color: #f2d994;
+  font-weight: 900;
+  letter-spacing: 1.5px;
+}
+
+#library .listitem,
+#updates .panel,
+#updates .update-hero,
+#updates .frame-note {
+  border: 1px solid #455b6b;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #17283a, #0a1421);
+  box-shadow: 0 9px 22px #0005;
+}
+
+#library .listitem {
+  padding: 14px;
+  margin-bottom: 10px;
+}
+
+#library .listitem > b {
+  color: #fff0cb;
+  font-size: 14px;
+}
+
+#library .listitem p {
+  color: #a9bdce;
+  line-height: 1.6;
+}
+
+#library .listitem .row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+#library .listitem .row button {
+  flex: 1;
+  min-width: 95px;
+}
+
+#library .empty {
+  padding: 18px;
+  border: 1px dashed #526a79;
+  border-radius: 14px;
+  background: #0a1724aa;
+  color: #b9c9d8;
+  text-align: center;
+}
+
+#updates .update-hero {
+  padding: 17px;
+  margin-bottom: 13px;
+  border-color: #d6ae5877;
+  background:
+    radial-gradient(circle at 100% 0%, #087b6544, transparent 55%),
+    linear-gradient(135deg, #351727, #12283a);
+}
+
+#updates .version-tag {
+  color: #f1d58e;
+  letter-spacing: 1.5px;
+  font-size: 9px;
+  font-weight: 900;
+}
+
+#updates .update-hero h2 {
+  color: #fff0c9;
+}
+
+#updates .panel {
+  padding: 15px;
+  margin-bottom: 12px;
+}
+
+#updates .panelhead {
+  color: #f1d58e;
+}
+
+#updates .update-status {
+  color: #c5d5e3;
+  line-height: 1.7;
+}
+
+#updates .meta,
+#updates .tiny {
+  color: #a9bdce;
+}
+
+#updates label {
+  color: #e9d49d;
+}
+
+#updates .frame-note {
+  padding: 15px;
+  color: #c3d4e2;
+  line-height: 1.8;
+}
+
+#updates .frame-note b {
+  color: #f1d58e;
+}
+
+#library .back,
+#updates .back {
+  border-color: #b58d4d;
+  color: #f3d995;
+}
+
+@media (max-width: 370px) {
+  #library .hero,
+  #updates .hero {
+    padding: 17px 14px;
+  }
+
+  #library .listitem {
+    padding: 11px;
+  }
+}
+/* === END LIBRARY & APP UPDATES THEME === */
