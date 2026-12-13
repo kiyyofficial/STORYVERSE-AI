@@ -25,6 +25,7 @@ class MainActivity : Activity() {
         val web = WebView(this)
         web.setBackgroundColor(Color.rgb(9, 10, 17))
         web.settings.javaScriptEnabled = true
+        web.settings.mediaPlaybackRequiresUserGesture = false
         web.settings.domStorageEnabled = true
         web.settings.allowFileAccess = true
         web.settings.allowContentAccess = false
