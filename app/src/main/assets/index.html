@@ -377,22 +377,88 @@ html{background:var(--sv-bg)}body{background:radial-gradient(ellipse at 7% 8%,#4
 <div class="panel"><div class="panelhead"><b>STATUS PEMBARUAN</b><span class="tiny" id="updateChecked">BELUM DIPERIKSA</span></div><div id="updateStatus" class="update-status">Atur alamat manifest update satu kali. Setelah itu aplikasi dapat memeriksa versi baru saat kamu membuka menu ini.</div><div id="updateDetails" style="display:none;margin-top:12px"><div class="meta">VERSI TERBARU</div><div id="latestVersion" class="storytitle">—</div><p id="updateNotes" class="storytext"></p><button class="btn full" onclick="downloadLatestApk()">UNDUH APK TERBARU</button><button class="btn secondary full" style="margin-top:8px" onclick="shareLatestApk()">BAGIKAN TAUTAN APK</button></div></div>
 <div class="panel"><div class="panelhead"><b>PENGATURAN UPDATE</b><span class="tiny">CUKUP SET SEKALI</span></div><div class="field"><label>URL UPDATE MANIFEST (JSON)</label><input id="manifestUrl" class="control" inputmode="url" placeholder="https://domain-kamu.com/storyverse/version.json"></div><button class="btn secondary full" onclick="saveUpdateConfig()">SIMPAN URL UPDATE</button><p class="tiny" style="line-height:1.7;margin-top:12px">File JSON berisi versionCode, versionName, changelog, dan apkUrl. Simpan file ini di hosting HTTPS publik.</p></div>
 <div class="frame-note"><b>✦ CARA MEMPERBARUI APK</b><br>1. Tekan tombol Periksa Pembaruan.<br>2. Jika pembaruan tersedia, tekan Unduh APK Terbaru.<br>3. Buka file APK yang sudah diunduh, lalu ikuti petunjuk Android.<br>4. Gunakan application ID yang sama dan versionCode lebih tinggi agar versi baru dapat dipasang sebagai pembaruan.</div></section>
-<section id="home" class="page active home-v7">
-<div class="v7-topbar"><div class="v7-brand"><div class="v7-mark">S</div><div><b>STORYVERSE <em>AI</em></b><small>BERMIMPI • BERKREASI • MENGINSPIRASI</small></div></div><div class="v7-actions"><button aria-label="Pembaruan" onclick="showPage('updates')">♧<i></i></button><button aria-label="Pengaturan" onclick="showPage('updates')">⚙</button></div></div>
-<div class="v7-welcome"><div class="v7-welcome-copy"><span class="v7-crown">♛</span><b>Halo, Creator! 👋</b><p>Selamat datang kembali di Storyverse AI</p><span class="v7-premium-tag">✦ ANGGOTA KREATOR</span></div><div class="v7-welcome-art"><img src="characters/01-KAI-STORM.jpg" alt="Kai Storm"></div><span class="v7-welcome-arrow">›</span></div>
-<div class="v7-system"><span class="v7-check">✓</span><div><b>Sistem Berjalan Normal</b><small>Semua fitur siap digunakan</small></div><span class="v7-bars">▂▄▆█</span></div>
-<div class="v7-section-head"><b>✦ Menu Utama</b><button onclick="showPage('generator')">Lihat Semua&nbsp; →</button></div>
-<div class="v7-menu-grid">
-<button class="v7-menu-card v7-purple" onclick="showPage('characters')"><span>♟</span><b>Kartu<br>Karakter</b></button>
-<button class="v7-menu-card v7-blue" onclick="showPage('generator')"><span>▤</span><b>Pembuat<br>Cerita</b></button>
-<button class="v7-menu-card v7-pink" onclick="showPage('video');refreshVideoOptions()"><span>▣</span><b>Studio<br>Video</b></button>
-<button class="v7-menu-card v7-green" onclick="showPage('world')"><span>⬡</span><b>Pembuat<br>Dunia</b></button>
-<button class="v7-menu-card v7-gold" onclick="showPage('library')"><span>▣</span><b>Perpustakaan</b></button>
-<button class="v7-menu-card v7-violet" onclick="showPage('updates')"><span>⟳</span><b>Pembaruan</b></button>
+<section id="home" class="page active home-v7 sv-home">
+<div class="sv-home-topbar">
+  <div class="v7-brand"><div class="v7-mark">S</div><div><b>STORYVERSE <em>AI</em></b><small>CHRISTMAS CYBER • 2027</small></div></div>
+  <div class="v7-actions"><button aria-label="Pembaruan" onclick="showPage('updates')">♧<i></i></button><button aria-label="Pengaturan" onclick="showPage('updates')">⚙</button></div>
 </div>
-<div class="v7-premium-banner"><div><span>♛ PENGALAMAN EKSKLUSIF</span><b>Upgrade ke<br><em>Versi Premium</em></b><small>Nikmati pengalaman kreasi lebih maksimal.</small><button onclick="toast('Fitur Premium segera hadir')">JELAJAHI PREMIUM&nbsp; ↗</button></div><div class="v7-premium-art">👑</div></div>
-<div class="v7-info"><div class="v7-info-copy"><b>ⓘ &nbsp;Informasi Aplikasi</b><p>Versi Aplikasi <strong>V7.1.0</strong></p><p>ID Paket <strong>id.kiyy.storyverse</strong></p><p>Pengembang <strong>Kiyy ID</strong></p><p>Status <strong class="v7-online">● Online</strong></p></div><div class="v7-bot">🤖</div><button onclick="showPage('updates')">Detail&nbsp; →</button></div>
-<div class="v7-record"><div class="v7-section-head"><b>Riwayat Kreativitas</b><button onclick="showPage('library')">Buka Perpustakaan →</button></div><div class="stats"><div class="stat"><strong id="storyCount">0</strong><small>CERITA</small></div><div class="stat"><strong id="charCount">0</strong><small>KARAKTER</small></div><div class="stat"><strong id="worldCount">0</strong><small>DUNIA</small></div></div><div class="progress" style="display:none"><span id="progressBar"></span></div></div>
+
+<div class="v7-welcome sv-hero-banner">
+  <div class="v7-welcome-copy">
+    <span class="v7-crown">❄</span>
+    <div class="sv-hero-kicker">WELCOME TO YOUR UNIVERSE</div>
+    <b>Bangun Semestamu.</b>
+    <p>Ciptakan karakter, tulis kisah, dan hidupkan imajinasimu dalam satu dunia.</p>
+    <span class="v7-premium-tag">✦ CHRISTMAS CYBER 2027</span>
+  </div>
+  <div class="v7-welcome-art"><img src="christmas/characters/eternal-snow-queen.webp" alt="Eternal Snow Queen"></div>
+  <span class="v7-welcome-arrow">✦</span>
+</div>
+
+<div class="v7-system">
+  <span class="v7-check">✓</span>
+  <div><b>Sistem Berjalan Normal</b><small>Studio kreatif siap digunakan</small></div>
+  <span class="v7-bars">▂▄▆█</span>
+</div>
+
+<div class="sv-home-section">
+  <div class="sv-section-title">
+    <div><small>CREATIVE WORKSPACE</small><b>Jelajahi Studio</b></div>
+    <span>06 FITUR</span>
+  </div>
+  <div class="v7-menu-grid sv-feature-grid">
+    <button class="v7-menu-card v7-purple" onclick="showPage('characters')"><span>♟</span><b>Studio Karakter</b><small>Rancang tokoh original</small></button>
+    <button class="v7-menu-card v7-blue" onclick="showPage('generator')"><span>✧</span><b>Generator Cerita</b><small>Ubah ide jadi kisah</small></button>
+    <button class="v7-menu-card v7-pink" onclick="showPage('video');refreshVideoOptions()"><span>▣</span><b>Studio Video</b><small>Susun adegan sinematik</small></button>
+    <button class="v7-menu-card v7-green" onclick="showPage('world')"><span>⬡</span><b>Pembangun Dunia</b><small>Ciptakan semesta baru</small></button>
+    <button class="v7-menu-card v7-gold" onclick="showPage('library')"><span>▤</span><b>Perpustakaan</b><small>Simpan semua karyamu</small></button>
+    <button class="v7-menu-card v7-violet" onclick="showPage('updates')"><span>⟳</span><b>Pembaruan</b><small>Info versi aplikasi</small></button>
+  </div>
+</div>
+
+<div class="sv-character-feature">
+  <div class="sv-section-title">
+    <div><small>SEASONAL COLLECTION</small><b>Karakter Pilihan</b></div>
+    <button onclick="showPage('characters')">LIHAT 10 KARAKTER ↗</button>
+  </div>
+  <div class="sv-feature-characters">
+    <button onclick="showPage('characters')" class="sv-feature-character">
+      <img src="christmas/characters/christmas-crimson-empress.webp" alt="Christmas Crimson Empress">
+      <span><b>Crimson Empress</b><small>FIRE • ROYAL</small></span>
+    </button>
+    <button onclick="showPage('characters')" class="sv-feature-character">
+      <img src="christmas/characters/frost-prince.webp" alt="Frost Prince">
+      <span><b>Frost Prince</b><small>ICE • CYBER</small></span>
+    </button>
+    <button onclick="showPage('characters')" class="sv-feature-character">
+      <img src="christmas/characters/aurora-witch.webp" alt="Aurora Witch">
+      <span><b>Aurora Witch</b><small>MAGIC • WINTER</small></span>
+    </button>
+  </div>
+</div>
+
+<div class="v7-premium-banner sv-premium-panel">
+  <div>
+    <span>♛ PENGALAMAN EKSKLUSIF</span>
+    <b>Masuki<br><em>Mode Kreator</em></b>
+    <small>Semua ide besar dimulai dari satu langkah.</small>
+    <button onclick="showPage('generator')">MULAI BERKREASI&nbsp; ↗</button>
+  </div>
+  <div class="v7-premium-art">✦</div>
+</div>
+
+<div class="sv-home-bottom">
+  <div class="sv-section-title"><div><small>YOUR CREATIVE JOURNEY</small><b>Statistik Kreativitas</b></div></div>
+  <div class="stats">
+    <div class="stat"><strong id="storyCount">0</strong><small>CERITA</small></div>
+    <div class="stat"><strong id="charCount">0</strong><small>KARAKTER</small></div>
+    <div class="stat"><strong id="worldCount">0</strong><small>DUNIA</small></div>
+  </div>
+  <div class="sv-app-info">
+    <span>STORYVERSE AI <b>V7.1.0</b></span>
+    <span>● SEMESTA SIAP DIJELAJAHI</span>
+  </div>
+</div>
 <div class="footer">STORYVERSE AI • CERITAMU, SEMESTAMU</div>
 </section>
 <section id="generator" class="page"><button class="back" onclick="showPage('home')">← BERANDA</button><div class="hero"><div class="eyebrow">✦ MESIN KREATIF / 01</div><h1>PEMBUAT <span>CERITA</span></h1><p>Isi detail sederhana. Mesin cerita lokal akan menyusun draft original untukmu.</p></div>
