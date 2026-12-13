@@ -397,6 +397,43 @@ html{background:var(--sv-bg)}body{background:radial-gradient(ellipse at 7% 8%,#4
 <section id="generator" class="page"><button class="back" onclick="showPage('home')">← HOME</button><div class="hero"><div class="eyebrow">CREATIVE ENGINE / 01</div><h1>STORY <span>GENERATOR</span></h1><p>Isi detail sederhana. Mesin cerita lokal akan menyusun draft original untukmu.</p></div>
 <div class="panel"><div class="field"><label>JUDUL CERITA</label><input id="storyTitle" class="control" placeholder="Contoh: Kota di Balik Kabut"></div><div class="field"><label>GENRE</label><div class="chiprow" id="genres"><button class="chip active" data-v="Fantasi">Fantasi</button><button class="chip" data-v="Horor misteri">Horor misteri</button><button class="chip" data-v="Petualangan">Petualangan</button><button class="chip" data-v="Sci-fi">Sci-fi</button><button class="chip" data-v="Komedi absurd">Komedi absurd</button><button class="chip" data-v="Drama">Drama</button></div></div><div class="field"><label>KARAKTER UTAMA</label><input id="heroName" class="control" placeholder="Nama tokoh utama" value="Arka"></div><div class="field"><label>IDE / PREMIS CERITA</label><textarea id="premise" class="control" placeholder="Ceritakan ide singkatmu...">Seorang remaja menemukan peta yang berubah setiap tengah malam.</textarea></div><div class="row"><div class="field"><label>GAYA CERITA</label><select id="tone" class="control"><option>Sinema dan imersif</option><option>Absurd dan lucu</option><option>Gelap dan misterius</option><option>Hangat dan emosional</option><option>Epik dan heroik</option></select></div><div class="field"><label>PANJANG DRAFT</label><select id="length" class="control"><option value="short">Pendek</option><option value="medium" selected>Sedang</option><option value="long">Panjang</option></select></div></div><button class="btn full" onclick="generateStory()">✦ GENERATE STORY</button></div><div id="generated"></div></section>
 <section id="characters" class="page"><button class="back" onclick="showPage('home')">← HOME</button><div class="hero"><div class="eyebrow">CHARACTER DESIGN / 03</div><h1>CHARACTER <span>CARDS</span></h1><p>Buat karakter dari prompt, pilih desain favorit seperti memilih kartu koleksi, lalu gunakan karakter itu di adegan video.</p></div>
+<div id="officialCharacterGallery">
+<div class="panelhead"><b>✦ KARAKTER RESMI STORYVERSE</b><span class="tiny">6 COLLECTIONS</span></div>
+<div class="reference-intro"><b>Character Collection</b><br>Pilih salah satu artwork untuk mengisi nama dan prompt awal di Character Creator. Kamu tetap bisa mengubah semuanya sebelum menekan Generate.</div>
+<div class="reference-character-grid">
+<button class="reference-character" type="button"
+onclick="document.getElementById('charName').value='Kai Storm';document.getElementById('charPromptInput').value='Buat karakter original bernama Kai Storm. Kembangkan desain karakter yang cocok untuk semesta STORYVERSE AI.';document.getElementById('charPromptInput').focus();toast('Kai Storm dipilih')">
+<img src="characters/01-KAI-STORM.jpg" alt="Kai Storm" loading="lazy">
+<span class="ref-copy"><b>Kai Storm</b><small>Karakter resmi STORYVERSE AI</small><span class="ref-color">PILIH KARAKTER ↗</span></span>
+</button>
+<button class="reference-character" type="button"
+onclick="document.getElementById('charName').value='Rin Aoi';document.getElementById('charPromptInput').value='Buat karakter original bernama Rin Aoi. Kembangkan desain karakter yang cocok untuk semesta STORYVERSE AI.';document.getElementById('charPromptInput').focus();toast('Rin Aoi dipilih')">
+<img src="characters/02-RIN-AOI.jpg" alt="Rin Aoi" loading="lazy">
+<span class="ref-copy"><b>Rin Aoi</b><small>Karakter resmi STORYVERSE AI</small><span class="ref-color">PILIH KARAKTER ↗</span></span>
+</button>
+<button class="reference-character" type="button"
+onclick="document.getElementById('charName').value='Arga Zenith';document.getElementById('charPromptInput').value='Buat karakter original bernama Arga Zenith. Kembangkan desain karakter yang cocok untuk semesta STORYVERSE AI.';document.getElementById('charPromptInput').focus();toast('Arga Zenith dipilih')">
+<img src="characters/03-ARGA-ZENITH.jpg" alt="Arga Zenith" loading="lazy">
+<span class="ref-copy"><b>Arga Zenith</b><small>Karakter resmi STORYVERSE AI</small><span class="ref-color">PILIH KARAKTER ↗</span></span>
+</button>
+<button class="reference-character" type="button"
+onclick="document.getElementById('charName').value='Luna Sky';document.getElementById('charPromptInput').value='Buat karakter original bernama Luna Sky. Kembangkan desain karakter yang cocok untuk semesta STORYVERSE AI.';document.getElementById('charPromptInput').focus();toast('Luna Sky dipilih')">
+<img src="characters/04-LUNA-SKY.jpg" alt="Luna Sky" loading="lazy">
+<span class="ref-copy"><b>Luna Sky</b><small>Karakter resmi STORYVERSE AI</small><span class="ref-color">PILIH KARAKTER ↗</span></span>
+</button>
+<button class="reference-character" type="button"
+onclick="document.getElementById('charName').value='Mira Nova';document.getElementById('charPromptInput').value='Buat karakter original bernama Mira Nova. Kembangkan desain karakter yang cocok untuk semesta STORYVERSE AI.';document.getElementById('charPromptInput').focus();toast('Mira Nova dipilih')">
+<img src="characters/05-MIRA-NOVA.jpg" alt="Mira Nova" loading="lazy">
+<span class="ref-copy"><b>Mira Nova</b><small>Karakter resmi STORYVERSE AI</small><span class="ref-color">PILIH KARAKTER ↗</span></span>
+</button>
+<button class="reference-character" type="button"
+onclick="document.getElementById('charName').value='Nexi';document.getElementById('charPromptInput').value='Buat karakter original bernama Nexi. Kembangkan desain karakter yang cocok untuk semesta STORYVERSE AI.';document.getElementById('charPromptInput').focus();toast('Nexi dipilih')">
+<img src="characters/06-NEXI.jpg" alt="Nexi" loading="lazy">
+<span class="ref-copy"><b>Nexi</b><small>Karakter resmi STORYVERSE AI</small><span class="ref-color">PILIH KARAKTER ↗</span></span>
+</button>
+</div>
+</div>
+
 <div class="panel"><div class="panelhead"><b>1 / PILIH STYLE KARAKTER</b><span class="tiny">4 VISUAL STYLES</span></div>
 <div class="stylecards">
 <button class="stylecard active" data-style="2d" onclick="setCharacterStyle('2d')"><div class="styleicon">🧩</div><strong>2D FLAT</strong><small>Kartun sederhana, warna tegas, bentuk mudah dikenali.</small></button>
