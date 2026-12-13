@@ -353,7 +353,8 @@ html{background:var(--sv-bg)}body{background:radial-gradient(ellipse at 7% 8%,#4
 
 .app > .top{display:none!important}
 
-</style></head><body>
+</style><link rel="stylesheet" href="christmas-cyber.css">
+</head><body>
 <!-- STORYVERSE INTRO SCREEN V1 -->
 <div id="intro-screen">
   <video id="intro-video" autoplay muted playsinline preload="auto"
@@ -591,4 +592,5 @@ function downloadLatestApk(){if(!updateManifest?.apkUrl){toast('Tautan APK belum
 function shareLatestApk(){if(!updateManifest?.apkUrl){toast('Periksa update terlebih dahulu');return}const link=updateManifest.apkUrl;if(window.Android)Android.shareText('Download STORYVERSE AI versi '+(updateManifest.versionName||'terbaru')+': '+link);else if(navigator.share)navigator.share({title:'STORYVERSE AI APK Terbaru',text:'Download APK terbaru:',url:link}).catch(()=>{});else if(navigator.clipboard)navigator.clipboard.writeText(link).then(()=>toast('Tautan APK disalin'))}
 
 loadUpdateConfig();renderCharacterDeck();refreshVideoOptions();updateStats();
-</script></body></html>
+</script><script src="christmas-cyber.js"></script>
+</body></html>
