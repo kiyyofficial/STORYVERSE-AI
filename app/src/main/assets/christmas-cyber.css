@@ -186,3 +186,225 @@ html,body{background-color:var(--x-bg)!important}body{background-image:radial-gr
   }
 }
 /* === END LIBRARY & APP UPDATES THEME === */
+
+
+/* === CHRISTMAS CYBER 2027: ALL FEATURE PAGES === */
+
+/* Sembunyikan koleksi karakter lama; koleksi baru berisi 10 karakter. */
+#officialCharacterGallery {
+    display: none !important;
+}
+
+/* Hero seluruh halaman fitur */
+#generator .hero,
+#characters .hero,
+#video .hero,
+#world .hero,
+#reader .hero {
+    position: relative;
+    overflow: hidden;
+    padding: 22px 18px;
+    margin-bottom: 16px;
+    border: 1px solid #d6ae5877;
+    border-radius: 19px;
+    background:
+        radial-gradient(ellipse at 100% 0%, #087b6540, transparent 55%),
+        linear-gradient(130deg, #351727, #142238 62%, #102b2b);
+    box-shadow: 0 12px 28px #0007, inset 0 1px #ffffff12;
+}
+
+#generator .hero h1,
+#characters .hero h1,
+#video .hero h1,
+#world .hero h1,
+#reader .hero h1 {
+    color: #fff1d0;
+    letter-spacing: 1px;
+    text-shadow: 0 0 18px #d6ae5833;
+}
+
+#generator .hero p,
+#characters .hero p,
+#video .hero p,
+#world .hero p,
+#reader .hero p {
+    color: #b9c9d8;
+    line-height: 1.7;
+}
+
+/* Panel, kartu, rekomendasi dan area hasil */
+#generator .panel,
+#characters .panel,
+#video .panel,
+#world .panel,
+#reader .panel,
+#generator .recommend,
+#characters .recommend,
+#video .recommend,
+#world .recommend,
+#reader .recommend,
+#video .frame-note {
+    border: 1px solid #455b6b;
+    border-radius: 16px;
+    background: linear-gradient(145deg, #17283a, #0a1421);
+    box-shadow: 0 9px 22px #0005;
+}
+
+#generator .panel,
+#characters .panel,
+#video .panel,
+#world .panel,
+#reader .panel {
+    padding: 15px;
+    margin-bottom: 13px;
+}
+
+#generator .panelhead,
+#characters .panelhead,
+#video .panelhead,
+#world .panelhead,
+#reader .panelhead {
+    color: #f1d58e;
+}
+
+#generator label,
+#characters label,
+#video label,
+#world label,
+#reader label {
+    color: #e9d49d;
+}
+
+#generator .tiny,
+#characters .tiny,
+#video .tiny,
+#world .tiny,
+#reader .tiny {
+    color: #a9bdce;
+}
+
+/* Form dan pilihan */
+#generator input,
+#generator textarea,
+#generator select,
+#characters input,
+#characters textarea,
+#characters select,
+#video input,
+#video textarea,
+#video select,
+#world input,
+#world textarea,
+#world select {
+    color: #f1f6ff;
+    background: #091421;
+    border-color: #344c5c;
+}
+
+#generator input:focus,
+#generator textarea:focus,
+#generator select:focus,
+#characters input:focus,
+#characters textarea:focus,
+#characters select:focus,
+#video input:focus,
+#video textarea:focus,
+#video select:focus,
+#world input:focus,
+#world textarea:focus,
+#world select:focus {
+    border-color: #54cfff;
+    box-shadow: 0 0 0 3px #54cfff1b;
+    outline: none;
+}
+
+#generator .chiprow button,
+#characters .stylecard {
+    color: #dce9f5;
+    border-color: #40566b;
+    background: linear-gradient(145deg, #17283a, #0a1421);
+}
+
+#generator .chiprow button.active,
+#characters .stylecard.active {
+    color: #ffe6a1;
+    border-color: #d6ae58;
+    background: linear-gradient(135deg, #542039, #142c37);
+    box-shadow: 0 0 16px #d6ae5822;
+}
+
+/* Tombol kembali dan tombol aksi */
+#generator .back,
+#characters .back,
+#video .back,
+#world .back,
+#reader .back {
+    color: #f3d995;
+    border-color: #b58d4d;
+    background: #111d2b;
+}
+
+#generator .btn,
+#characters .btn,
+#video .btn,
+#world .btn,
+#reader .btn {
+    color: #fff7e5;
+    border: 1px solid #d6ae5877;
+    background: linear-gradient(105deg, #8d1736, #a66a35 55%, #087b65);
+    box-shadow: 0 8px 22px #8d173644;
+}
+
+#generator .btn.secondary,
+#characters .btn.secondary,
+#video .btn.secondary,
+#world .btn.secondary,
+#reader .btn.secondary {
+    background: linear-gradient(130deg, #14283b, #142333);
+    border-color: #426078;
+}
+
+/* Area hasil dan konten cerita */
+#generator .empty,
+#characters .empty,
+#video .empty,
+#world .empty,
+#reader .empty,
+#characters .promptout {
+    color: #b9c9d8;
+    border-color: #40566b;
+    background: #0a1724;
+}
+
+#video .frame-note,
+#world .frame-note {
+    padding: 15px;
+    color: #c3d4e2;
+    line-height: 1.8;
+}
+
+#video .frame-note b,
+#world .frame-note b {
+    color: #f1d58e;
+}
+
+/* Penyesuaian layar kecil */
+@media (max-width: 370px) {
+    #generator .hero,
+    #characters .hero,
+    #video .hero,
+    #world .hero,
+    #reader .hero {
+        padding: 17px 14px;
+    }
+
+    #generator .panel,
+    #characters .panel,
+    #video .panel,
+    #world .panel,
+    #reader .panel {
+        padding: 11px;
+    }
+}
+
+/* === END CHRISTMAS CYBER 2027: ALL FEATURE PAGES === */
