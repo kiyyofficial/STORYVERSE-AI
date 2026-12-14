@@ -24,6 +24,145 @@ function addCharacterWall(){const home=document.getElementById('home');if(home){
 function clock(){const now=new Date();const fmt=new Intl.DateTimeFormat('id-ID',{timeZone:'Asia/Jakarta',weekday:'long',day:'2-digit',month:'long',year:'numeric'});const tf=new Intl.DateTimeFormat('id-ID',{timeZone:'Asia/Jakarta',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false});const c=document.getElementById('sv-clock'),d=document.getElementById('sv-date');if(c)c.textContent=tf.format(now)+' WIB';if(d)d.textContent=fmt.format(now)+' • Asia/Jakarta';const target=new Date('2027-01-01T00:00:00+07:00');let ms=Math.max(0,target-now);const units=[86400000,3600000,60000,1000];const vals=units.map((u,i)=>{const v=Math.floor(ms/u);ms-=v*u;return String(v).padStart(2,'0')});const box=document.getElementById('sv-countdown');if(box)box.innerHTML=vals.map((v,i)=>`<div class="sv-count-cell"><b>${v}</b><small>${['HARI','JAM','MENIT','DETIK'][i]}</small></div>`).join('');const label=document.getElementById('sv-count-label');if(label)label.textContent=now>=target?'SELAMAT DATANG DI TAHUN 2027':'HITUNG MUNDUR MENUJU TAHUN BARU';if(now>=target)celebrate();}
 function celebrate(){if(celebrationShown)return;try{if(localStorage.getItem('sv-newyear-2027-shown')==='1'){celebrationShown=true;return}localStorage.setItem('sv-newyear-2027-shown','1')}catch(e){}celebrationShown=true;let overlay=document.getElementById('sv-newyear-overlay');if(!overlay){overlay=el('div');overlay.id='sv-newyear-overlay';overlay.innerHTML='<div class="sv-newyear-box"><div class="sv-fireworks">🎆 ✨ 🎇</div><h2>Selamat Tahun Baru 2027!</h2><p>Semoga setiap ide menjadi cerita hebat dan setiap cerita membuka semesta baru. Terima kasih telah berkarya bersama STORYVERSE AI.</p><button class="btn" id="sv-newyear-close">MULAI PETUALANGAN</button></div>';document.body.append(overlay);overlay.querySelector('button').addEventListener('click',()=>overlay.classList.remove('show'))}overlay.classList.add('show');}
 function snow(){if(document.getElementById('sv-snow-layer'))return;const layer=el('div');layer.id='sv-snow-layer';const count=window.matchMedia('(prefers-reduced-motion: reduce)').matches?0:38;for(let i=0;i<count;i++){const f=el('span','sv-flake',i%4===0?'✦':'❄');f.style.left=(Math.random()*100)+'%';f.style.fontSize=(7+Math.random()*12)+'px';f.style.animationDuration=(7+Math.random()*12)+'s';f.style.animationDelay=(-Math.random()*18)+'s';f.style.setProperty('--drift',(Math.random()*100-50)+'px');layer.append(f)}document.body.append(layer)}
-function init(){addHud();addCharacterWall();snow();clock();setInterval(clock,1000);}
+
+const v6Chars = [
+ {id:'crimson-empress',no:'02',name:'Christmas Crimson Empress',role:'Ratu',element:'Api Natal',from:'Istana Merah',bio:'Penguasa istana bersalju yang memerintah dengan pita merah dan senyum dingin.'},
+ {id:'frost-prince',no:'03',name:'Cyber Frost Prince',role:'Pangeran',element:'Es Digital',from:'Menara Kristal',bio:'Pewaris takhta es yang lebih suka membaca kode daripada mahkota.'},
+ {id:'aurora-witch',no:'04',name:'Aurora Christmas Witch',role:'Penyihir',element:'Cahaya Aurora',from:'Hutan Utara',bio:'Penyihir pengembara yang menyimpan cahaya utara di dalam bola salju.'},
+ {id:'celestial-guardian',no:'05',name:'Celestial Christmas Guardian',role:'Pelindung',element:'Cahaya Surgawi',from:'Gerbang Bintang',bio:'Penjaga gerbang langit bermahkota cahaya bagi mereka yang tersesat.'},
+ {id:'crimson-blade',no:'06',name:'Crimson Blade Guardian',role:'Ksatria',element:'Api',from:'Benteng Merah',bio:'Ksatria berjubah bulu dengan rantai emas yang menyala.'},
+ {id:'pink-nova',no:'07',name:'Pink Nova Christmas Idol',role:'Idola',element:'Bintang',from:'Panggung Nova',bio:'Idola paling bersinar di kota dengan konser malam Natal penuh cahaya.'},
+ {id:'azure-dragon',no:'08',name:'Azure Dragon Frost',role:'Penunggang Naga',element:'Es',from:'Puncak Biru',bio:'Penunggang naga es yang berpatroli di atas menara kota.'},
+ {id:'amethyst-phoenix',no:'09',name:'Amethyst Phoenix Empress',role:'Ratu',element:'Api Phoenix',from:'Langit Ungu',bio:'Ratu yang bangkit setiap pergantian tahun bersama phoenix-nya.'},
+ {id:'eternal-snow-queen',no:'10',name:'Eternal Snow Queen',role:'Ratu',element:'Salju Abadi',from:'Istana Biru',bio:'Ratu salju abadi dengan mawar biru yang tak pernah layu.'}
+];
+
+let v6HeroIndex = 0;
+let v6HeroTimer = null;
+
+function addV6Hero(){
+ const home = document.getElementById('home');
+ const oldHero = home && home.querySelector('.v7-welcome');
+ if(!home || !oldHero) return;
+
+ const hero = el('section','sv-v6-hero');
+ hero.id = 'sv-v6-hero';
+ hero.innerHTML = `
+  <div class="sv-v6-slides"></div>
+  <div class="sv-v6-hero-shade"></div>
+  <div class="sv-v6-hero-top">
+   <span>❄ CHRISTMAS CYBER 2027</span>
+   <b id="svV6HeroIndex">02 / 10</b>
+  </div>
+  <div class="sv-v6-hero-content">
+   <small id="svV6HeroRole">RATU · API NATAL</small>
+   <h1 id="svV6HeroName">Christmas Crimson Empress</h1>
+   <p id="svV6HeroBio"></p>
+   <div class="sv-v6-hero-actions">
+    <button type="button" id="svV6HeroStory">✦ MULAI CERITA</button>
+    <button type="button" id="svV6HeroProfile">LIHAT PROFIL</button>
+   </div>
+   <div class="sv-v6-hero-bars"></div>
+  </div>`;
+ oldHero.replaceWith(hero);
+
+ const slides = hero.querySelector('.sv-v6-slides');
+ const bars = hero.querySelector('.sv-v6-hero-bars');
+
+ v6Chars.forEach((ch,i)=>{
+  const slide = el('div','sv-v6-slide');
+  const imgNode = document.createElement('img');
+  imgNode.src = 'v6-art/'+ch.id+'-lg.jpg';
+  imgNode.alt = ch.name;
+  imgNode.loading = i === 0 ? 'eager' : 'lazy';
+  slide.append(imgNode);
+  slides.append(slide);
+
+  const bar = document.createElement('button');
+  bar.type = 'button';
+  bar.setAttribute('aria-label','Tampilkan '+ch.name);
+  bar.addEventListener('click',()=>setV6Hero(i));
+  bars.append(bar);
+ });
+
+ const profile = el('div');
+ profile.id = 'sv-v6-profile';
+ profile.innerHTML = `
+  <div class="sv-v6-profile-box" role="dialog" aria-modal="true" aria-label="Profil karakter">
+   <button type="button" class="sv-v6-profile-close" aria-label="Tutup">×</button>
+   <img id="svV6ProfileImage" alt="">
+   <div class="sv-v6-profile-info">
+    <small id="svV6ProfileNo"></small>
+    <h2 id="svV6ProfileName"></h2>
+    <p id="svV6ProfileBio"></p>
+    <div id="svV6ProfileMeta"></div>
+   </div>
+  </div>`;
+ document.body.append(profile);
+
+ profile.addEventListener('click',e=>{
+  if(e.target === profile || e.target.closest('.sv-v6-profile-close'))
+   profile.classList.remove('show');
+ });
+
+ document.getElementById('svV6HeroStory').addEventListener('click',()=>{
+  clearTimeout(v6HeroTimer);
+  if(typeof window.showPage === 'function') window.showPage('generator');
+ });
+
+ document.getElementById('svV6HeroProfile').addEventListener('click',openV6Profile);
+
+ let startX = null;
+ hero.addEventListener('touchstart',e=>{
+  startX=e.touches[0].clientX;
+ },{passive:true});
+ hero.addEventListener('touchend',e=>{
+  if(startX===null)return;
+  const delta=e.changedTouches[0].clientX-startX;
+  if(Math.abs(delta)>40)setV6Hero(v6HeroIndex+(delta<0?1:-1));
+  startX=null;
+ },{passive:true});
+
+ setV6Hero(0);
+}
+
+function setV6Hero(index){
+ const hero=document.getElementById('sv-v6-hero');
+ if(!hero)return;
+ v6HeroIndex=(index+v6Chars.length)%v6Chars.length;
+ const ch=v6Chars[v6HeroIndex];
+
+ hero.querySelectorAll('.sv-v6-slide').forEach((node,i)=>{
+  node.classList.toggle('active',i===v6HeroIndex);
+ });
+ hero.querySelectorAll('.sv-v6-hero-bars button').forEach((node,i)=>{
+  node.classList.toggle('active',i===v6HeroIndex);
+ });
+
+ document.getElementById('svV6HeroIndex').textContent=ch.no+' / 10';
+ document.getElementById('svV6HeroRole').textContent=ch.role+' · '+ch.element;
+ document.getElementById('svV6HeroName').textContent=ch.name;
+ document.getElementById('svV6HeroBio').textContent=ch.bio;
+
+ clearTimeout(v6HeroTimer);
+ if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+  v6HeroTimer=setTimeout(()=>setV6Hero(v6HeroIndex+1),6000);
+ }
+}
+
+function openV6Profile(){
+ const ch=v6Chars[v6HeroIndex];
+ const modal=document.getElementById('sv-v6-profile');
+ if(!ch||!modal)return;
+ document.getElementById('svV6ProfileImage').src='v6-art/'+ch.id+'-lg.jpg';
+ document.getElementById('svV6ProfileImage').alt=ch.name;
+ document.getElementById('svV6ProfileNo').textContent='KARAKTER '+ch.no+' · CHRISTMAS CYBER';
+ document.getElementById('svV6ProfileName').textContent=ch.name;
+ document.getElementById('svV6ProfileBio').textContent=ch.bio;
+ document.getElementById('svV6ProfileMeta').textContent=ch.role+' • '+ch.element+' • '+ch.from;
+ modal.classList.add('show');
+}
+
+function init(){addV6Hero();addCharacterWall();snow();}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();

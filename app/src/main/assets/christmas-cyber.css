@@ -555,3 +555,105 @@ html,body{background-color:var(--x-bg)!important}body{background-image:radial-gr
   .sv-clock{font-size:30px}
   .sv-countdown-grid b{font-size:18px}
 }
+
+
+/* === STORYVERSE V8 : V6 CHRISTMAS HERO === */
+.sv-v6-hero{
+ position:relative;isolation:isolate;overflow:hidden;
+ width:100%;aspect-ratio:4/5;min-height:390px;max-height:570px;
+ border:1px solid #c9a25b88;border-radius:22px;
+ background:#080d18;box-shadow:0 18px 38px #0009;
+ touch-action:pan-y;
+}
+.sv-v6-slides,.sv-v6-slide,.sv-v6-hero-shade{
+ position:absolute;inset:0;
+}
+.sv-v6-slide{opacity:0;transition:opacity .8s ease}
+.sv-v6-slide.active{opacity:1}
+.sv-v6-slide img{
+ width:100%;height:100%;object-fit:cover;object-position:center 20%;
+}
+.sv-v6-hero-shade{
+ z-index:1;pointer-events:none;
+ background:linear-gradient(180deg,#080d1877 0%,transparent 28%,#080d1840 48%,#080d18f2 100%);
+}
+.sv-v6-hero-top{
+ position:absolute;z-index:2;top:15px;left:15px;right:15px;
+ display:flex;justify-content:space-between;align-items:center;gap:8px;
+ font-size:9px;letter-spacing:1.4px;color:#f5dfa1;font-weight:900;
+}
+.sv-v6-hero-top b{font-family:monospace;color:#fff;font-size:11px}
+.sv-v6-hero-content{
+ position:absolute;z-index:2;left:17px;right:17px;bottom:17px;
+ display:flex;flex-direction:column;gap:9px;
+}
+.sv-v6-hero-content>small{
+ color:#f0d28b;font-size:9px;font-weight:900;letter-spacing:2px;
+}
+.sv-v6-hero-content h1{
+ color:#fff8e9;font-size:clamp(25px,7vw,37px);
+ line-height:1.02;font-weight:950;text-transform:uppercase;
+ text-shadow:0 3px 18px #000;
+}
+.sv-v6-hero-content p{
+ max-width:34ch;color:#d6e0e9;font-size:12px;line-height:1.6;
+}
+.sv-v6-hero-actions{display:flex;gap:8px;margin-top:4px}
+.sv-v6-hero-actions button{
+ min-height:40px;padding:0 13px;border-radius:11px;
+ font-size:10px;font-weight:900;letter-spacing:.5px;
+}
+#svV6HeroStory{
+ color:#fff5dc;border:1px solid #e2bd70;
+ background:linear-gradient(100deg,#8d1736,#a66a35);
+}
+#svV6HeroProfile{
+ color:#f6e7c3;border:1px solid #ffffff55;
+ background:#101d2acc;backdrop-filter:blur(8px);
+}
+.sv-v6-hero-bars{display:flex;gap:5px;margin-top:5px}
+.sv-v6-hero-bars button{
+ flex:1;height:4px;padding:0;border-radius:8px;
+ background:#ffffff55;overflow:hidden;
+}
+.sv-v6-hero-bars button.active{
+ background:#f2d58c;box-shadow:0 0 10px #f2d58c99;
+}
+#sv-v6-profile{
+ display:none;position:fixed;inset:0;z-index:1000;
+ align-items:center;justify-content:center;padding:18px;
+ background:#020711df;backdrop-filter:blur(9px);
+}
+#sv-v6-profile.show{display:flex}
+.sv-v6-profile-box{
+ position:relative;width:min(100%,390px);max-height:88vh;
+ overflow:auto;border:1px solid #c9a25b99;border-radius:20px;
+ background:linear-gradient(145deg,#17283a,#080f1b);
+ box-shadow:0 20px 60px #000c;
+}
+.sv-v6-profile-box>img{
+ width:100%;height:290px;object-fit:cover;object-position:center 20%;
+}
+.sv-v6-profile-close{
+ position:absolute;z-index:2;right:12px;top:12px;
+ width:36px;height:36px;border-radius:50%;
+ color:white;background:#07111dcc;border:1px solid #ffffff66;
+ font-size:24px;
+}
+.sv-v6-profile-info{padding:17px}
+.sv-v6-profile-info>small{color:#e5c77e;font-size:9px;letter-spacing:1.5px}
+.sv-v6-profile-info h2{margin:7px 0;color:#fff2d9;font-size:22px}
+.sv-v6-profile-info p{color:#c1d0dc;font-size:13px;line-height:1.7}
+#svV6ProfileMeta{
+ margin-top:12px;padding:10px;border-radius:10px;
+ color:#f1d797;background:#ffffff0b;font-size:11px;
+}
+@media(max-width:370px){
+ .sv-v6-hero{min-height:350px}
+ .sv-v6-hero-content{left:13px;right:13px;bottom:13px}
+ .sv-v6-profile-box>img{height:245px}
+}
+@media(prefers-reduced-motion:reduce){
+ .sv-v6-slide{transition:none}
+}
+/* === END STORYVERSE V8 HERO === */
