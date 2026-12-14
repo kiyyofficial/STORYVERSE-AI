@@ -395,6 +395,25 @@ html{background:var(--sv-bg)}body{background:radial-gradient(ellipse at 7% 8%,#4
   <span class="v7-welcome-arrow">✦</span>
 </div>
 
+
+<div class="sv-v6-time" id="sv-v6-time">
+  <div class="sv-time-row">
+    <div>
+      <div class="sv-clock"><span id="svClock">--:--</span><small id="svSeconds">--</small></div>
+      <div class="sv-date" id="svDate">Memuat tanggal...</div>
+    </div>
+    <div class="sv-zone">WIB<b>UTC+7</b></div>
+  </div>
+  <div class="sv-countdown">
+    <div class="sv-countdown-title">MENUJU TAHUN 2027 ✦</div>
+    <div class="sv-countdown-grid">
+      <div><b id="svDays">00</b><small>HARI</small></div>
+      <div><b id="svHours">00</b><small>JAM</small></div>
+      <div><b id="svMinutes">00</b><small>MENIT</small></div>
+      <div><b id="svSecs">00</b><small>DETIK</small></div>
+    </div>
+  </div>
+</div>
 <div class="v7-system">
   <span class="v7-check">✓</span>
   <div><b>Sistem Berjalan Normal</b><small>Studio kreatif siap digunakan</small></div>
@@ -657,6 +676,50 @@ function checkForUpdates(){
 function downloadLatestApk(){if(!updateManifest?.apkUrl){toast('Tautan APK belum tersedia');return}if(window.Android)Android.openUrl(updateManifest.apkUrl);else window.open(updateManifest.apkUrl,'_blank')}
 function shareLatestApk(){if(!updateManifest?.apkUrl){toast('Periksa update terlebih dahulu');return}const link=updateManifest.apkUrl;if(window.Android)Android.shareText('Download STORYVERSE AI versi '+(updateManifest.versionName||'terbaru')+': '+link);else if(navigator.share)navigator.share({title:'STORYVERSE AI APK Terbaru',text:'Download APK terbaru:',url:link}).catch(()=>{});else if(navigator.clipboard)navigator.clipboard.writeText(link).then(()=>toast('Tautan APK disalin'))}
 
-loadUpdateConfig();renderCharacterDeck();refreshVideoOptions();updateStats();
+
+function initSVClock(){
+  const ids=['svClock','svSeconds','svDate','svDays','svHours','svMinutes','svSecs'];
+  if(ids.some(id=>!document.getElementById(id))) return;
+
+  const get=id=>document.getElementById(id);
+  const target=Date.parse('2027-01-01T00:00:00+07:00');
+  const timeFormat=new Intl.DateTimeFormat('id-ID',{
+    timeZone:'Asia/Jakarta',hour:'2-digit',minute:'2-digit',
+    second:'2-digit',hour12:false
+  });
+  const dateFormat=new Intl.DateTimeFormat('id-ID',{
+    timeZone:'Asia/Jakarta',weekday:'long',day:'numeric',
+    month:'long',year:'numeric'
+  });
+  const pad=n=>String(n).padStart(2,'0');
+
+  function tick(){
+    const now=new Date();
+    const parts=Object.fromEntries(
+      timeFormat.formatToParts(now).map(p=>[p.type,p.value])
+    );
+
+    get('svClock').textContent=parts.hour+':'+parts.minute;
+    get('svSeconds').textContent=parts.second;
+    get('svDate').textContent=dateFormat.format(now);
+
+    let diff=Math.max(0,target-now.getTime());
+    const values=[
+      Math.floor(diff/86400000),
+      Math.floor(diff/3600000)%24,
+      Math.floor(diff/60000)%60,
+      Math.floor(diff/1000)%60
+    ];
+    ['svDays','svHours','svMinutes','svSecs'].forEach(
+      (id,i)=>get(id).textContent=pad(values[i])
+    );
+  }
+
+  tick();
+  if(window.svClockTimer) clearInterval(window.svClockTimer);
+  window.svClockTimer=setInterval(tick,1000);
+}
+
+loadUpdateConfig();renderCharacterDeck();refreshVideoOptions();updateStats();initSVClock();
 </script><script src="christmas-cyber.js"></script>
 </body></html>
