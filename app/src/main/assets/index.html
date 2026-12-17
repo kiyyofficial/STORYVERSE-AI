@@ -1,726 +1,1634 @@
 <!doctype html>
-<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#090a11"><title>STORYVERSE AI</title>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#0E1116" />
+<title>STORYVERSE AI — Christmas Cyber 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
 <style>
-:root{--bg:#090a11;--panel:#141622;--panel2:#191c2b;--line:#2c3042;--purple:#a78bfa;--pink:#e879f9;--cyan:#76d6e8;--muted:#9297aa;--text:#f3f3fa}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#34205b 0,transparent 38%),radial-gradient(ellipse at 0 45%,#171a35 0,transparent 35%),var(--bg);color:var(--text);font-family:Inter,system-ui,Arial,sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer}.app{max-width:560px;margin:auto;padding:14px 16px 95px}.top{display:flex;align-items:center;justify-content:space-between;padding:7px 1px 18px}.brand{display:flex;align-items:center;gap:10px}.logo{width:41px;height:41px;border:1px solid #8065ca;border-radius:13px;background:linear-gradient(145deg,#30234f,#151827);display:grid;place-items:center;color:#d8c5ff;font-size:22px;box-shadow:0 0 24px #a78bfa26}.brand b{font-size:13px;letter-spacing:2px}.brand small{display:block;color:var(--muted);font-size:8px;letter-spacing:2px;margin-top:4px}.pill{font-size:8px;letter-spacing:1px;color:#c5b4ff;border:1px solid #54447c;border-radius:30px;padding:7px 9px}.hero{padding:19px 3px 17px}.eyebrow{font-size:9px;letter-spacing:3px;color:var(--pink);font-weight:800}.hero h1{font-size:32px;line-height:1.06;letter-spacing:-1px;margin:9px 0}.hero h1 span{background:linear-gradient(90deg,#c4b5fd,#f0abfc);background-clip:text;color:transparent}.hero p{font-size:12px;line-height:1.65;color:#a9adbd;margin:0;max-width:380px}.panel{background:linear-gradient(145deg,#1a1d2c,#12141e);border:1px solid var(--line);border-radius:18px;padding:16px;margin:12px 0;box-shadow:0 12px 32px #0003}.panelhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.panelhead b{font-size:10px;letter-spacing:1.6px}.tiny{font-size:8px;color:var(--muted);letter-spacing:1px}.welcome{position:relative;overflow:hidden;background:linear-gradient(120deg,#211b3d,#17182b 55%,#24203a);border:1px solid #51436f;border-radius:17px;padding:17px;margin:9px 0 18px}.welcome:after{content:"✧";position:absolute;right:19px;top:12px;font-size:65px;color:#c4b5fd22}.welcome b{font-size:14px;letter-spacing:.4px}.welcome p{font-size:10px;color:#b9b5ca;line-height:1.6;max-width:80%;margin:7px 0 0}.section{font-size:10px;letter-spacing:1.8px;color:#d5d6e1;margin:21px 2px 10px;font-weight:bold}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tile{min-height:119px;background:linear-gradient(145deg,#1a1d2b,#12141e);border:1px solid var(--line);border-radius:15px;color:var(--text);text-align:left;padding:14px}.tile .ico{font-size:22px;color:#c4b5fd}.tile b{display:block;font-size:10px;letter-spacing:.6px;margin:9px 0 5px}.tile small{font-size:9px;line-height:1.45;color:var(--muted)}.btn{border:0;border-radius:11px;padding:13px 16px;color:#fff;font-size:10px;font-weight:900;letter-spacing:1px;background:linear-gradient(100deg,#8063d8,#b45bc7);box-shadow:0 7px 22px #9b70e333}.btn.secondary{background:#25283a;border:1px solid #41465e;box-shadow:none;color:#e8e5f7}.btn.ghost{background:transparent;border:1px solid #4b4568;box-shadow:none;color:#d4c6ff}.btn.full{width:100%}.field{margin:12px 0}.field label{display:block;font-size:9px;letter-spacing:1.3px;color:#b9bbca;margin-bottom:7px;font-weight:bold}.control{width:100%;background:#0d0f18;border:1px solid #34384c;border-radius:10px;padding:12px;color:#f4f2fc;font-size:12px;outline:none}.control:focus{border-color:#9e82ec}.control::placeholder{color:#656b7d}textarea.control{min-height:76px;resize:vertical;line-height:1.5}.row{display:flex;gap:9px}.row>*{flex:1;min-width:0}.chiprow{display:flex;flex-wrap:wrap;gap:7px}.chip{background:#171a27;border:1px solid #36394d;border-radius:30px;color:#c4c5d1;padding:8px 11px;font-size:9px}.chip.active{background:#30244b;border-color:#9d7ee9;color:#eee5ff}.page{display:none}.page.active{display:block}.nav{position:fixed;bottom:0;left:0;right:0;background:linear-gradient(120deg,#171526dd,#101b28df,#20152bdd);border-top:1px solid #ffffff25;backdrop-filter:blur(24px) saturate(170%);-webkit-backdrop-filter:blur(24px) saturate(170%);z-index:5;box-shadow:0 -8px 30px #0005}.nav:before{content:"";position:absolute;inset:0 8% auto;height:1px;background:linear-gradient(90deg,transparent,#d9c8ff99,#8eeaff88,transparent);pointer-events:none}.nav button{position:relative;border-radius:14px;transition:all .25s ease}.nav button.active{color:#fff;background:linear-gradient(135deg,#b69aff55,#73dff344);box-shadow:inset 0 1px 0 #ffffff70,0 0 18px #a78bfa35;transform:translateY(-3px)}.nav button.active:after{content:"";position:absolute;inset:0;border-radius:14px;border:1px solid #ffffff45;pointer-events:none}.navin{max-width:560px;margin:auto;display:flex;justify-content:space-around;padding:9px 2px 12px}.nav button{border:0;background:none;color:#81869a;font-size:8px;letter-spacing:.4px;padding:4px}.nav button.active{color:#c5aaff}.nav i{display:block;font-style:normal;font-size:17px;margin-bottom:4px}.storycard{background:linear-gradient(145deg,#171a28,#11131d);border:1px solid #34374b;border-radius:16px;padding:17px;margin:12px 0}.storytitle{font-size:19px;font-weight:850;line-height:1.2;margin:8px 0}.meta{font-size:8px;color:#b6a5e9;letter-spacing:1.3px}.storytext{font-size:12px;line-height:1.85;color:#d2d3df;white-space:pre-wrap}.choice{display:block;width:100%;text-align:left;background:#1a1d2b;border:1px solid #3b3e53;color:#e7e5f0;padding:12px;border-radius:11px;margin:8px 0;font-size:10px;line-height:1.5}.choice:active{border-color:#aa8cf5}.listitem{padding:13px;border:1px solid var(--line);background:#171a26;border-radius:12px;margin:9px 0}.listitem b{font-size:11px}.listitem p{font-size:9px;color:var(--muted);line-height:1.5;margin:5px 0}.empty{text-align:center;padding:27px 12px;color:var(--muted);font-size:10px;line-height:1.6}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stat{background:#10121b;border:1px solid var(--line);border-radius:11px;padding:12px 5px;text-align:center}.stat strong{font-size:19px;display:block}.stat small{font-size:8px;color:var(--muted);letter-spacing:1px}.toast{display:none;position:fixed;bottom:78px;left:50%;transform:translateX(-50%);background:#292d40;border:1px solid #55506f;color:white;padding:10px 14px;border-radius:9px;font-size:10px;z-index:10;white-space:nowrap}.footer{text-align:center;color:#666b7d;font-size:8px;letter-spacing:1px;margin:25px 0 5px}.back{background:#222638;border:1px solid #3b4057;color:#ddd5f6;padding:9px 12px;border-radius:9px;font-size:9px}.progress{height:5px;background:#303347;border-radius:9px;overflow:hidden;margin-top:10px}.progress span{display:block;height:100%;background:linear-gradient(90deg,#9a7ae9,#e879f9);width:0}
-
-.stylecards{display:grid;grid-template-columns:1fr 1fr;gap:9px}
-.stylecard{background:#10121c;border:1px solid #34384c;border-radius:13px;padding:12px;text-align:left;color:#eee}
-.stylecard.active{border-color:#a78bfa;background:#29213d;box-shadow:0 0 0 1px #a78bfa33}
-.stylecard strong{display:block;font-size:10px;margin:7px 0 4px}
-.stylecard small{font-size:8px;color:#a6a9ba;line-height:1.5}
-.styleicon{height:72px;border-radius:9px;display:grid;place-items:center;font-size:36px;background:radial-gradient(circle at 50% 25%,#55427d,#1b1d2d 70%)}
-.previewbox{border:1px solid #3a3e54;border-radius:15px;background:radial-gradient(circle at 50% 35%,#34294e,#121521 68%);padding:16px;text-align:center;overflow:hidden}
-.avatar{height:150px;display:flex;align-items:center;justify-content:center;position:relative}
-.avatar .head{width:72px;height:82px;border-radius:42% 42% 46% 46%;background:linear-gradient(135deg,#f1c7a5,#9e6b55);position:relative;box-shadow:inset -9px -5px 0 #0002}
-.avatar .hair{position:absolute;width:82px;height:44px;border-radius:55% 55% 20% 20%;background:linear-gradient(120deg,#24202e,#090a11);top:23px;z-index:2;clip-path:polygon(0 40%,12% 4%,29% 20%,45% 0,63% 18%,84% 0,100% 42%,86% 100%,70% 63%,52% 100%,35% 65%,18% 100%)}
-.avatar .body{position:absolute;width:112px;height:68px;border-radius:38px 38px 12px 12px;background:linear-gradient(100deg,#8063d8,#392b62);bottom:0}
-.avatar.flat .head{border-radius:35%;background:#f3bd8c;box-shadow:none;border:3px solid #171521}
-.avatar.flat .hair{background:#272039}
-.avatar.flat .body{border-radius:20px 20px 8px 8px;background:#e879f9;border:3px solid #171521}
-.previewcaption{font-size:8px;color:#c5b4ff;letter-spacing:1.5px;margin-top:8px}
-.promptout{min-height:130px;font-size:10px;line-height:1.65;white-space:pre-wrap}
-.recommend{border:1px solid #4a4268;background:linear-gradient(120deg,#211b39,#171a29);border-radius:13px;padding:13px;margin:10px 0}
-.recommend b{font-size:10px;color:#e5d9ff}.recommend p{font-size:9px;color:#b7b6c9;line-height:1.6;margin:6px 0 0}
-
-.carddeck{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.charcard{position:relative;overflow:hidden;border-radius:16px;border:2px solid #44405e;background:linear-gradient(150deg,#30264c,#111521 72%);padding:9px;color:#fff;text-align:left;min-width:0;box-shadow:0 8px 20px #0005}
-.charcard.selected{border-color:#d6b6ff;box-shadow:0 0 0 2px #a78bfa55}
-.charcard .art{height:142px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 30%,#65518b,#171b2b 75%)}
-.charcard .art .sil{font-size:75px;filter:drop-shadow(0 8px 7px #0008)}.charcard .art img{width:100%;height:100%;object-fit:cover;border-radius:10px;display:block}.charcard.generating .art{background:linear-gradient(110deg,#211b39,#34304c,#211b39);background-size:200% 100%;animation:shimmer 1.2s infinite}.charcard.generating .art:after{content:"MENGHASILKAN GAMBAR AI…";font-size:8px;letter-spacing:1px;color:#e6d9ff}@keyframes shimmer{to{background-position:-200% 0}}
-.charcard .cardtype{font-size:8px;color:#d4c5ff;letter-spacing:1px;margin-top:6px}
-.charcard .cardedit{width:100%;margin-top:8px;padding:7px;border-radius:8px;background:#0c0e18;border:1px solid #45405c;color:#fff;font-size:9px}
-.charcard .ribbon{position:absolute;top:8px;left:8px;background:#0b0d17d9;border:1px solid #b49be9;border-radius:30px;padding:5px 7px;font-size:7px;letter-spacing:1px;z-index:1}
-.charcard .pick{display:block;width:100%;margin-top:7px;text-align:center;background:#8c6ad0;border:0;color:white;border-radius:8px;padding:7px;font-size:8px;font-weight:900}
-.video-scene{background:#171a28;border:1px solid #393d52;border-radius:13px;padding:12px;margin:9px 0}
-.video-scene b{font-size:10px}.video-scene p{font-size:9px;line-height:1.6;color:#b9bdcd}
-.video-scene textarea{min-height:65px}
-.frame-note{font-size:9px;color:#b9b4ca;line-height:1.6;background:#171528;border:1px solid #51436f;border-radius:11px;padding:11px}
-
-:root{--bg:#080a12;--panel:#111624;--panel2:#171e30;--line:#29334a;--purple:#a78bfa;--pink:#e879f9;--cyan:#67d8e8;--muted:#9aa5bb;--text:#f4f6ff}
-body{background:radial-gradient(ellipse at 90% -8%,#3b2868 0,transparent 34%),radial-gradient(ellipse at 0 45%,#14283a 0,transparent 32%),linear-gradient(180deg,#080a12,#0b0e18 55%,#090b13);background-attachment:fixed}
-.app{max-width:600px;padding:16px 17px calc(104px + env(safe-area-inset-bottom))}
-.top{padding:8px 2px 20px}.logo{border-radius:15px;background:linear-gradient(145deg,#7c5bd6,#26334b);border:1px solid #b69bff;color:#fff;box-shadow:0 8px 28px #7658ce44}
-.brand b{font-size:14px;letter-spacing:2.2px}.pill{background:#151b2a;color:#c7b8ff;border-color:#514477}
-.hero{padding:23px 4px 20px}.hero h1{font-size:clamp(32px,8vw,43px);letter-spacing:-1.7px;line-height:1.02}.hero p{font-size:13px;max-width:430px}
-.welcome{border-radius:22px;padding:20px;background:linear-gradient(120deg,#292044,#151d30 60%,#12313b);border-color:#554879;box-shadow:0 18px 45px #0003}
-.section{font-size:10px;letter-spacing:2px;color:#d5d9eb;margin:25px 3px 12px}
-.grid{gap:11px}.tile{min-height:132px;border-radius:18px;padding:16px;background:linear-gradient(145deg,#182033,#101521);border-color:#2e3951;transition:transform .18s,border-color .18s}
-.tile:active,.btn:active,.choice:active{transform:scale(.985)}.tile .ico{display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:#282445;color:#d9c9ff;font-size:19px}
-.tile b{font-size:10px;letter-spacing:.8px;margin:11px 0 6px}.tile small{font-size:10px;line-height:1.55}
-.panel{border-radius:21px;padding:17px;background:linear-gradient(145deg,#171f30ed,#101622f2);border-color:#2c3850;box-shadow:0 15px 36px #0003}
-.btn{min-height:46px;border-radius:13px;background:linear-gradient(105deg,#795ce0,#a65bd1 58%,#387f9c);box-shadow:0 9px 24px #7e62d333}
-.btn.secondary{background:#202a3c;border-color:#3a4862}.btn.ghost{border-color:#65538d}
-.control{min-height:45px;background:#0b111d;border-color:#2e3a52;border-radius:12px;padding:13px;font-size:13px}
-textarea.control{min-height:94px}.field label{color:#c1c9dc}
-.storycard{border-radius:19px;background:linear-gradient(145deg,#19243a,#111724);border-color:#33405b}
-.listitem{border-radius:15px;background:#141c2b;border-color:#2e3a52}
-.nav{background:#0a0e18ed;border-top:1px solid #263047;padding-bottom:env(safe-area-inset-bottom);backdrop-filter:blur(22px)}
-.navin{max-width:600px;padding:9px 4px 10px;gap:2px}.nav button{flex:1;min-width:0;border-radius:12px;font-size:7px;padding:7px 2px;color:#8994aa}
-.nav button.active{color:#e0d3ff;background:#292340}.nav i{font-size:18px;margin-bottom:4px}
-.toast{bottom:calc(84px + env(safe-area-inset-bottom));max-width:90vw;white-space:normal;text-align:center}
-.stylecards{gap:10px}.stylecard{border-radius:16px;background:linear-gradient(145deg,#1b2336,#111725);border-color:#303d56;padding:13px}
-.stylecard.active{background:linear-gradient(145deg,#33264e,#182438);border-color:#b59aff;box-shadow:0 0 0 1px #a78bfa33}
-.charcard{border-radius:18px;background:linear-gradient(155deg,#32264d,#141b2a 70%);border-color:#4b4266;padding:9px}
-.charcard .art{height:150px;background:radial-gradient(circle at 50% 25%,#7a5ca8,#202a40 74%)}
-.charcard .cardedit{font-size:11px;min-height:38px}
-.video-scene{border-radius:16px;background:#141d2c;border-color:#33405a}
-.frame-note{border-radius:14px;background:#171c2d;border-color:#4c4269}
-.update-hero{border:1px solid #51477a;background:linear-gradient(130deg,#2b2145,#15273a);border-radius:20px;padding:18px;margin:12px 0}
-.update-status{border-radius:13px;padding:13px;background:#101725;border:1px solid #2d3c55;font-size:11px;line-height:1.6;color:#dce2f2}
-.version-tag{display:inline-block;padding:6px 9px;border:1px solid #66558e;border-radius:30px;color:#d7c6ff;background:#251f3c;font-size:9px;letter-spacing:1px}
-
-/* STORYVERSE AI V5 — premium character-studio redesign */
-:root{--bg:#080a14;--panel:#111522;--panel2:#191e30;--line:#292f45;--purple:#ad91ff;--pink:#ed8bfa;--cyan:#78e5ef;--muted:#929bb2;--text:#f5f4ff}
-body{background:radial-gradient(ellipse at 78% 0%,#30245b 0,transparent 34%),radial-gradient(ellipse at 0 45%,#111d38 0,transparent 36%),#080a14;letter-spacing:.05px}
-.app{max-width:560px;padding:13px 17px 106px}.top{padding:7px 1px 15px}.logo{border-radius:14px;background:linear-gradient(145deg,#6045a0,#151b31);box-shadow:0 0 28px #9874fa40}.brand b{font-size:12px;letter-spacing:2.3px}.pill{background:#17192a99;border-color:#5b4b86;color:#d8caff}
-.home-head{display:flex;align-items:center;justify-content:space-between;min-height:150px;padding:13px 1px 18px;position:relative}.home-head h1{font-size:35px;line-height:1.02;letter-spacing:-1.5px;margin:10px 0}.home-head p{max-width:275px;font-size:11px;line-height:1.65;color:#aeb3c7;margin:0}.home-orb{width:76px;height:76px;flex:none;margin-right:5px;border-radius:50%;display:grid;place-items:center;font-size:42px;color:#e3d5ff;background:radial-gradient(circle at 35% 30%,#7962b8,#29213f 55%,#111827);border:1px solid #a78bfa66;box-shadow:0 0 35px #9b7aff35,inset 0 0 25px #c5b5ff22}
-.feature-banner{height:218px;position:relative;overflow:hidden;border-radius:21px;border:1px solid #67518f;background:linear-gradient(110deg,#241b40 0%,#17192c 55%,#111a2c 100%);box-shadow:0 15px 35px #0005;margin:3px 0 23px}.feature-banner:before{content:"";position:absolute;width:210px;height:210px;right:5px;top:5px;border-radius:50%;background:radial-gradient(circle,#9b79e64d,transparent 68%)}.feature-copy{position:relative;z-index:2;padding:20px 0 0 17px;width:61%}.feature-tag{font-size:7px;letter-spacing:2px;color:#c6b5ff;font-weight:900}.feature-copy h2{font-size:25px;letter-spacing:1px;margin:12px 0 5px}.feature-copy h2 em{font-style:normal;color:#c4a9ff}.feature-copy p{font-size:9px;line-height:1.55;color:#b9b6ca;max-width:175px;margin:0 0 14px}.feature-btn{padding:10px 11px;font-size:7px;letter-spacing:.7px;white-space:nowrap}.feature-btn span{margin-left:5px}.feature-index{position:absolute;bottom:12px;left:17px;font-size:7px;letter-spacing:2px;color:#b6a7dc}.feature-art{position:absolute;right:0;bottom:0;width:48%;height:100%;overflow:hidden}.art-aura{position:absolute;width:160px;height:160px;right:-4px;top:23px;border-radius:50%;background:radial-gradient(circle,#a98aff5c,transparent 68%)}.art-face{position:absolute;z-index:2;width:70px;height:93px;right:44px;top:43px;border-radius:44% 44% 43% 43%;background:linear-gradient(120deg,#f5c9ae,#a66f68);box-shadow:inset -10px -3px 0 #482e5025}.art-face:before{content:"";position:absolute;left:-10px;top:-12px;width:91px;height:53px;background:linear-gradient(130deg,#17162c,#4a3b69);clip-path:polygon(0 58%,12% 12%,30% 31%,45% 0,61% 24%,82% 3%,100% 54%,86% 100%,69% 70%,50% 100%,30% 68%,13% 100%)}.art-face i,.art-face b{position:absolute;top:43px;width:7px;height:3px;border-radius:50%;background:#322c51}.art-face i{left:16px}.art-face b{right:16px}.art-hair{display:none}.art-coat{position:absolute;z-index:1;right:17px;bottom:-24px;width:130px;height:117px;border-radius:50% 50% 0 0;background:linear-gradient(110deg,#8d65d7,#29264d 60%,#111a2c);clip-path:polygon(24% 0,76% 0,100% 100%,0 100%)}.art-spark{position:absolute;color:#e3d2ff;text-shadow:0 0 12px #bd9cff}.s1{right:15px;top:38px}.s2{right:130px;top:105px;font-size:20px}
-.section-row{display:flex;align-items:center;justify-content:space-between;margin:19px 1px 8px}.section-row .section{margin:0}.studio-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.studio-tile{position:relative;min-height:119px;text-align:left;color:#f5f3ff;border:1px solid #333951;border-radius:16px;padding:13px;background:linear-gradient(145deg,#191e30,#101522);overflow:hidden}.studio-tile:after{content:"";position:absolute;width:90px;height:90px;right:-28px;bottom:-38px;border-radius:50%;background:#a58bff18}.studio-tile b{display:block;font-size:11px;margin:12px 0 5px;letter-spacing:.3px}.studio-tile small{display:block;color:#a5abc0;font-size:8px;line-height:1.5;max-width:145px}.tool-icon{font-size:20px;color:#c7b2ff}.tool-arrow{position:absolute;right:13px;top:13px;color:#8c91a8;font-size:13px}.char-tool{background:linear-gradient(145deg,#28203e,#141827);border-color:#594879}.video-tool{background:linear-gradient(145deg,#172a3c,#111827);border-color:#31506a}.world-tool{background:linear-gradient(145deg,#29203b,#151725);border-color:#51446c}
-.text-link{border:0;background:none;color:#c4afff;font-size:8px;letter-spacing:1px;font-weight:800;padding:7px 0}.character-showcase{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.mini-character{min-width:0;overflow:hidden;text-align:left;border:1px solid #343950;border-radius:14px;padding:7px;background:linear-gradient(155deg,#24213a,#111522);color:#f5f3ff}.mini-portrait{height:92px;display:block;position:relative;overflow:hidden;border-radius:9px;background:radial-gradient(circle at 50% 28%,#7963a7,#26223c 68%)}.mini-portrait:before{content:"";position:absolute;left:50%;transform:translateX(-50%);top:19px;width:42px;height:48px;border-radius:45% 45% 43% 43%;background:linear-gradient(120deg,#f4c9ad,#a87571);z-index:2}.mini-portrait:after{content:"";position:absolute;left:50%;transform:translateX(-50%);top:11px;width:55px;height:34px;border-radius:60% 60% 15% 15%;background:#49346c;clip-path:polygon(0 45%,15% 0,35% 24%,55% 0,75% 22%,100% 0,90% 100%,68% 67%,50% 100%,30% 65%,12% 100%);z-index:3}.mini-portrait i{position:absolute;left:50%;transform:translateX(-50%);bottom:-15px;width:72px;height:48px;border-radius:30px 30px 0 0;background:linear-gradient(100deg,#7956b9,#30274c);z-index:1}.mini-character b{display:block;font-size:8px;letter-spacing:.5px;margin:8px 2px 3px}.mini-character small{display:block;font-size:7px;color:#a8a4bf;margin:0 2px 3px;letter-spacing:1px}.rin .mini-portrait{background:radial-gradient(circle at 50% 25%,#8c579d,#29203e 70%)}.rin .mini-portrait:after{background:#9a67c9}.rin .mini-portrait i{background:#b06bc5}.arga .mini-portrait{background:radial-gradient(circle at 50% 25%,#667c9d,#202b40 70%)}.arga .mini-portrait:after{background:#c3c8d8}.arga .mini-portrait i{background:#667eaa}.luna .mini-portrait{background:radial-gradient(circle at 50% 25%,#3d7f9a,#17243b 70%)}.luna .mini-portrait:after{background:#203f69}.luna .mini-portrait i{background:#397eaa}
-.record-panel{margin-top:0}.record-panel .text-link{margin-top:10px}.home-shortcuts{display:flex;gap:9px;margin-top:13px}.home-shortcuts button{flex:1;text-align:left;border:1px solid #30364c;background:#111725;color:#c4c7d7;border-radius:11px;padding:12px;font-size:9px}.nav{background:#0d1120ed;border-top:1px solid #34324e;box-shadow:0 -8px 28px #0008}.navin{max-width:560px;padding:9px 8px 12px;gap:4px}.nav button{flex:1;font-size:7px;letter-spacing:.35px;padding:6px 2px;white-space:nowrap}.nav i{font-size:17px}.nav button.active{color:#e0d2ff;background:linear-gradient(145deg,#7d5cba55,#4c9ba755);transform:translateY(-2px)}
-.hero h1{font-size:30px}.panel,.storycard{border-color:#30364b;box-shadow:0 12px 28px #0003}.btn{background:linear-gradient(105deg,#8060d1,#a85bc5)}.control{background:#0b101b;border-color:#343b52}.stylecard.active{border-color:#b79cff;box-shadow:0 0 18px #a78bfa20}.charcard{background:linear-gradient(150deg,#2b2444,#111725 72%);border-color:#45405f}.footer{padding-bottom:5px}
-@media(max-width:380px){.app{padding-left:13px;padding-right:13px}.home-head h1{font-size:31px}.home-orb{width:60px;height:60px;font-size:32px}.feature-banner{height:205px}.feature-copy{width:65%;padding-left:13px}.feature-copy h2{font-size:21px}.art-face{right:25px}.art-coat{right:0}.mini-portrait{height:80px}.nav button{font-size:6px}}
-
-
-/* STORYVERSE AI character artwork */
-.feature-art.kai-art{background:linear-gradient(135deg,#17132b,#292044);overflow:hidden}
-.feature-art.kai-art .character-asset{width:100%;height:100%;object-fit:cover;object-position:center 28%;position:absolute;inset:0;border-radius:inherit}
-.mini-portrait{overflow:hidden;background:#211b39!important;position:relative}
-.mini-portrait img{width:100%;height:100%;object-fit:cover;display:block}
-.character-showcase .mini-character{overflow:hidden}
-
-
-/* V5 CHARACTER ART FIX — real artwork must sit above old CSS avatars */
-.character-showcase .mini-portrait {
-  position: relative !important;
-  overflow: hidden !important;
-  isolation: isolate;
-  background: #211b39 !important;
+:root{
+  --ink:#0E1116;
+  --frost:#ECE8E1;
+  --muted:#8C9099;
+  --berry:#B3263E;
+  --brass:#C9A25B;
+  --line:rgba(236,232,225,.09);
+  --line-2:rgba(236,232,225,.16);
+  --surface:rgba(236,232,225,.035);
+  --surface-2:rgba(236,232,225,.06);
+  --r:14px;
+  --sans:"Archivo",system-ui,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,monospace;
+  --nav-h:72px;
 }
-.character-showcase .mini-portrait::before,
-.character-showcase .mini-portrait::after,
-.character-showcase .mini-portrait i,
-.character-showcase .mini-portrait b {
-  display: none !important;
-  content: none !important;
-}
-.character-showcase .mini-portrait img {
-  position: absolute !important;
-  inset: 0 !important;
-  z-index: 5 !important;
-  display: block !important;
-  width: 100% !important;
-  height: 100% !important;
-  object-fit: cover !important;
-  object-position: center 28% !important;
-  border-radius: inherit !important;
-}
-.feature-art.kai-art .character-asset {
-  z-index: 1;
-  object-fit: cover;
-  object-position: center 28%;
-}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--ink);color-scheme:dark}
+body{font-family:var(--sans);color:var(--frost);background:var(--ink);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased;min-height:100vh;overflow-x:hidden}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+img{display:block;max-width:100%}
+svg.lucide{width:18px;height:18px;stroke-width:1.75;flex-shrink:0}
+:focus-visible{outline:2px solid var(--brass);outline-offset:2px;border-radius:8px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
+#snow{position:fixed;inset:0;pointer-events:none;z-index:1}
+.app{position:relative;z-index:2;max-width:560px;margin:0 auto;padding:0 16px calc(var(--nav-h) + 28px)}
 
+/* Topbar */
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:14px 0 12px;background:linear-gradient(var(--ink) 70%,transparent)}
+.brand{display:flex;align-items:center;gap:10px}
+.mark{width:34px;height:34px;border-radius:10px;border:1px solid var(--line-2);display:grid;place-items:center;font-family:var(--mono);font-weight:600;font-size:12px;letter-spacing:.02em;color:var(--brass)}
+.word{display:flex;flex-direction:column;line-height:1.05}
+.word b{font-stretch:118%;font-weight:800;font-size:15px;letter-spacing:.06em}
+.word span{font-family:var(--mono);font-size:10px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
+.top-actions{display:flex;gap:8px}
+.icon-btn{width:38px;height:38px;border-radius:11px;border:1px solid var(--line);display:grid;place-items:center;position:relative;transition:background .2s,border-color .2s}
+.icon-btn:hover{background:var(--surface-2);border-color:var(--line-2)}
+.icon-btn .pip{position:absolute;top:8px;right:9px;width:6px;height:6px;border-radius:50%;background:var(--berry)}
 
-/* ===== STORYVERSE AI V5.3 — LIQUID GLASS NAVIGATION ===== */
-.nav {
-  position: fixed !important;
-  left: 12px !important;
-  right: 12px !important;
-  bottom: max(12px, env(safe-area-inset-bottom)) !important;
-  z-index: 999 !important;
-  background: linear-gradient(
-    145deg,
-    rgba(37, 30, 65, .82),
-    rgba(13, 13, 28, .76)
-  ) !important;
-  border: 1px solid rgba(205, 184, 255, .22) !important;
-  border-radius: 25px !important;
-  backdrop-filter: blur(30px) saturate(185%) !important;
-  -webkit-backdrop-filter: blur(30px) saturate(185%) !important;
-  box-shadow:
-    0 12px 38px rgba(0, 0, 0, .42),
-    inset 0 1px 1px rgba(255, 255, 255, .20),
-    inset 0 -1px 1px rgba(180, 140, 255, .10) !important;
-  overflow: hidden;
-}
+/* Views */
+.view{display:none;flex-direction:column;gap:28px;padding-top:6px}
+.view.active{display:flex;animation:in .45s cubic-bezier(.2,.7,.2,1) both}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.sec{display:flex;flex-direction:column;gap:12px}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.sec-title{font-stretch:112%;font-weight:700;font-size:17px;letter-spacing:.01em}
+.link{display:inline-flex;align-items:center;gap:4px;font-size:13px;color:var(--muted);transition:color .2s}
+.link:hover{color:var(--frost)}
+.link svg.lucide{width:15px;height:15px}
+.page-head{display:flex;flex-direction:column;gap:6px;padding-top:6px}
+.page-head h1{font-stretch:122%;font-weight:800;font-size:30px;line-height:1.05;letter-spacing:-.005em;text-wrap:balance}
+.page-head p{color:var(--muted);font-size:14px;text-wrap:pretty}
 
-.nav::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  background: linear-gradient(
-    110deg,
-    transparent 10%,
-    rgba(255,255,255,.13) 45%,
-    transparent 75%
-  );
-  transform: translateX(-120%);
-  animation: liquidReflection 7s ease-in-out infinite;
-}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--r)}
 
-.navin {
-  position: relative;
-  z-index: 1;
-}
+/* Hero */
+.hero{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/5;border:1px solid var(--line);background:#000;touch-action:pan-y}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity .8s ease}
+.slide.on{opacity:1}
+.slide img{width:100%;height:100%;object-fit:cover;transform:scale(1.04);transition:transform 7s ease-out}
+.slide.on img{transform:scale(1)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,17,22,.55) 0%,transparent 20%,transparent 32%,rgba(14,17,22,.78) 58%,rgba(14,17,22,.95) 82%,var(--ink) 100%);pointer-events:none}
+.hero-top{position:absolute;z-index:3;top:14px;left:14px;right:14px;display:flex;justify-content:space-between;align-items:center}
+.tag{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:999px;background:rgba(14,17,22,.6);backdrop-filter:blur(8px);border:1px solid var(--line-2);font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase}
+.tag i.dot{width:6px;height:6px;border-radius:50%;background:var(--berry)}
+.hero-idx{font-family:var(--mono);font-size:12px;color:var(--frost)}
+.hero-idx span{color:var(--muted)}
+.hero-body{position:absolute;z-index:3;left:18px;right:18px;bottom:18px;display:flex;flex-direction:column;gap:12px}
+.hero-body .eyebrow{color:var(--brass)}
+.hero-name{font-stretch:125%;font-weight:800;font-size:clamp(28px,8.4vw,40px);line-height:.98;letter-spacing:-.01em;text-transform:uppercase;text-wrap:balance}
+.hero-desc{font-size:14px;color:rgba(236,232,225,.78);max-width:34ch;text-wrap:pretty}
+.hero-cta{display:flex;gap:8px;margin-top:4px}
+.bars{display:flex;gap:4px;margin-top:6px}
+.bars button{flex:1;height:3px;border-radius:2px;background:rgba(236,232,225,.18);position:relative;overflow:hidden;padding:0}
+.bars button i{position:absolute;inset:0;background:var(--frost);transform:scaleX(0);transform-origin:left}
+.bars button.done i{transform:scaleX(1)}
+.bars button.on i{animation:fill 6s linear forwards}
+@keyframes fill{to{transform:scaleX(1)}}
 
-.nav button {
-  position: relative;
-  border-radius: 17px !important;
-  transition:
-    transform .28s ease,
-    background .28s ease,
-    box-shadow .28s ease !important;
-  -webkit-tap-highlight-color: transparent;
-}
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 18px;border-radius:12px;font-weight:600;font-size:14px;letter-spacing:.01em;transition:transform .15s,background .2s,border-color .2s,opacity .2s;white-space:nowrap}
+.btn:active{transform:scale(.98)}
+.btn-primary{background:var(--berry);color:var(--frost)}
+.btn-primary:hover{background:#c22c45}
+.btn-light{background:var(--frost);color:var(--ink)}
+.btn-ghost{border:1px solid var(--line-2);background:rgba(14,17,22,.4);backdrop-filter:blur(8px)}
+.btn-ghost:hover{background:var(--surface-2)}
+.btn-brass{background:var(--brass);color:var(--ink)}
+.btn-block{width:100%}
+.btn[disabled]{opacity:.55;pointer-events:none}
 
-.nav button:active {
-  transform: scale(.91) !important;
-}
+/* Time */
+.time{display:grid;grid-template-columns:1fr;overflow:hidden}
+.time-row{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;padding:16px}
+.clock{font-family:var(--mono);font-weight:500;font-size:38px;line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.clock small{font-size:16px;color:var(--muted);margin-left:4px}
+.date{font-size:13px;color:var(--muted);margin-top:8px}
+.zone{font-family:var(--mono);font-size:11px;color:var(--muted);text-align:right;letter-spacing:.08em}
+.zone b{display:block;color:var(--frost);font-weight:500;font-size:13px}
+.cd-wrap{border-top:1px solid var(--line);padding:14px 16px 16px;display:flex;flex-direction:column;gap:10px}
+.cd-label{display:flex;justify-content:space-between;align-items:center}
+.cd-label .eyebrow{color:var(--brass)}
+.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.cd div{display:flex;flex-direction:column;gap:2px;padding:10px 8px;border-radius:10px;background:var(--surface-2)}
+.cd b{font-family:var(--mono);font-weight:500;font-size:24px;line-height:1.1;font-variant-numeric:tabular-nums}
+.cd span{font-size:11px;color:var(--muted)}
+.status{display:flex;align-items:center;gap:10px;font-size:12.5px;color:var(--muted);padding:0 2px;flex-wrap:wrap}
+.status .live{display:inline-flex;align-items:center;gap:6px;color:var(--frost)}
+.status .live i{width:7px;height:7px;border-radius:50%;background:#5FAE84;box-shadow:0 0 0 3px rgba(95,174,132,.18)}
+.status .sep{width:3px;height:3px;border-radius:50%;background:var(--muted);opacity:.6}
+.status em{font-style:normal;font-family:var(--mono);color:var(--frost);font-size:12px}
 
-.nav button.active {
-  background: linear-gradient(
-    145deg,
-    rgba(177, 133, 255, .28),
-    rgba(112, 77, 190, .13)
-  ) !important;
-  box-shadow:
-    inset 0 1px 1px rgba(255,255,255,.22),
-    0 0 18px rgba(155, 100, 255, .18) !important;
-}
+/* Menu */
+.menu{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tile{display:flex;flex-direction:column;align-items:flex-start;gap:18px;padding:14px 12px;text-align:left;transition:background .2s,border-color .2s,transform .2s}
+.tile:hover{background:var(--surface-2);border-color:var(--line-2)}
+.tile:active{transform:scale(.98)}
+.tile svg.lucide{width:20px;height:20px;color:var(--brass)}
+.tile.hot svg.lucide{color:var(--berry)}
+.tile b{font-weight:600;font-size:13.5px;line-height:1.2}
+.tile span{display:block;font-size:11.5px;color:var(--muted);margin-top:2px;line-height:1.3}
 
-.nav button.active i {
-  display: inline-block;
-  animation: navIconFloat 2.5s ease-in-out infinite;
-}
+/* Roster strip */
+.strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -16px;padding:0 16px 4px;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.mini{flex:0 0 38%;scroll-snap-align:start;text-align:left;display:flex;flex-direction:column;gap:8px}
+.mini .ph{aspect-ratio:3/4;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.mini img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.mini:hover img{transform:scale(1.04)}
+.mini b{font-size:13px;font-weight:600;line-height:1.25;display:block}
+.mini span{font-family:var(--mono);font-size:10.5px;color:var(--muted)}
 
-@keyframes liquidReflection {
-  0%, 65% { transform: translateX(-120%); }
-  100% { transform: translateX(120%); }
-}
+/* Prime */
+.prime{position:relative;overflow:hidden;display:flex;min-height:180px}
+.prime-img{position:absolute;right:0;top:0;bottom:0;width:52%}
+.prime-img img{width:100%;height:100%;object-fit:cover;object-position:60% 20%}
+.prime-img::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#14171d 0%,rgba(20,23,29,.6) 40%,transparent 100%);z-index:1}
+.prime-body{position:relative;z-index:2;padding:18px;display:flex;flex-direction:column;gap:10px;max-width:68%}
+.prime-body .eyebrow{color:var(--brass)}
+.prime-body h3{font-stretch:120%;font-weight:800;font-size:21px;line-height:1.1}
+.prime-body p{font-size:13px;color:var(--muted)}
+.price{display:flex;align-items:baseline;gap:8px;font-family:var(--mono)}
+.price b{font-size:18px;font-weight:600}
+.price s{font-size:12px;color:var(--muted)}
+.prime .btn{height:38px;font-size:13px;align-self:flex-start;margin-top:2px}
 
-@keyframes navIconFloat {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-3px); }
-}
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(3,1fr)}
+.stat{padding:14px;display:flex;flex-direction:column;gap:2px}
+.stat+.stat{border-left:1px solid var(--line)}
+.stat b{font-family:var(--mono);font-weight:500;font-size:24px}
+.stat span{font-size:12px;color:var(--muted)}
+.about{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;font-size:12.5px;color:var(--muted)}
+.about b{color:var(--frost);font-weight:600}
 
-@media (prefers-reduced-motion: reduce) {
-  .nav::after,
-  .nav button.active i {
-    animation: none !important;
-  }
-}
-/* ===== END V5.3 LIQUID GLASS ===== */
+/* Chips */
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{height:32px;padding:0 12px;border-radius:999px;border:1px solid var(--line-2);font-size:13px;color:var(--muted);transition:all .2s}
+.chip:hover{color:var(--frost)}
+.chip[aria-pressed="true"]{background:var(--frost);color:var(--ink);border-color:var(--frost);font-weight:600}
+.chips.scroll{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px}
+.chips.scroll .chip{flex-shrink:0}
 
+/* Character grid */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media (min-width:520px){.grid{grid-template-columns:repeat(3,1fr)}.mini{flex-basis:28%}}
+.card{text-align:left;display:flex;flex-direction:column;gap:10px}
+.card .ph{position:relative;aspect-ratio:3/4;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover img{transform:scale(1.04)}
+.card .no{position:absolute;top:8px;left:8px;font-family:var(--mono);font-size:10.5px;padding:3px 7px;border-radius:6px;background:rgba(14,17,22,.65);backdrop-filter:blur(6px)}
+.card b{font-size:14px;font-weight:600;line-height:1.25;display:block}
+.card .meta{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:4px}
+.card .meta span{font-size:12px;color:var(--muted)}
+.swatch{display:flex;gap:3px}
+.swatch i{width:10px;height:10px;border-radius:3px;border:1px solid rgba(236,232,225,.15)}
 
+/* Forms */
+.form{padding:16px;display:flex;flex-direction:column;gap:16px}
+.field{display:flex;flex-direction:column;gap:8px}
+.field>span{font-size:12.5px;color:var(--muted);display:flex;justify-content:space-between}
+.field>span b{color:var(--frost);font-weight:500;font-family:var(--mono);font-size:12px}
+.input,.select,.textarea{width:100%;background:rgba(0,0,0,.25);border:1px solid var(--line-2);border-radius:10px;padding:11px 12px;font-size:14.5px;transition:border-color .2s}
+.input:focus,.select:focus,.textarea:focus{outline:none;border-color:var(--brass)}
+.textarea{min-height:104px;resize:vertical;line-height:1.5}
+.select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 18px) 50%,calc(100% - 13px) 50%;background-size:5px 5px;background-repeat:no-repeat;padding-right:34px}
+.select option{background:var(--ink)}
+input[type=range]{width:100%;accent-color:var(--brass)}
+.row{display:flex;gap:10px}
+.row>*{flex:1}
+.faces{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.faces button{flex:0 0 52px;height:52px;border-radius:12px;overflow:hidden;border:2px solid transparent;opacity:.55;transition:all .2s}
+.faces button img{width:100%;height:100%;object-fit:cover;object-position:50% 15%}
+.faces button[aria-pressed="true"]{border-color:var(--brass);opacity:1}
 
-/* STORYVERSE INTRO SCREEN V1 */
-#intro-screen {
-  position: fixed;
-  inset: 0;
-  z-index: 9999;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-  background: #070811;
-  padding: env(safe-area-inset-top) 18px env(safe-area-inset-bottom);
-}
-#intro-screen video {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  object-position: center center;
-  background: #070811;
-}
-#intro-screen::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    180deg, rgba(4,5,15,.25),
-    transparent 35%, rgba(4,5,15,.35) 65%,
-    rgba(4,5,15,.88)
-  );
-  pointer-events: none;
-}
-.intro-brand {
-  position: absolute;
-  z-index: 2;
-  top: calc(env(safe-area-inset-top) + 25px);
-  left: 0;
-  right: 0;
-  text-align: center;
-  color: #f5edff;
-  font-size: 12px;
-  font-weight: 900;
-  letter-spacing: 5px;
-  text-shadow: 0 0 18px #a78bfa;
-  pointer-events: none;
-}
-.intro-bottom {
-  position: absolute;
-  z-index: 3;
-  bottom: calc(env(safe-area-inset-bottom) + 48px);
-  left: 20px;
-  right: 20px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 15px;
-}
-.intro-caption {
-  color: #d9d2ef;
-  font-size: 9px;
-  letter-spacing: 3px;
-  text-align: center;
-  text-shadow: 0 2px 10px #000;
-}
-#intro-start {
-  display: none;
-  width: min(100%, 330px);
-  min-height: 54px;
-  border: 1px solid #e0caff;
-  border-radius: 15px;
-  color: white;
-  font-size: 12px;
-  font-weight: 1000;
-  letter-spacing: 2px;
-  background: linear-gradient(105deg,#7652d5,#bd64d9,#397fbd);
-  box-shadow: 0 0 12px #a78bfa99, 0 0 35px #8c65e766,
-    inset 0 1px 1px #ffffff88;
-  animation: introGamePulse 1.8s ease-in-out infinite;
-  -webkit-tap-highlight-color: transparent;
-}
-#intro-start.visible {
-  display: block;
-  animation: introGameAppear .65s ease-out, introGamePulse 1.8s .65s ease-in-out infinite;
-}
-#intro-start:active { transform: scale(.96); }
-#intro-status {
-  color: #c8c1df;
-  font-size: 9px;
-  letter-spacing: 1.5px;
-  text-align: center;
-  text-shadow: 0 2px 8px #000;
-}
-@keyframes introGamePulse {
-  0%,100% { box-shadow: 0 0 12px #a78bfa77, 0 0 25px #8c65e744; }
-  50% { box-shadow: 0 0 22px #c6a7ffcc, 0 0 48px #8c65e799; }
-}
-@keyframes introGameAppear {
-  from { opacity: 0; transform: translateY(22px) scale(.92); }
-  to { opacity: 1; transform: translateY(0) scale(1); }
-}
-@media (prefers-reduced-motion: reduce) {
-  #intro-start { animation: none !important; }
-}
+.output{padding:16px;display:none;flex-direction:column;gap:12px}
+.output.show{display:flex;animation:in .4s both}
+.output h3{font-stretch:115%;font-weight:700;font-size:18px;line-height:1.2}
+.output .text{font-size:14.5px;line-height:1.65;color:rgba(236,232,225,.86);white-space:pre-wrap}
+.output .actions{display:flex;gap:8px;flex-wrap:wrap}
+.output .actions .btn{height:38px;font-size:13px;padding:0 14px}
+.caret::after{content:"";display:inline-block;width:7px;height:15px;background:var(--brass);margin-left:2px;vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
 
-/* STORYVERSE V7 — neon glass dashboard refresh */
-:root{--bg:#050914;--panel:#0c1425;--line:#273a60;--purple:#a66cff;--pink:#ed4bff;--cyan:#19d9ff;--muted:#a0aec9;--text:#f5f7ff}
-body{background:radial-gradient(ellipse at 8% 12%,#30105d66,transparent 35%),radial-gradient(ellipse at 94% 34%,#064a7860,transparent 32%),#050914}
-.app{max-width:620px;padding:12px 16px calc(112px + env(safe-area-inset-bottom))}
-.home-v7{padding-top:0}
-.v7-topbar{display:flex;align-items:center;justify-content:space-between;padding:7px 0 17px}
-.v7-brand{display:flex;align-items:center;gap:10px}.v7-mark{width:42px;height:42px;border-radius:15px;display:grid;place-items:center;font-size:25px;font-weight:1000;font-style:italic;color:#fff;background:linear-gradient(135deg,#a52cff,#09d9ff);box-shadow:0 0 22px #8b4cff88,inset 0 1px 5px #fff8}.v7-brand b{font-size:14px;letter-spacing:1px}.v7-brand em{font-style:normal;color:#2bdcff}.v7-brand small{display:block;color:#9eabc4;font-size:8px;letter-spacing:2px;margin-top:4px}.v7-actions{display:flex;gap:8px}.v7-actions button{position:relative;width:40px;height:40px;border-radius:14px;border:1px solid #344568;background:#101a30;color:#e8edff;font-size:17px;box-shadow:inset 0 1px #ffffff18}.v7-actions i{position:absolute;width:7px;height:7px;border-radius:50%;background:#ff3d72;right:7px;top:7px}
-.v7-welcome{position:relative;display:flex;align-items:center;min-height:142px;overflow:hidden;border:1px solid #6947bc;border-radius:23px;padding:17px;background:linear-gradient(105deg,#321064 0%,#121c42 58%,#063a69 100%);box-shadow:0 12px 30px #07020f88,0 0 22px #8b35ff28;margin-bottom:13px}.v7-welcome:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,#16cfff16 65%,transparent);pointer-events:none}.v7-welcome-copy{position:relative;z-index:2;width:70%}.v7-crown{display:inline-grid;place-items:center;width:27px;height:27px;border-radius:50%;background:linear-gradient(135deg,#f1b9ff,#873dff);color:#fff;margin-bottom:8px;box-shadow:0 0 15px #d34dff88}.v7-welcome-copy>b{display:block;font-size:17px}.v7-welcome-copy p{font-size:10px;color:#d1d7ee;line-height:1.5;margin:6px 0 10px}.v7-premium-tag{display:inline-block;border:1px solid #bc70ff;border-radius:30px;padding:5px 9px;color:#f0c4ff;font-size:8px;background:#8d36c933}.v7-welcome-art{position:absolute;right:0;top:0;bottom:0;width:40%;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 30%)}.v7-welcome-art img{width:100%;height:100%;object-fit:cover;object-position:center 25%;opacity:.9}.v7-welcome-arrow{position:absolute;right:14px;top:50%;font-size:28px;color:#fff;z-index:2;text-shadow:0 0 12px #fff}
-.v7-system{display:flex;align-items:center;gap:11px;padding:13px 14px;border-radius:17px;border:1px solid #00cda6;background:linear-gradient(100deg,#062e36,#071e35 70%,#062a42);box-shadow:0 0 17px #00d6c32b;margin:12px 0 22px}.v7-check{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#00d9a4;color:#002d2b;font-weight:1000;font-size:20px;box-shadow:0 0 18px #00d9a488}.v7-system b{display:block;font-size:12px;color:#4dffcf}.v7-system small{display:block;font-size:9px;color:#c0d7df;margin-top:4px}.v7-bars{margin-left:auto;color:#20eac4;font-size:19px;letter-spacing:1px;text-shadow:0 0 12px #00f2cb}
-.v7-section-head{display:flex;align-items:center;justify-content:space-between;margin:18px 2px 12px}.v7-section-head>b{font-size:16px;letter-spacing:.2px}.v7-section-head>button{border:1px solid #34436a;border-radius:22px;background:#0d1730;color:#dce7ff;padding:8px 12px;font-size:9px}.v7-menu-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.v7-menu-card{position:relative;min-height:112px;border-radius:20px;padding:13px 8px 11px;text-align:center;color:#f7f8ff;border:1px solid #4b5d94;background:linear-gradient(145deg,#14295a,#091329 75%);box-shadow:inset 0 1px #ffffff20,0 8px 17px #0005;overflow:hidden;transition:transform .2s,border-color .2s}.v7-menu-card:after{content:"";position:absolute;width:100px;height:100px;border-radius:50%;right:-55px;top:-55px;background:#fff1}.v7-menu-card:active{transform:scale(.96)}.v7-menu-card span{display:block;font-size:30px;line-height:1.2;margin-bottom:9px;text-shadow:0 0 15px currentColor}.v7-menu-card b{display:block;font-size:10px;line-height:1.35}.v7-purple{border-color:#8b52ff;background:linear-gradient(145deg,#39216d,#11152c)}.v7-purple span{color:#e36cff}.v7-blue{border-color:#238bff;background:linear-gradient(145deg,#123c79,#0d1833)}.v7-blue span{color:#31c8ff}.v7-pink{border-color:#c54cff;background:linear-gradient(145deg,#52205f,#1b1232)}.v7-pink span{color:#ff55c9}.v7-green{border-color:#00a98c;background:linear-gradient(145deg,#07594f,#0b222b)}.v7-green span{color:#00ffd0}.v7-gold{border-color:#bb8043;background:linear-gradient(145deg,#57351f,#21172a)}.v7-gold span{color:#ffc75c}.v7-violet{border-color:#8254d8;background:linear-gradient(145deg,#342066,#17142f)}.v7-violet span{color:#b77bff}
-.v7-premium-banner{position:relative;display:flex;align-items:center;min-height:137px;overflow:hidden;margin:20px 0 14px;padding:16px;border-radius:21px;border:1px solid #9e4bff;background:radial-gradient(circle at 82% 55%,#9e27ff88,transparent 35%),linear-gradient(110deg,#30104d,#14183a 60%,#3a155b);box-shadow:0 0 22px #8b2cff33}.v7-premium-banner>div:first-child{position:relative;z-index:2;width:73%}.v7-premium-banner span{display:block;color:#ffe38b;font-size:8px;font-weight:900;letter-spacing:1.4px;margin-bottom:7px}.v7-premium-banner b{display:block;font-size:16px;line-height:1.2}.v7-premium-banner em{font-style:normal;color:#ffd66d}.v7-premium-banner small{display:block;color:#ddd0f0;font-size:9px;margin:7px 0 10px}.v7-premium-banner button{border:1px solid #e5b5ff;border-radius:20px;padding:7px 11px;background:linear-gradient(90deg,#8e39dd,#c044c9);color:#fff;font-size:8px;font-weight:900}.v7-premium-art{position:absolute;right:8px;top:10px;font-size:72px;filter:drop-shadow(0 0 18px #ffb52b);transform:rotate(10deg)}
-.v7-info{position:relative;min-height:133px;padding:15px;border:1px solid #334b81;border-radius:19px;background:linear-gradient(110deg,#101a36,#0c1530 70%,#10264a);overflow:hidden}.v7-info-copy{position:relative;z-index:2}.v7-info-copy>b{font-size:12px}.v7-info-copy p{display:flex;gap:8px;margin:8px 0 0;font-size:9px;color:#aab8d3}.v7-info-copy p strong{font-weight:600;color:#f0f3ff}.v7-online{color:#36edc1!important}.v7-bot{position:absolute;right:18px;bottom:5px;font-size:64px;filter:drop-shadow(0 0 15px #19cfff88);opacity:.95}.v7-info>button{position:absolute;right:12px;bottom:12px;z-index:3;border:1px solid #5871a5;border-radius:20px;padding:7px 11px;background:#14264a;color:#fff;font-size:8px}.v7-record{margin-top:17px;padding:1px 0 12px}.v7-record .stats .stat{background:#0d1830;border-color:#2a3e67}.v7-record .stats strong{color:#8feaff}
-.v7-nav{background:#060b18ed;border-top:1px solid #26375d;box-shadow:0 -8px 30px #0009;padding-bottom:env(safe-area-inset-bottom);backdrop-filter:blur(24px) saturate(180%)}.v7-nav .navin{max-width:620px;align-items:center;padding:8px 5px 9px;gap:4px}.v7-nav button{flex:1;min-width:0;padding:6px 2px;color:#8e9bb8;font-size:8px;letter-spacing:.2px}.v7-nav button i{font-size:19px;margin-bottom:4px}.v7-nav button.active{background:transparent;box-shadow:none;transform:none;color:#4bdfff}.v7-nav button.active:after{display:none}.v7-nav .v7-nav-core{flex:0 0 58px;width:58px;height:58px;margin-top:-25px;border-radius:50%;border:2px solid #b78aff;background:radial-gradient(circle at 30% 20%,#7045bd,#101c3c 65%);box-shadow:0 0 0 5px #0b1123,0 0 25px #8e55ff99;color:#fff}.v7-nav .v7-nav-core i{display:grid;place-items:center;width:100%;height:100%;font-size:27px;font-weight:1000;font-style:italic;color:#4fe6ff;text-shadow:0 0 12px #36dfff}
-@media(max-width:370px){.app{padding-left:12px;padding-right:12px}.v7-menu-grid{gap:7px}.v7-menu-card{min-height:102px}.v7-menu-card span{font-size:26px}.v7-welcome-copy>b{font-size:15px}.v7-premium-art{font-size:58px}}
-@media(min-width:700px){.app{max-width:680px}.v7-menu-card{min-height:130px}.v7-welcome{min-height:160px}}
-@media(prefers-reduced-motion:reduce){.v7-menu-card{transition:none}}
+/* Video */
+.screen{position:relative;aspect-ratio:16/10;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#000}
+.screen img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.screen.rendering img{animation:kb 6s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1) translate(0,0)}to{transform:scale(1.12) translate(-2%,2%)}}
+.hud{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:12px;font-family:var(--mono);font-size:11px;letter-spacing:.06em;background:linear-gradient(180deg,rgba(14,17,22,.6),transparent 30%,transparent 65%,rgba(14,17,22,.8))}
+.hud>div{display:flex;justify-content:space-between}
+.rec{display:inline-flex;align-items:center;gap:6px}
+.rec i{width:7px;height:7px;border-radius:50%;background:var(--muted)}
+.rendering .rec i{background:var(--berry);animation:blink 1s steps(1) infinite}
+.progress{height:3px;background:var(--surface-2);border-radius:2px;overflow:hidden}
+.progress i{display:block;height:100%;width:0;background:var(--brass);transition:width .2s linear}
 
-/* V7.1 CANONICAL DESIGN SYSTEM — reference-board implementation */
-:root{--sv-bg:#050914;--sv-surface:rgba(13,20,39,.88);--sv-surface-2:#101b33;--sv-stroke:#34466e;--sv-purple:#a52cff;--sv-blue:#168cff;--sv-cyan:#19d9ff;--sv-pink:#ed4bff;--sv-green:#00e5bd;--sv-gold:#ffc75c;--sv-text:#f5f7ff;--sv-muted:#a0aec9;--sv-radius:20px;--sv-glass:blur(22px) saturate(165%)}
-html{background:var(--sv-bg)}body{background:radial-gradient(ellipse at 7% 8%,#42107855,transparent 34%),radial-gradient(ellipse at 95% 30%,#07558a55,transparent 33%),radial-gradient(ellipse at 50% 100%,#25104a44,transparent 42%),var(--sv-bg);color:var(--sv-text)}
-.app{width:min(100%,640px);padding-left:15px;padding-right:15px}.page .hero{padding:17px 4px 14px}.page .hero h1{font-size:clamp(27px,7vw,36px);letter-spacing:-1.2px;text-shadow:0 0 24px #8d5bff22}.panel,.storycard,.listitem,.recommend{background:linear-gradient(145deg,rgba(19,30,55,.94),rgba(8,14,29,.96));border:1px solid #34466e;border-radius:21px;box-shadow:inset 0 1px #ffffff12,0 12px 28px #0005,0 0 18px #2466aa0c;backdrop-filter:var(--sv-glass);-webkit-backdrop-filter:var(--sv-glass)}
-.control{background:#080f20;border:1px solid #30446c;border-radius:13px;color:#f5f7ff}.control:focus{border-color:var(--sv-cyan);box-shadow:0 0 0 3px #19d9ff1b,0 0 18px #19d9ff22}.btn{border-radius:13px;background:linear-gradient(105deg,#762be0,#a52cff 48%,#087fc9);border:1px solid #c5a2ff66;box-shadow:0 8px 22px #7e32dc44,inset 0 1px #ffffff55}.btn.secondary{background:linear-gradient(130deg,#142849,#111a31);border:1px solid #3d5a87;color:#e7f5ff}.btn.ghost{border-color:#6c55a6;color:#e8d9ff}.chip{background:#0c1730;border-color:#34466e;color:#c7d4ef}.chip.active{background:linear-gradient(120deg,#3a1764,#12395a);border-color:#b16cff;box-shadow:0 0 15px #9c4dff35}.back{background:linear-gradient(120deg,#142849,#15152f);border-color:#405a86;color:#dceaff}
-.v7-mark{border-radius:15px;background:linear-gradient(135deg,#a52cff,#087fc9 72%,#19d9ff);box-shadow:0 0 25px #8b4cff88,inset 0 1px 5px #fff8}.v7-welcome{border-radius:24px;border-color:#8155d8;background:linear-gradient(110deg,#321064 0%,#121c42 55%,#063a69 100%);box-shadow:0 12px 30px #07020f88,0 0 25px #8b35ff35}.v7-system{border-radius:18px;box-shadow:0 0 20px #00d6c33b,inset 0 1px #ffffff20}.v7-menu-card{border-radius:21px;min-height:116px;box-shadow:inset 0 1px #ffffff25,0 9px 20px #0006,0 0 14px #218dff16}.v7-menu-card:focus-visible,.v7-actions button:focus-visible,.btn:focus-visible{outline:2px solid var(--sv-cyan);outline-offset:3px}.v7-premium-banner{border-radius:23px;box-shadow:0 0 26px #8b2cff44,inset 0 1px #ffffff22}.v7-info{border-radius:21px;box-shadow:inset 0 1px #ffffff16,0 10px 24px #0005}.v7-nav{border-top:1px solid #3a4e78;background:rgba(5,10,24,.93);backdrop-filter:var(--sv-glass);-webkit-backdrop-filter:var(--sv-glass)}
-.stylecard,.charcard{border-radius:18px;border-color:#3b4f78;background:linear-gradient(145deg,#152444,#0a1224);box-shadow:inset 0 1px #ffffff17,0 8px 18px #0005}.stylecard.active,.charcard.selected{border-color:#bd8cff;box-shadow:0 0 0 1px #a78bfa66,0 0 22px #a52cff35}.charcard .art{background:radial-gradient(circle at 50% 30%,#263d70,#0a1224 75%)}.charcard .art img{object-fit:cover}.storytitle{color:#f3eaff}.choice{background:#101c35;border-color:#354d78;border-radius:13px}.listitem{padding:15px}.footer{color:#7484a5}
-.reference-character-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.reference-character{position:relative;overflow:hidden;min-width:0;padding:0;text-align:left;color:#f7f8ff;border-radius:17px;border:1px solid #49618e;background:linear-gradient(150deg,#18294d,#080f20);box-shadow:inset 0 1px #ffffff22,0 8px 18px #0005}.reference-character img{display:block;width:100%;height:166px;object-fit:cover;object-position:center 24%}.reference-character .ref-copy{padding:10px 11px 12px}.reference-character b{display:block;font-size:12px;letter-spacing:.5px}.reference-character small{display:block;margin-top:4px;color:#aebddd;font-size:9px;line-height:1.4}.reference-character .ref-color{display:inline-block;margin-top:8px;font-size:8px;letter-spacing:1px;color:#8feaff}.reference-character:active{transform:scale(.98)}.reference-intro{padding:13px 14px;border:1px solid #3c5b89;border-radius:15px;background:linear-gradient(110deg,#131e3b,#10132b);font-size:10px;color:#b9c8e4;line-height:1.6;margin-bottom:12px}.reference-intro b{color:#e9ddff}
-@media(min-width:520px){.reference-character-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.reference-character img{height:190px}}
-@media(max-width:370px){.app{padding-left:11px;padding-right:11px}.reference-character img{height:142px}.panel{padding:13px}.v7-menu-card{min-height:100px}}
-@media(prefers-reduced-motion:no-preference){.v7-menu-card,.reference-character,.btn{transition:transform .2s ease,filter .2s ease,box-shadow .2s ease}.v7-menu-card:active,.reference-character:active,.btn:active{filter:brightness(1.16)}.v7-welcome{animation:svCardIn .55s ease both}.v7-system{animation:svCardIn .65s ease both}@keyframes svCardIn{from{opacity:.5;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}}
+/* Library */
+.tabs{display:flex;padding:4px;gap:4px;border-radius:12px;background:var(--surface);border:1px solid var(--line)}
+.tabs button{flex:1;height:36px;border-radius:9px;font-size:13px;color:var(--muted);font-weight:500}
+.tabs button[aria-selected="true"]{background:var(--surface-2);color:var(--frost);box-shadow:inset 0 0 0 1px var(--line-2)}
+.list{display:flex;flex-direction:column;gap:8px}
+.item{display:flex;gap:12px;align-items:center;padding:12px}
+.item .thumb{width:48px;height:48px;border-radius:10px;overflow:hidden;flex-shrink:0;background:var(--surface-2);display:grid;place-items:center}
+.item .thumb img{width:100%;height:100%;object-fit:cover;object-position:50% 15%}
+.item .thumb svg.lucide{color:var(--brass)}
+.item .txt{flex:1;min-width:0}
+.item .txt b{display:block;font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.item .txt span{font-size:12px;color:var(--muted)}
+.empty{padding:32px 16px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--muted);font-size:13.5px}
+.empty svg.lucide{width:26px;height:26px;color:var(--line-2)}
 
+/* Updates */
+.log{display:flex;flex-direction:column}
+.log-item{display:grid;grid-template-columns:72px 1fr;gap:12px;padding:14px 16px}
+.log-item+.log-item{border-top:1px solid var(--line)}
+.log-item time{font-family:var(--mono);font-size:11.5px;color:var(--muted);padding-top:2px}
+.log-item b{display:block;font-size:14px;font-weight:600}
+.log-item p{font-size:13px;color:var(--muted);margin-top:2px}
+.badge{display:inline-block;font-family:var(--mono);font-size:10px;letter-spacing:.08em;padding:2px 6px;border-radius:5px;border:1px solid var(--line-2);color:var(--brass);margin-left:6px;vertical-align:2px}
 
-.app > .top{display:none!important}
+/* Settings */
+.set{display:flex;flex-direction:column}
+.set-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px}
+.set-row+.set-row{border-top:1px solid var(--line)}
+.set-row b{display:block;font-size:14px;font-weight:500}
+.set-row span{font-size:12.5px;color:var(--muted)}
+.switch{width:44px;height:26px;border-radius:999px;background:var(--surface-2);border:1px solid var(--line-2);position:relative;flex-shrink:0;transition:background .2s}
+.switch::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:var(--muted);transition:transform .25s,background .2s}
+.switch[aria-checked="true"]{background:var(--berry);border-color:var(--berry)}
+.switch[aria-checked="true"]::after{transform:translateX(18px);background:var(--frost)}
 
-</style><link rel="stylesheet" href="christmas-cyber.css">
-</head><body>
-<!-- STORYVERSE INTRO SCREEN V1 -->
+/* Bottom nav */
+.nav{position:fixed;z-index:30;left:50%;transform:translateX(-50%);bottom:max(10px,env(safe-area-inset-bottom));width:min(528px,calc(100% - 24px));height:var(--nav-h);border-radius:20px;background:rgba(20,23,29,.82);backdrop-filter:blur(16px) saturate(1.2);border:1px solid var(--line-2);display:grid;grid-template-columns:repeat(5,1fr);align-items:center;padding:0 6px}
+.nav button{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:10.5px;color:var(--muted);height:100%;justify-content:center;transition:color .2s}
+.nav button.on{color:var(--frost)}
+.nav button.on svg.lucide{color:var(--brass)}
+.nav svg.lucide{width:21px;height:21px}
+.nav .create span.box{width:48px;height:48px;border-radius:15px;background:var(--berry);display:grid;place-items:center;color:var(--frost)}
+.nav .create svg.lucide{color:var(--frost)!important;width:22px;height:22px}
+
+/* Sheet */
+.scrim{position:fixed;inset:0;z-index:40;background:rgba(5,6,8,.6);backdrop-filter:blur(4px);opacity:0;pointer-events:none;transition:opacity .3s}
+.scrim.on{opacity:1;pointer-events:auto}
+.sheet{position:fixed;z-index:41;left:50%;bottom:0;width:min(560px,100%);max-height:92vh;overflow-y:auto;transform:translate(-50%,104%);transition:transform .45s cubic-bezier(.2,.8,.2,1);background:#14171d;border:1px solid var(--line-2);border-bottom:0;border-radius:22px 22px 0 0;scrollbar-width:none}
+.sheet.on{transform:translate(-50%,0)}
+.sheet .grab{width:38px;height:4px;border-radius:2px;background:var(--line-2);margin:10px auto}
+.sheet-img{position:relative;aspect-ratio:4/4.2;margin:0 12px;border-radius:16px;overflow:hidden}
+.sheet-img img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.sheet-img::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,#14171d)}
+.sheet-close{position:absolute;z-index:2;top:10px;right:10px;background:rgba(14,17,22,.6);backdrop-filter:blur(6px)}
+.sheet-body{padding:0 20px 28px;margin-top:-34px;position:relative;z-index:2;display:flex;flex-direction:column;gap:16px}
+.sheet-body h2{font-stretch:125%;font-weight:800;font-size:26px;line-height:1.02;text-transform:uppercase}
+.kv{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.kv div{padding:10px;border-radius:10px;background:var(--surface-2)}
+.kv span{display:block;font-size:11px;color:var(--muted)}
+.kv b{font-size:13px;font-weight:600}
+.meter{display:flex;flex-direction:column;gap:10px}
+.meter div{display:grid;grid-template-columns:86px 1fr 28px;align-items:center;gap:10px;font-size:12.5px;color:var(--muted)}
+.meter i{height:4px;border-radius:2px;background:var(--surface-2);overflow:hidden;position:relative}
+.meter i::after{content:"";position:absolute;inset:0;width:var(--v);background:var(--frost)}
+.meter em{font-style:normal;font-family:var(--mono);font-size:11.5px;color:var(--frost);text-align:right}
+.big-swatch{display:flex;gap:8px}
+.big-swatch div{flex:1;display:flex;flex-direction:column;gap:6px}
+.big-swatch i{height:34px;border-radius:8px;border:1px solid var(--line)}
+.big-swatch code{font-family:var(--mono);font-size:10.5px;color:var(--muted)}
+
+/* Intro */
+.intro{position:fixed;inset:0;z-index:60;background:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;transition:opacity .6s,visibility .6s}
+.intro.out{opacity:0;visibility:hidden}
+.intro .logo{font-stretch:125%;font-weight:800;font-size:30px;letter-spacing:.08em;display:flex;gap:10px;align-items:center}
+.intro .logo em{font-style:normal;font-family:var(--mono);font-size:13px;font-weight:600;padding:4px 7px;border:1px solid var(--brass);color:var(--brass);border-radius:6px;letter-spacing:.04em}
+.intro .sub{font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:var(--muted);text-transform:uppercase}
+.load{width:160px;height:2px;background:var(--surface-2);border-radius:2px;overflow:hidden}
+.load i{display:block;height:100%;width:0;background:var(--brass);animation:ld 1.8s cubic-bezier(.6,0,.2,1) forwards}
+@keyframes ld{to{width:100%}}
+.intro .skip{position:absolute;bottom:32px;font-size:13px;color:var(--muted);display:inline-flex;align-items:center;gap:4px}
+
+/* New year */
+.ny{position:fixed;inset:0;z-index:70;background:rgba(8,9,12,.88);display:none;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:24px}
+.ny.on{display:flex;animation:in .6s both}
+#fw{position:absolute;inset:0;pointer-events:none}
+.ny .eyebrow{color:var(--brass);position:relative}
+.ny h2{position:relative;font-stretch:125%;font-weight:800;font-size:clamp(34px,10vw,56px);line-height:.95;text-transform:uppercase}
+.ny p{position:relative;color:var(--muted);max-width:34ch}
+.ny .btn{position:relative;margin-top:8px}
+
+.toast{position:fixed;z-index:80;left:50%;bottom:calc(var(--nav-h) + 26px);transform:translate(-50%,20px);opacity:0;padding:10px 16px;border-radius:12px;background:var(--frost);color:var(--ink);font-size:13px;font-weight:600;transition:all .3s;pointer-events:none;white-space:nowrap}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+body.calm *,body.calm *::before,body.calm *::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+</style>
+
+<style>
+#intro-screen{position:fixed;inset:0;z-index:99999;background:#080b16;display:flex;align-items:center;justify-content:center;overflow:hidden;color:#fff}
+#intro-video{position:absolute;width:100%;height:100%;object-fit:cover}
+.intro-brand{position:absolute;top:12%;font-size:clamp(22px,5vw,38px);font-weight:900;letter-spacing:4px;text-shadow:0 2px 18px #000}
+.intro-bottom{position:absolute;bottom:9%;text-align:center;width:90%}
+.intro-caption{letter-spacing:3px;font-size:12px;margin-bottom:12px}
+#intro-status{font-size:11px;letter-spacing:2px;margin-bottom:16px}
+#intro-start{display:none;padding:13px 25px;border:1px solid #8b7cff;border-radius:30px;background:#17172c;color:white;font-weight:800}
+#intro-start.visible{display:inline-block}
+</style>
+
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+
+<!-- STORYVERSE VIDEO INTRO V8 -->
 <div id="intro-screen">
-  <video id="intro-video" autoplay muted playsinline preload="auto"
-    disablepictureinpicture controlslist="nodownload noplaybackrate nofullscreen">
-    <source src="video/intro.mp4" type="video/mp4">
-  </video>
-  <div class="intro-brand">✦ STORYVERSE AI ✦</div>
-  <div class="intro-bottom">
-    <div class="intro-caption">YOUR STORY • YOUR UNIVERSE</div>
-    <div id="intro-status">MEMUAT INTRO...</div>
-    <button id="intro-start" type="button" onclick="enterStoryverse()">✦ MULAI SEKARANG ✦</button>
-  </div>
+<video id="intro-video" autoplay muted playsinline preload="auto">
+<source src="video/intro.mp4" type="video/mp4">
+</video>
+<div class="intro-brand">✦ STORYVERSE AI ✦</div>
+<div class="intro-bottom">
+<div class="intro-caption">YOUR STORY • YOUR UNIVERSE</div>
+<div id="intro-status">MEMUAT INTRO...</div>
+<button id="intro-start" type="button" onclick="enterStoryverse()">✦ MULAI SEKARANG ✦</button>
 </div>
-
-<main class="app">
-<header class="top"><div class="brand"><div class="logo">✧</div><div><b>STORYVERSE AI</b><small>CREATIVE STORY STUDIO</small></div></div><div class="pill">● OFFLINE READY</div></header>
-<section id="updates" class="page"><button class="back" onclick="showPage('home')">← BERANDA</button>
-<div class="hero"><div class="eyebrow">✦ PUSAT APLIKASI / SISTEM</div><h1>PEMBARUAN <span>APLIKASI</span></h1><p>Periksa versi terbaru, lihat catatan pembaruan, dan bagikan tautan unduhan APK.</p></div>
-<div class="update-hero"><span class="version-tag">STORYVERSE AI • ANDROID</span><h2 style="font-size:23px;margin:13px 0 5px">Selalu gunakan versi terbaru.</h2><p class="tiny" style="font-size:10px;line-height:1.6">Versi aplikasi saat ini: <b id="currentVersion">1.3.0</b></p><button class="btn full" onclick="checkForUpdates()">↻ PERIKSA PEMBARUAN</button></div>
-<div class="panel"><div class="panelhead"><b>STATUS PEMBARUAN</b><span class="tiny" id="updateChecked">BELUM DIPERIKSA</span></div><div id="updateStatus" class="update-status">Atur alamat manifest update satu kali. Setelah itu aplikasi dapat memeriksa versi baru saat kamu membuka menu ini.</div><div id="updateDetails" style="display:none;margin-top:12px"><div class="meta">VERSI TERBARU</div><div id="latestVersion" class="storytitle">—</div><p id="updateNotes" class="storytext"></p><button class="btn full" onclick="downloadLatestApk()">UNDUH APK TERBARU</button><button class="btn secondary full" style="margin-top:8px" onclick="shareLatestApk()">BAGIKAN TAUTAN APK</button></div></div>
-<div class="panel"><div class="panelhead"><b>PENGATURAN UPDATE</b><span class="tiny">CUKUP SET SEKALI</span></div><div class="field"><label>URL UPDATE MANIFEST (JSON)</label><input id="manifestUrl" class="control" inputmode="url" placeholder="https://domain-kamu.com/storyverse/version.json"></div><button class="btn secondary full" onclick="saveUpdateConfig()">SIMPAN URL UPDATE</button><p class="tiny" style="line-height:1.7;margin-top:12px">File JSON berisi versionCode, versionName, changelog, dan apkUrl. Simpan file ini di hosting HTTPS publik.</p></div>
-<div class="frame-note"><b>✦ CARA MEMPERBARUI APK</b><br>1. Tekan tombol Periksa Pembaruan.<br>2. Jika pembaruan tersedia, tekan Unduh APK Terbaru.<br>3. Buka file APK yang sudah diunduh, lalu ikuti petunjuk Android.<br>4. Gunakan application ID yang sama dan versionCode lebih tinggi agar versi baru dapat dipasang sebagai pembaruan.</div></section>
-<section id="home" class="page active home-v7 sv-home">
-<div class="sv-home-topbar">
-  <div class="v7-brand"><div class="v7-mark">S</div><div><b>STORYVERSE <em>AI</em></b><small>CHRISTMAS CYBER • 2027</small></div></div>
-  <div class="v7-actions"><button aria-label="Pembaruan" onclick="showPage('updates')">♧<i></i></button><button aria-label="Pengaturan" onclick="showPage('updates')">⚙</button></div>
 </div>
-
-<div class="v7-welcome sv-hero-banner">
-  <div class="v7-welcome-copy">
-    <span class="v7-crown">❄</span>
-    <div class="sv-hero-kicker">WELCOME TO YOUR UNIVERSE</div>
-    <b>Bangun Semestamu.</b>
-    <p>Ciptakan karakter, tulis kisah, dan hidupkan imajinasimu dalam satu dunia.</p>
-    <span class="v7-premium-tag">✦ CHRISTMAS CYBER 2027</span>
-  </div>
-  <div class="v7-welcome-art"><img src="christmas/characters/eternal-snow-queen.webp" alt="Eternal Snow Queen"></div>
-  <span class="v7-welcome-arrow">✦</span>
-</div>
-
-
-<div class="sv-v6-time" id="sv-v6-time">
-  <div class="sv-time-row">
-    <div>
-      <div class="sv-clock"><span id="svClock">--:--</span><small id="svSeconds">--</small></div>
-      <div class="sv-date" id="svDate">Memuat tanggal...</div>
+<div class="app">
+  <header class="top">
+    <button class="brand" data-go="home" aria-label="STORYVERSE AI, ke beranda">
+      <span class="mark">SV</span>
+      <span class="word"><b>STORYVERSE</b><span>Christmas Cyber</span></span>
+    </button>
+    <div class="top-actions">
+      <button class="icon-btn" data-go="updates" aria-label="Pembaruan"><i data-lucide="bell"></i><span class="pip"></span></button>
+      <button class="icon-btn" data-go="settings" aria-label="Setelan"><i data-lucide="sliders-horizontal"></i></button>
     </div>
-    <div class="sv-zone">WIB<b>UTC+7</b></div>
-  </div>
-  <div class="sv-countdown">
-    <div class="sv-countdown-title">MENUJU TAHUN 2027 ✦</div>
-    <div class="sv-countdown-grid">
-      <div><b id="svDays">00</b><small>HARI</small></div>
-      <div><b id="svHours">00</b><small>JAM</small></div>
-      <div><b id="svMinutes">00</b><small>MENIT</small></div>
-      <div><b id="svSecs">00</b><small>DETIK</small></div>
-    </div>
-  </div>
-</div>
-<div class="v7-system">
-  <span class="v7-check">✓</span>
-  <div><b>Sistem Berjalan Normal</b><small>Studio kreatif siap digunakan</small></div>
-  <span class="v7-bars">▂▄▆█</span>
-</div>
+  </header>
 
-<div class="sv-home-section">
-  <div class="sv-section-title">
-    <div><small>CREATIVE WORKSPACE</small><b>Jelajahi Studio</b></div>
-    <span>06 FITUR</span>
-  </div>
-  <div class="v7-menu-grid sv-feature-grid">
-    <button class="v7-menu-card v7-purple" onclick="showPage('characters')"><span>♟</span><b>Studio Karakter</b><small>Rancang tokoh original</small></button>
-    <button class="v7-menu-card v7-blue" onclick="showPage('generator')"><span>✧</span><b>Generator Cerita</b><small>Ubah ide jadi kisah</small></button>
-    <button class="v7-menu-card v7-pink" onclick="showPage('video');refreshVideoOptions()"><span>▣</span><b>Studio Video</b><small>Susun adegan sinematik</small></button>
-    <button class="v7-menu-card v7-green" onclick="showPage('world')"><span>⬡</span><b>Pembangun Dunia</b><small>Ciptakan semesta baru</small></button>
-    <button class="v7-menu-card v7-gold" onclick="showPage('library')"><span>▤</span><b>Perpustakaan</b><small>Simpan semua karyamu</small></button>
-    <button class="v7-menu-card v7-violet" onclick="showPage('updates')"><span>⟳</span><b>Pembaruan</b><small>Info versi aplikasi</small></button>
-  </div>
-</div>
+  <main>
+    <!-- HOME -->
+    <section class="view active" id="v-home" aria-label="Beranda">
+      <div class="hero" id="hero" aria-roledescription="carousel" aria-label="Karakter unggulan">
+        <div id="slides"></div>
+        <div class="hero-top">
+          <span class="tag"><i class="dot"></i>Edisi Natal 2027</span>
+          <span class="hero-idx" id="heroIdx">02 <span>/ 10</span></span>
+        </div>
+        <div class="hero-body">
+          <span class="eyebrow" id="heroRole">Ratu · Api Natal</span>
+          <h1 class="hero-name" id="heroName">Christmas Crimson Empress</h1>
+          <p class="hero-desc" id="heroDesc"></p>
+          <div class="hero-cta">
+            <button class="btn btn-primary" id="heroStory"><i data-lucide="pen-line"></i>Mulai Cerita</button>
+            <button class="btn btn-ghost" id="heroProfile">Profil</button>
+          </div>
+          <div class="bars" id="bars" role="tablist" aria-label="Pilih karakter"></div>
+        </div>
+      </div>
 
-<div class="sv-character-feature">
-  <div class="sv-section-title">
-    <div><small>SEASONAL COLLECTION</small><b>Karakter Pilihan</b></div>
-    <button onclick="showPage('characters')">LIHAT 10 KARAKTER ↗</button>
-  </div>
-  <div class="sv-feature-characters">
-    <button onclick="showPage('characters')" class="sv-feature-character">
-      <img src="christmas/characters/christmas-crimson-empress.webp" alt="Christmas Crimson Empress">
-      <span><b>Crimson Empress</b><small>FIRE • ROYAL</small></span>
-    </button>
-    <button onclick="showPage('characters')" class="sv-feature-character">
-      <img src="christmas/characters/frost-prince.webp" alt="Frost Prince">
-      <span><b>Frost Prince</b><small>ICE • CYBER</small></span>
-    </button>
-    <button onclick="showPage('characters')" class="sv-feature-character">
-      <img src="christmas/characters/aurora-witch.webp" alt="Aurora Witch">
-      <span><b>Aurora Witch</b><small>MAGIC • WINTER</small></span>
-    </button>
-  </div>
-</div>
+      <div class="panel time">
+        <div class="time-row">
+          <div>
+            <div class="clock" id="clock" aria-live="off">--:--<small id="sec">--</small></div>
+            <div class="date" id="date">—</div>
+          </div>
+          <div class="zone">WIB<b>UTC+7</b></div>
+        </div>
+        <div class="cd-wrap">
+          <div class="cd-label"><span class="eyebrow">Menuju 1 Januari 2027</span><i data-lucide="sparkle" style="color:var(--brass);width:15px;height:15px"></i></div>
+          <div class="cd" aria-label="Hitung mundur tahun baru">
+            <div><b id="cdD">00</b><span>Hari</span></div>
+            <div><b id="cdH">00</b><span>Jam</span></div>
+            <div><b id="cdM">00</b><span>Menit</span></div>
+            <div><b id="cdS">00</b><span>Detik</span></div>
+          </div>
+        </div>
+      </div>
 
-<div class="v7-premium-banner sv-premium-panel">
-  <div>
-    <span>♛ PENGALAMAN EKSKLUSIF</span>
-    <b>Masuki<br><em>Mode Kreator</em></b>
-    <small>Semua ide besar dimulai dari satu langkah.</small>
-    <button onclick="showPage('generator')">MULAI BERKREASI&nbsp; ↗</button>
-  </div>
-  <div class="v7-premium-art">✦</div>
-</div>
+      <div class="status" role="status">
+        <span class="live"><i></i>Sistem normal</span><span class="sep"></span>
+        <span>Engine <em>Nova-27</em></span><span class="sep"></span>
+        <span>Latensi <em id="lat">42 ms</em></span><span class="sep"></span>
+        <span>Server <em>JKT-01</em></span>
+      </div>
 
-<div class="sv-home-bottom">
-  <div class="sv-section-title"><div><small>YOUR CREATIVE JOURNEY</small><b>Statistik Kreativitas</b></div></div>
-  <div class="stats">
-    <div class="stat"><strong id="storyCount">0</strong><small>CERITA</small></div>
-    <div class="stat"><strong id="charCount">0</strong><small>KARAKTER</small></div>
-    <div class="stat"><strong id="worldCount">0</strong><small>DUNIA</small></div>
+      <div class="sec">
+        <div class="sec-head"><h2 class="sec-title">Studio</h2></div>
+        <div class="menu">
+          <button class="panel tile hot" data-go="story"><i data-lucide="pen-line"></i><div><b>Cerita</b><span>Generator naskah</span></div></button>
+          <button class="panel tile" data-go="characters"><i data-lucide="user-round"></i><div><b>Karakter</b><span>Studio tokoh</span></div></button>
+          <button class="panel tile" data-go="video"><i data-lucide="clapperboard"></i><div><b>Video</b><span>Adegan animasi</span></div></button>
+          <button class="panel tile" data-go="world"><i data-lucide="mountain-snow"></i><div><b>Dunia</b><span>Peta & faksi</span></div></button>
+          <button class="panel tile" data-go="library"><i data-lucide="library"></i><div><b>Library</b><span>Arsip karya</span></div></button>
+          <button class="panel tile" data-go="updates"><i data-lucide="radio"></i><div><b>Pembaruan</b><span>Versi 1.3.0 · Build 4</span></div></button>
+        </div>
+      </div>
+
+      <div class="sec">
+        <div class="sec-head"><h2 class="sec-title">Roster Natal</h2><button class="link" data-go="characters">Lihat semua<i data-lucide="chevron-right"></i></button></div>
+        <div class="strip" id="strip"></div>
+      </div>
+
+      <div class="panel prime">
+        <div class="prime-img"><img src="./v6-art/azure-dragon.jpg" alt="" loading="lazy" /></div>
+        <div class="prime-body">
+          <span class="eyebrow">Prime · Promo Natal</span>
+          <h3>Render tanpa antre.</h3>
+          <p>Video 1080p, cerita panjang, dan slot karakter tanpa batas.</p>
+          <div class="price"><b>Rp29.000</b><s>Rp49.000</s><span style="font-size:11px;color:var(--muted)">/bln</span></div>
+          <button class="btn btn-light" id="btnPrime">Klaim promo</button>
+        </div>
+      </div>
+
+      <div class="sec">
+        <div class="sec-head"><h2 class="sec-title">Aktivitas kamu</h2></div>
+        <div class="panel stats">
+          <div class="stat"><b id="stStory">0</b><span>Cerita</span></div>
+          <div class="stat"><b id="stChar">0</b><span>Karakter</span></div>
+          <div class="stat"><b id="stWorld">0</b><span>Dunia</span></div>
+        </div>
+        <div class="panel about"><span><b>STORYVERSE AI</b> v5.0.0 · build 2712</span><span>Bahasa Indonesia</span></div>
+      </div>
+    </section>
+
+    <!-- STORY -->
+    <section class="view" id="v-story" aria-label="Generator Cerita">
+      <div class="page-head"><span class="eyebrow">Studio · Cerita</span><h1>Tulis malam Natal yang belum pernah terjadi.</h1></div>
+      <form class="panel form" id="storyForm">
+        <label class="field"><span>Ide cerita</span><textarea class="textarea" id="storyPrompt" required maxlength="400" placeholder="Seorang ratu mencuri bintang terakhir dari langit kota, tepat sebelum lonceng tengah malam..."></textarea></label>
+        <div class="field"><span>Genre</span><div class="chips" id="genreChips"></div></div>
+        <div class="field"><span>Tokoh utama</span><div class="faces" id="storyFaces"></div></div>
+        <label class="field"><span>Panjang <b id="lenVal">Sedang</b></span><input type="range" id="storyLen" min="1" max="3" value="2" /></label>
+        <button class="btn btn-primary btn-block" type="submit" id="storyBtn"><i data-lucide="pen-line"></i>Tulis cerita</button>
+      </form>
+      <div class="panel output" id="storyOut" aria-live="polite">
+        <span class="eyebrow" id="storyMeta"></span>
+        <h3 id="storyTitle"></h3>
+        <div class="text" id="storyText"></div>
+        <div class="actions">
+          <button class="btn btn-brass" id="saveStory"><i data-lucide="bookmark"></i>Simpan</button>
+          <button class="btn btn-ghost" id="copyStory"><i data-lucide="copy"></i>Salin</button>
+          <button class="btn btn-ghost" id="regenStory"><i data-lucide="rotate-ccw"></i>Ulangi</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- STORYVERSE READER V8 ADAPTER -->
+<section class="view" id="v-reader" aria-label="Pembaca Cerita">
+  <div class="page-head">
+    <span class="eyebrow">Storyverse · Reader</span>
+    <h1 id="svReaderTitle">Ruang Cerita</h1>
+    <p id="svReaderMeta">Cerita tersimpan dan episode lanjutan.</p>
   </div>
-  <div class="sv-app-info">
-    <span>STORYVERSE AI <b>V7.1.0</b></span>
-    <span>● SEMESTA SIAP DIJELAJAHI</span>
+  <div class="panel form" id="readerContent">
+    <p class="muted">Pilih cerita dari Library untuk mulai membaca.</p>
   </div>
-</div>
-<div class="footer">STORYVERSE AI • CERITAMU, SEMESTAMU</div>
+  <div class="row">
+    <button class="btn btn-ghost" type="button" data-go="library">Kembali ke Library</button>
+    <button class="btn btn-primary" type="button" id="svContinueStory">Lanjutkan cerita</button>
+  </div>
 </section>
-<section id="generator" class="page"><button class="back" onclick="showPage('home')">← BERANDA</button><div class="hero"><div class="eyebrow">✦ MESIN KREATIF / 01</div><h1>PEMBUAT <span>CERITA</span></h1><p>Isi detail sederhana. Mesin cerita lokal akan menyusun draft original untukmu.</p></div>
-<div class="panel"><div class="field"><label>JUDUL CERITA</label><input id="storyTitle" class="control" placeholder="Contoh: Kota di Balik Kabut"></div><div class="field"><label>GENRE</label><div class="chiprow" id="genres"><button class="chip active" data-v="Fantasi">Fantasi</button><button class="chip" data-v="Horor misteri">Horor misteri</button><button class="chip" data-v="Petualangan">Petualangan</button><button class="chip" data-v="Sci-fi">Sci-fi</button><button class="chip" data-v="Komedi absurd">Komedi absurd</button><button class="chip" data-v="Drama">Drama</button></div></div><div class="field"><label>KARAKTER UTAMA</label><input id="heroName" class="control" placeholder="Nama tokoh utama" value="Arka"></div><div class="field"><label>IDE / PREMIS CERITA</label><textarea id="premise" class="control" placeholder="Ceritakan ide singkatmu...">Seorang remaja menemukan peta yang berubah setiap tengah malam.</textarea></div><div class="row"><div class="field"><label>GAYA CERITA</label><select id="tone" class="control"><option>Sinema dan imersif</option><option>Absurd dan lucu</option><option>Gelap dan misterius</option><option>Hangat dan emosional</option><option>Epik dan heroik</option></select></div><div class="field"><label>PANJANG DRAFT</label><select id="length" class="control"><option value="short">Pendek</option><option value="medium" selected>Sedang</option><option value="long">Panjang</option></select></div></div><button class="btn full" onclick="generateStory()">✦ BUAT CERITA</button></div><div id="generated"></div></section>
-<section id="characters" class="page"><button class="back" onclick="showPage('home')">← BERANDA</button><div class="hero"><div class="eyebrow">✦ DESAIN KARAKTER / 03</div><h1>KARTU <span>KARAKTER</span></h1><p>Buat karakter dari prompt, pilih desain favorit seperti memilih kartu koleksi, lalu gunakan karakter itu di adegan video.</p></div>
-<div id="officialCharacterGallery">
-<div class="panelhead"><b>✦ KARAKTER RESMI STORYVERSE</b><span class="tiny">6 KOLEKSI</span></div>
-<div class="reference-intro"><b>Koleksi Karakter</b><br>Pilih salah satu artwork untuk mengisi nama dan prompt awal di Pembuat Karakter. Kamu tetap bisa mengubah semuanya sebelum menekan Buat Karakter.</div>
-<div class="reference-character-grid">
-<button class="reference-character" type="button"
-onclick="document.getElementById('charName').value='Kai Storm';document.getElementById('charPromptInput').value='Buat karakter original bernama Kai Storm. Kembangkan desain karakter yang cocok untuk semesta STORYVERSE AI.';document.getElementById('charPromptInput').focus();toast('Kai Storm dipilih')">
-<img src="characters/01-KAI-STORM.jpg" alt="Kai Storm" loading="lazy">
-<span class="ref-copy"><b>Kai Storm</b><small>Karakter resmi STORYVERSE AI</small><span class="ref-color">PILIH KARAKTER ↗</span></span>
-</button>
-<button class="reference-character" type="button"
-onclick="document.getElementById('charName').value='Rin Aoi';document.getElementById('charPromptInput').value='Buat karakter original bernama Rin Aoi. Kembangkan desain karakter yang cocok untuk semesta STORYVERSE AI.';document.getElementById('charPromptInput').focus();toast('Rin Aoi dipilih')">
-<img src="characters/02-RIN-AOI.jpg" alt="Rin Aoi" loading="lazy">
-<span class="ref-copy"><b>Rin Aoi</b><small>Karakter resmi STORYVERSE AI</small><span class="ref-color">PILIH KARAKTER ↗</span></span>
-</button>
-<button class="reference-character" type="button"
-onclick="document.getElementById('charName').value='Arga Zenith';document.getElementById('charPromptInput').value='Buat karakter original bernama Arga Zenith. Kembangkan desain karakter yang cocok untuk semesta STORYVERSE AI.';document.getElementById('charPromptInput').focus();toast('Arga Zenith dipilih')">
-<img src="characters/03-ARGA-ZENITH.jpg" alt="Arga Zenith" loading="lazy">
-<span class="ref-copy"><b>Arga Zenith</b><small>Karakter resmi STORYVERSE AI</small><span class="ref-color">PILIH KARAKTER ↗</span></span>
-</button>
-<button class="reference-character" type="button"
-onclick="document.getElementById('charName').value='Luna Sky';document.getElementById('charPromptInput').value='Buat karakter original bernama Luna Sky. Kembangkan desain karakter yang cocok untuk semesta STORYVERSE AI.';document.getElementById('charPromptInput').focus();toast('Luna Sky dipilih')">
-<img src="characters/04-LUNA-SKY.jpg" alt="Luna Sky" loading="lazy">
-<span class="ref-copy"><b>Luna Sky</b><small>Karakter resmi STORYVERSE AI</small><span class="ref-color">PILIH KARAKTER ↗</span></span>
-</button>
-<button class="reference-character" type="button"
-onclick="document.getElementById('charName').value='Mira Nova';document.getElementById('charPromptInput').value='Buat karakter original bernama Mira Nova. Kembangkan desain karakter yang cocok untuk semesta STORYVERSE AI.';document.getElementById('charPromptInput').focus();toast('Mira Nova dipilih')">
-<img src="characters/05-MIRA-NOVA.jpg" alt="Mira Nova" loading="lazy">
-<span class="ref-copy"><b>Mira Nova</b><small>Karakter resmi STORYVERSE AI</small><span class="ref-color">PILIH KARAKTER ↗</span></span>
-</button>
-<button class="reference-character" type="button"
-onclick="document.getElementById('charName').value='Nexi';document.getElementById('charPromptInput').value='Buat karakter original bernama Nexi. Kembangkan desain karakter yang cocok untuk semesta STORYVERSE AI.';document.getElementById('charPromptInput').focus();toast('Nexi dipilih')">
-<img src="characters/06-NEXI.jpg" alt="Nexi" loading="lazy">
-<span class="ref-copy"><b>Nexi</b><small>Karakter resmi STORYVERSE AI</small><span class="ref-color">PILIH KARAKTER ↗</span></span>
-</button>
-</div>
+
+<!-- CHARACTERS -->
+    <section class="view" id="v-characters" aria-label="Studio Karakter">
+      <div class="page-head"><span class="eyebrow">Studio · Karakter</span><h1>Roster Christmas Cyber</h1><p>Sembilan karakter resmi edisi Natal 2027. Ketuk untuk melihat profil.</p></div>
+      <div class="chips scroll" id="charFilter"></div>
+      <div class="grid" id="charGrid"></div>
+      <div class="sec">
+        <div class="sec-head"><h2 class="sec-title">Buat karakter baru</h2></div>
+        <form class="panel form" id="charForm">
+          <label class="field"><span>Nama</span><input class="input" id="cName" required maxlength="40" placeholder="Nama karakter" /></label>
+          <div class="row">
+            <label class="field"><span>Peran</span><select class="select" id="cRole"><option>Pahlawan</option><option>Antagonis</option><option>Mentor</option><option>Pengembara</option></select></label>
+            <label class="field"><span>Elemen</span><select class="select" id="cEl"><option>Es</option><option>Api</option><option>Cahaya</option><option>Bintang</option></select></label>
+          </div>
+          <label class="field"><span>Sifat & kekuatan</span><textarea class="textarea" id="cTrait" maxlength="300" style="min-height:80px" placeholder="Pengendali es, setia, menyimpan rahasia masa lalu"></textarea></label>
+          <div class="field"><span>Referensi visual</span><div class="faces" id="charFaces"></div></div>
+          <button class="btn btn-primary btn-block" type="submit"><i data-lucide="user-round-plus"></i>Simpan karakter</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- STORYVERSE AI CHARACTER V8 -->
+<div class="sec" id="svCharacterStudio">
+  <div class="sec-head">
+    <h2 class="sec-title">AI Character Studio</h2>
+  </div>
+  <div class="panel form">
+    <label class="field">
+      <span>Nama karakter AI</span>
+      <input class="input" id="svCharName" maxlength="40" placeholder="Nama karakter" />
+    </label>
+    <label class="field">
+      <span>Peran</span>
+      <input class="input" id="svCharRole" maxlength="60" placeholder="Pahlawan, mentor, penjelajah..." />
+    </label>
+    <label class="field">
+      <span>Konsep visual karakter</span>
+      <textarea class="textarea" id="svCharPrompt" maxlength="1000" placeholder="Jelaskan wajah, pakaian, ciri khas, dan kekuatan karakter."></textarea>
+    </label>
+    <label class="field">
+      <span>Palet warna</span>
+      <input class="input" id="svCharPalette" maxlength="100" placeholder="Biru es, perak, putih..." />
+    </label>
+    <div class="field">
+      <span>Gaya visual</span>
+      <div class="chips" id="svCharStyles">
+        <button class="btn btn-ghost" type="button" data-sv-style="2d">2D</button>
+        <button class="btn btn-ghost" type="button" data-sv-style="3d">3D</button>
+        <button class="btn btn-ghost" type="button" data-sv-style="realistic">Realistis</button>
+        <button class="btn btn-ghost" type="button" data-sv-style="anime">Anime</button>
+      </div>
+    </div>
+    <button class="btn btn-primary btn-block" type="button" id="svCreateCharacter">Buat karakter AI</button>
+    <div id="svCharacterResult"></div>
+  </div>
+  <div class="grid" id="svCharacterDeck"></div>
 </div>
 
-<div class="panel"><div class="panelhead"><b>1 / PILIH GAYA KARAKTER</b><span class="tiny">4 GAYA VISUAL</span></div>
-<div class="stylecards">
-<button class="stylecard active" data-style="2d" onclick="setCharacterStyle('2d')"><div class="styleicon">🧩</div><strong>2D DATAR</strong><small>Kartun sederhana, warna tegas, bentuk mudah dikenali.</small></button>
-<button class="stylecard" data-style="3d" onclick="setCharacterStyle('3d')"><div class="styleicon">🪄</div><strong>3D HD</strong><small>Render 3D, tekstur detail, pencahayaan sinematik.</small></button>
-<button class="stylecard" data-style="realistic" onclick="setCharacterStyle('realistic')"><div class="styleicon">📸</div><strong>REALISTIS</strong><small>Tampilan realistis, detail material, dan proporsi alami.</small></button>
-<button class="stylecard" data-style="anime" onclick="setCharacterStyle('anime')"><div class="styleicon">🌸</div><strong>ANIME</strong><small>Ilustrasi anime orisinal dengan ekspresi dan warna dinamis.</small></button>
+    </section>
+
+<!-- VIDEO -->
+    <section class="view" id="v-video" aria-label="Studio Video">
+      <div class="page-head"><span class="eyebrow">Studio · Video</span><h1>Hidupkan adegan.</h1></div>
+      <div class="sec">
+        <div class="screen" id="screen">
+          <img id="vidImg" src="./v6-art/azure-dragon-lg.jpg" alt="Pratinjau adegan" />
+          <div class="hud">
+            <div><span class="rec"><i></i><span id="vidState">SIAP</span></span><span>1080P · 24FPS</span></div>
+            <div><span id="vidName">AZURE DRAGON FROST</span><span id="vidTime">00:00</span></div>
+          </div>
+        </div>
+        <div class="progress"><i id="vidProg"></i></div>
+      </div>
+      <form class="panel form" id="videoForm">
+        <div class="field"><span>Karakter</span><div class="faces" id="vidFaces"></div></div>
+        <label class="field"><span>Deskripsi adegan</span><textarea class="textarea" id="vScene" required maxlength="300" style="min-height:80px" placeholder="Naga biru terbang menembus badai salju di atas menara kota"></textarea></label>
+        <div class="row">
+          <label class="field"><span>Gaya</span><select class="select" id="vStyle"><option>Anime sinematik</option><option>Cel shading</option><option>Malam neon</option></select></label>
+          <label class="field"><span>Durasi</span><select class="select" id="vDur"><option value="5">5 detik</option><option value="10" selected>10 detik</option><option value="15">15 detik</option></select></label>
+        </div>
+        <button class="btn btn-primary btn-block" type="submit" id="vidBtn"><i data-lucide="play"></i>Render video</button>
+      </form>
+    </section>
+
+    <!-- STORYVERSE VIDEO STORYBOARD V8 -->
+<div class="sec" id="svVideoStoryboardPanel">
+  <div class="sec-head">
+    <h2 class="sec-title">AI Video Storyboard</h2>
+  </div>
+  <div class="panel form">
+    <label class="field">
+      <span>Sumber cerita</span>
+      <select class="select" id="svVideoStory">
+        <option value="">Pilih cerita tersimpan</option>
+      </select>
+    </label>
+    <label class="field">
+      <span>Karakter</span>
+      <select class="select" id="svVideoCharacter">
+        <option value="">Pilih karakter</option>
+      </select>
+    </label>
+    <div class="row">
+      <label class="field">
+        <span>Jumlah adegan</span>
+        <select class="select" id="svSceneCount">
+          <option value="3">3 adegan</option>
+          <option value="5" selected>5 adegan</option>
+          <option value="8">8 adegan</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>Durasi tiap adegan</span>
+        <select class="select" id="svSceneDuration">
+          <option value="5">5 detik</option>
+          <option value="10" selected>10 detik</option>
+          <option value="15">15 detik</option>
+        </select>
+      </label>
+    </div>
+    <label class="field">
+      <span>Rasio video</span>
+      <select class="select" id="svVideoRatio">
+        <option value="16:9">16:9 Landscape</option>
+        <option value="9:16">9:16 Portrait</option>
+        <option value="1:1">1:1 Square</option>
+      </select>
+    </label>
+    <button class="btn btn-primary btn-block" type="button" id="svBuildStoryboard">Susun storyboard</button>
+    <div id="svVideoStoryboard"></div>
+    <div class="row">
+      <button class="btn btn-ghost" type="button" id="svCopyVideoPrompts">Salin prompt</button>
+      <button class="btn btn-ghost" type="button" id="svExportVideoPlan">Ekspor rencana</button>
+    </div>
+    <p class="muted">Storyboard menghasilkan naskah dan prompt adegan, bukan file MP4.</p>
+  </div>
 </div>
-<div class="field"><label>PROMPT KARAKTER</label><textarea id="charPromptInput" class="control" placeholder="Contoh: petualang muda berambut perak, mantel biru, membawa tas peta, sifatnya ceria dan berani..."></textarea></div>
-<div class="field"><label>NAMA KARAKTER (BISA DIEDIT)</label><input id="charName" class="control" placeholder="Nama karakter"></div>
-<div class="row"><div class="field"><label>PERAN</label><select id="charRole" class="control"><option>Protagonis</option><option>Antagonis</option><option>Mentor</option><option>Rekan</option><option>Karakter pendukung</option></select></div><div class="field"><label>PALET WARNA</label><select id="charPalette" class="control"><option>Ungu dan cyan</option><option>Merah dan hitam</option><option>Biru dan perak</option><option>Hijau dan cokelat</option><option>Pastel cerah</option><option>Natural</option></select></div></div>
-<button class="btn full" onclick="createCharacter()">✦ BUAT KARTU KARAKTER</button><p class="tiny" style="line-height:1.6;margin-top:10px">Gambar karakter dibuat melalui Cloudflare Workers AI. Pastikan koneksi internet tersedia saat menekan Buat Karakter.</p></div>
-<div class="panel"><div class="panelhead"><b>2 / PILIH KARTU KARAKTER</b><span class="tiny">KETUK UNTUK MEMILIH</span></div><div id="characterDeck" class="carddeck"><div class="empty">Belum ada kartu. Buat karakter dari prompt terlebih dahulu.</div></div><div id="selectedCharacterInfo" class="frame-note" style="margin-top:10px">Belum ada karakter yang dipilih.</div></div>
-<div class="panel"><div class="panelhead"><b>3 / PROMPT GAMBAR</b><span class="tiny">SALIN & GUNAKAN</span></div><div id="characterPrompt" class="control promptout">Prompt karakter akan muncul di sini.</div><button class="btn secondary full" style="margin-top:9px" onclick="copyCharacterPrompt()">SALIN PROMPT GAMBAR</button></div>
-<div class="recommend"><b>✦ REKOMENDASI</b><p>Gunakan satu kartu karakter utama dan pertahankan ciri visualnya di setiap adegan. Nama kartu bisa diganti sesuai nama panggilan dalam cerita. Buat karakter pendukung dengan gaya yang sama agar dunia cerita tetap konsisten.</p></div></section>
-<section id="video" class="page"><button class="back" onclick="showPage('home')">← BERANDA</button><div class="hero"><div class="eyebrow">✦ CERITA MENJADI VIDEO / 04</div><h1>STUDIO <span>VIDEO</span></h1><p>Ubah cerita menjadi storyboard, adegan, arahan kamera, dan prompt video.</p></div>
-<div class="panel"><div class="field"><label>PILIH CERITA</label><select id="videoStory" class="control"></select></div><div class="field"><label>FORMAT VIDEO</label><select id="videoRatio" class="control"><option value="9:16">Vertikal 9:16 — TikTok / Shorts</option><option value="16:9">Landscape 16:9 — YouTube</option><option value="1:1">Square 1:1</option></select></div><div class="row"><div class="field"><label>DURASI TIAP ADEGAN</label><select id="sceneDuration" class="control"><option value="5">5 detik</option><option value="8" selected>8 detik</option><option value="10">10 detik</option></select></div><div class="field"><label>JUMLAH ADEGAN</label><select id="sceneCount" class="control"><option value="4">4 adegan</option><option value="6" selected>6 adegan</option><option value="8">8 adegan</option><option value="10">10 adegan</option></select></div></div><div class="field"><label>KARAKTER YANG DIGUNAKAN</label><select id="videoCharacter" class="control"></select></div><button class="btn full" onclick="buildVideoStoryboard()">✦ SUSUN VIDEO OTOMATIS DARI CERITA</button></div>
-<div id="videoStoryboard"></div><div class="panel"><div class="frame-note"><b>INFORMASI PEMBUATAN VIDEO</b><br>Storyboard dan prompt video dapat disusun otomatis di aplikasi. Untuk membuat file MP4 langsung di APK, diperlukan penyedia AI video yang terhubung melalui backend/server. Jangan menyimpan API key rahasia di dalam APK.</div><button class="btn secondary full" style="margin-top:11px" onclick="copyVideoPrompts()">SALIN SEMUA PROMPT ADEGAN</button><button class="btn ghost full" style="margin-top:8px" onclick="exportVideoPlan()">EKSPOR RENCANA VIDEO</button></div></section>
-<section id="world" class="page"><button class="back" onclick="showPage('home')">← BERANDA</button><div class="hero"><div class="eyebrow">✦ DESAIN SEMESTA / 03</div><h1>PEMBUAT <span>DUNIA</span></h1><p>Tentukan tempat, suasana, dan hukum yang berlaku di dunia ceritamu.</p></div><div class="panel"><div class="field"><label>NAMA DUNIA</label><input id="worldName" class="control" placeholder="Contoh: Aetheria"></div><div class="field"><label>TIPE DUNIA</label><select id="worldType" class="control"><option>Kerajaan fantasi</option><option>Kota modern misterius</option><option>Planet futuristik</option><option>Desa terpencil</option><option>Dunia pasca-apokaliptik</option><option>Dimensi mimpi</option></select></div><div class="field"><label>SUASANA</label><select id="worldMood" class="control"><option>Indah tetapi menyimpan rahasia</option><option>Gelap dan penuh teka-teki</option><option>Ramai dan penuh keajaiban</option><option>Sunyi dan menegangkan</option><option>Kacau dan absurd</option></select></div><div class="field"><label>ATURAN UNIK DUNIA</label><textarea id="worldRule" class="control" placeholder="Contoh: Waktu berhenti setiap kali bulan berwarna biru."></textarea></div><button class="btn full" onclick="createWorld()">BANGUN DUNIA</button></div><div id="worldResult"></div></section>
-<section id="library" class="page"><button class="back" onclick="showPage('home')">← BERANDA</button><div class="hero"><div class="eyebrow">✦ KOLEKSI KREATIFMU</div><h1>PERPUSTAKAAN <span>KREASIKU</span></h1><p>Semua cerita, karakter, dan dunia yang kamu buat.</p></div><div class="section">✦ CERITA TERSIMPAN</div><div id="storyLibrary"></div><div class="section">✦ KOLEKSI KARAKTER</div><div id="characterLibrary"></div><div class="section">✦ DUNIA KREASI</div><div id="worldLibrary"></div></section>
-<section id="reader" class="page"><button class="back" onclick="showPage('library')">← PERPUSTAKAAN</button><div id="readerContent"></div><div class="panel"><div class="panelhead"><b>LANJUTKAN CERITA</b><span class="tiny">PILIHANMU</span></div><p class="tiny">Pilih arah untuk membuat kelanjutan cerita.</p><button class="choice" onclick="continueStory(0)">01 / Hadapi misteri secara langsung.</button><button class="choice" onclick="continueStory(1)">02 / Cari petunjuk tersembunyi terlebih dahulu.</button><button class="choice" onclick="continueStory(2)">03 / Percayakan keputusan pada karakter lain.</button></div></section>
-</main><nav class="nav v7-nav"><div class="navin"><button class="active" data-page="home" onclick="showPage('home')"><i>⌂</i>Beranda</button><button data-page="generator" onclick="showPage('generator')"><i>▦</i>Fitur</button><button class="v7-nav-core" data-page="characters" onclick="showPage('characters')" aria-label="Character Creator"><i>S</i></button><button data-page="library" onclick="showPage('library')"><i>◷</i>Riwayat</button><button data-page="updates" onclick="showPage('updates')"><i>♙</i>Profil</button></div></nav><div id="toast" class="toast"></div>
+    </section>
+
+<!-- WORLD -->
+    <section class="view" id="v-world" aria-label="World Builder">
+      <div class="page-head"><span class="eyebrow">Studio · Dunia</span><h1>Bangun kota di bawah salju.</h1></div>
+      <form class="panel form" id="worldForm">
+        <label class="field"><span>Nama dunia</span><input class="input" id="wName" required maxlength="40" placeholder="Neo-Yule" /></label>
+        <div class="field"><span>Iklim</span><div class="chips" id="climateChips"></div></div>
+        <label class="field"><span>Tingkat teknologi <b id="techVal">70%</b></span><input type="range" id="wTech" min="0" max="100" value="70" /></label>
+        <label class="field"><span>Faksi (pisahkan dengan koma)</span><input class="input" id="wFaction" maxlength="120" placeholder="Ordo Salju, Sindikat Crimson, Guild Aurora" /></label>
+        <button class="btn btn-primary btn-block" type="submit"><i data-lucide="mountain-snow"></i>Bangun dunia</button>
+      </form>
+      <div class="panel output" id="worldOut" aria-live="polite">
+        <span class="eyebrow">Dokumen dunia</span>
+        <h3 id="worldTitle"></h3>
+        <div class="text" id="worldText"></div>
+        <div class="actions"><button class="btn btn-brass" id="saveWorld"><i data-lucide="bookmark"></i>Simpan dunia</button></div>
+      </div>
+    </section>
+
+    <!-- LIBRARY -->
+    <section class="view" id="v-library" aria-label="Library">
+      <div class="page-head"><span class="eyebrow">Arsip</span><h1>Library</h1></div>
+      <div class="tabs" role="tablist" id="libTabs">
+        <button role="tab" aria-selected="true" data-tab="stories">Cerita</button>
+        <button role="tab" aria-selected="false" data-tab="chars">Karakter</button>
+        <button role="tab" aria-selected="false" data-tab="worlds">Dunia</button>
+      </div>
+      <div class="list" id="libList"></div>
+    </section>
+
+    <!-- UPDATES -->
+    <section class="view" id="v-updates" aria-label="Pembaruan">
+      <div class="page-head"><span class="eyebrow">Catatan rilis</span><h1>Pembaruan</h1></div>
+      <div class="panel log">
+        <div class="log-item"><time>13 Des</time><div><b>Edisi Christmas Cyber<span class="badge">BARU</span></b><p>Sembilan karakter resmi, tema musim dingin, dan hitung mundur tahun baru.</p></div></div>
+        <div class="log-item"><time>09 Des</time><div><b>Video Studio 1080p</b><p>Render adegan lebih cepat dengan engine Nova-27.</p></div></div>
+        <div class="log-item"><time>28 Nov</time><div><b>World Builder</b><p>Atur iklim, teknologi, dan faksi untuk setiap dunia.</p></div></div>
+        <div class="log-item"><time>15 Nov</time><div><b>Library terpadu</b><p>Cerita, karakter, dan dunia tersimpan di satu tempat.</p></div></div>
+      </div>
+
+      <div class="page-head" style="margin-top:24px">
+        <span class="eyebrow">STORYVERSE AI · ANDROID</span>
+        <h2 style="font-size:21px">Pusat Pembaruan</h2>
+        <p>Periksa versi terbaru dan dapatkan tautan APK resmi.</p>
+      </div>
+      <div class="panel form" style="margin-top:12px">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+          <div>
+            <span class="eyebrow">VERSI TERPASANG</span>
+            <div id="currentVersion" style="font-size:23px;font-weight:700;margin-top:4px">1.3.0</div>
+          </div>
+          <span class="badge">BUILD 4</span>
+        </div>
+        <div style="border-top:1px solid var(--line);padding-top:14px">
+          <div class="eyebrow">STATUS PEMBARUAN</div>
+          <div id="updateChecked" style="font:11px var(--mono);color:var(--brass);margin-top:6px">BELUM DIPERIKSA</div>
+          <p id="updateStatus" role="status" aria-live="polite" style="font-size:13px;color:var(--muted);line-height:1.6;margin-top:8px">Masukkan URL manifest HTTPS untuk mengaktifkan pemeriksaan versi.</p>
+        </div>
+        <div id="updateDetails" style="display:none;border-top:1px solid var(--line);padding-top:14px">
+          <span class="eyebrow">VERSI PADA MANIFEST</span>
+          <div id="latestVersion" style="font-size:20px;font-weight:700;margin-top:5px">—</div>
+          <p id="updateNotes" style="font-size:13px;color:var(--muted);line-height:1.6;margin-top:8px"></p>
+          <button class="btn btn-primary btn-block" type="button" id="downloadLatestApk">Unduh APK Terbaru</button>
+          <button class="btn btn-ghost btn-block" type="button" id="shareLatestApk" style="margin-top:8px">Bagikan Tautan APK</button>
+        </div>
+        <button class="btn btn-brass btn-block" type="button" id="checkForUpdates">Periksa Pembaruan</button>
+      </div>
+      <div class="panel form" style="margin-top:12px">
+        <div>
+          <b style="font-size:14px">Konfigurasi Update</b>
+          <p style="font-size:12px;color:var(--muted);margin-top:5px;line-height:1.6">Atur alamat version.json yang di-host pada server HTTPS publik.</p>
+        </div>
+        <label class="field">
+          <span>URL UPDATE MANIFEST (JSON)</span>
+          <input class="input" id="manifestUrl" type="url" inputmode="url" autocomplete="url" placeholder="https://domain-kamu.com/storyverse/version.json">
+        </label>
+        <button class="btn btn-ghost btn-block" type="button" id="saveUpdateConfig">Simpan Konfigurasi</button>
+        <p style="font-size:11px;color:var(--muted);line-height:1.7">Manifest harus berisi versionCode, versionName, changelog, dan apkUrl. Tautan APK wajib HTTPS.</p>
+      </div>
+</section>
+
+    <!-- SETTINGS -->
+    <section class="view" id="v-settings" aria-label="Setelan">
+      <div class="page-head"><span class="eyebrow">Preferensi</span><h1>Setelan</h1></div>
+      <div class="panel set">
+        <div class="set-row"><div><b>Salju</b><span>Partikel salju di latar</span></div><button class="switch" role="switch" aria-checked="true" data-set="snow" aria-label="Salju"></button></div>
+        <div class="set-row"><div><b>Animasi</b><span>Transisi dan carousel otomatis</span></div><button class="switch" role="switch" aria-checked="true" data-set="motion" aria-label="Animasi"></button></div>
+        <div class="set-row"><div><b>Intro pembuka</b><span>Tampilkan layar pembuka</span></div><button class="switch" role="switch" aria-checked="true" data-set="intro" aria-label="Intro pembuka"></button></div>
+      </div>
+      <div class="panel set">
+        <div class="set-row"><div><b>Perayaan tahun baru</b><span>Pratinjau efek 1 Januari 2027</span></div><button class="btn btn-ghost" id="previewNY" style="height:36px;font-size:13px">Pratinjau</button></div>
+        <div class="set-row"><div><b>Hapus data</b><span>Kosongkan library di perangkat ini</span></div><button class="btn btn-ghost" id="resetData" style="height:36px;font-size:13px;color:#e07a8b">Hapus</button></div>
+      </div>
+      <p class="eyebrow" style="text-align:center">STORYVERSE AI v5.0.0 · Asia/Jakarta</p>
+    </section>
+  </main>
+</div>
+
+<nav class="nav" aria-label="Navigasi utama">
+  <button data-go="home" class="on"><i data-lucide="house"></i>Beranda</button>
+  <button data-go="characters"><i data-lucide="users-round"></i>Karakter</button>
+  <button data-go="story" class="create" aria-label="Buat cerita"><span class="box"><i data-lucide="plus"></i></span></button>
+  <button data-go="library"><i data-lucide="library"></i>Library</button>
+  <button data-go="settings"><i data-lucide="settings-2"></i>Setelan</button>
+</nav>
+
+<div class="scrim" id="scrim"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sName">
+  <div class="grab"></div>
+  <div class="sheet-img"><img id="sImg" src="./v6-art/crimson-empress-lg.jpg" alt="" /><button class="icon-btn sheet-close" id="sClose" aria-label="Tutup"><i data-lucide="x"></i></button></div>
+  <div class="sheet-body">
+    <div><span class="eyebrow" id="sNo"></span><h2 id="sName"></h2></div>
+    <p id="sBio" style="color:rgba(236,232,225,.8);font-size:14.5px;text-wrap:pretty"></p>
+    <div class="kv"><div><span>Peran</span><b id="sRole"></b></div><div><span>Elemen</span><b id="sEl"></b></div><div><span>Asal</span><b id="sFrom"></b></div></div>
+    <div class="meter" id="sStats"></div>
+    <div class="field"><span>Palet</span><div class="big-swatch" id="sPal"></div></div>
+    <div class="row"><button class="btn btn-primary" id="sStory"><i data-lucide="pen-line"></i>Gunakan di cerita</button><button class="btn btn-ghost" id="sVideo"><i data-lucide="clapperboard"></i>Video</button></div>
+  </div>
+</div>
+
+<div class="ny" id="ny" role="dialog" aria-label="Selamat Tahun Baru 2027">
+  <canvas id="fw" aria-hidden="true"></canvas>
+  <span class="eyebrow">00:00 WIB · 1 Januari</span>
+  <h2>Selamat<br/>Tahun Baru<br/>2027</h2>
+  <p>Terima kasih sudah menulis bersama STORYVERSE sepanjang tahun ini.</p>
+  <button class="btn btn-light" id="nyClose">Lanjutkan</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
 <script>
+(() => {
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const store = {
+  get(k, d) { try { const v = localStorage.getItem('sv27:' + k); return v ? JSON.parse(v) : d } catch { return d } },
+  set(k, v) { try { localStorage.setItem('sv27:' + k, JSON.stringify(v)) } catch {} }
+};
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const pick = a => a[Math.floor(Math.random() * a.length)];
 
-// STORYVERSE INTRO SCREEN V1
-function revealIntroStart(message) {
-  const button = document.getElementById('intro-start');
-  const status = document.getElementById('intro-status');
-  if (button) button.classList.add('visible');
-  if (status) status.textContent = message || 'PETUALANGAN SIAP DIMULAI';
+const CHARS = [
+  { id:'crimson-empress', no:'02', name:'Christmas Crimson Empress', short:'Crimson Empress', role:'Ratu', el:'Api Natal', from:'Istana Merah', cat:'royal', pal:['#9E1B32','#1B1114','#D7B26A'], stats:[78,84,96], bio:'Penguasa istana bersalju yang memerintah dengan pita merah dan senyum dingin. Setiap lonceng Natal di kotanya berbunyi atas izinnya.' },
+  { id:'frost-prince', no:'03', name:'Cyber Frost Prince', short:'Frost Prince', role:'Pangeran', el:'Es Digital', from:'Menara Kristal', cat:'knight', pal:['#C9D3DE','#121722','#3C6FA8'], stats:[82,91,80], bio:'Pewaris takhta es yang lebih suka membaca kode daripada mahkota. Sarung tangannya mampu membekukan sinyal di udara.' },
+  { id:'aurora-witch', no:'04', name:'Aurora Christmas Witch', short:'Aurora Witch', role:'Penyihir', el:'Cahaya Aurora', from:'Hutan Utara', cat:'mystic', pal:['#5B5FC7','#A61E3A','#E9E3F3'], stats:[70,95,83], bio:'Penyihir pengembara yang menyimpan cahaya utara di dalam bola salju. Ia muncul hanya pada malam terpanjang tahun ini.' },
+  { id:'celestial-guardian', no:'05', name:'Celestial Christmas Guardian', short:'Celestial Guardian', role:'Pelindung', el:'Cahaya Surgawi', from:'Gerbang Bintang', cat:'royal', pal:['#F1ECE6','#A4202F','#D9B061'], stats:[90,80,88], bio:'Penjaga gerbang langit bermahkota cahaya. Tangannya terulur bagi siapa saja yang tersesat di tengah badai salju.' },
+  { id:'crimson-blade', no:'06', name:'Crimson Blade Guardian', short:'Crimson Blade', role:'Ksatria', el:'Api', from:'Benteng Merah', cat:'knight', pal:['#B3202E','#16100F','#E8A03C'], stats:[96,72,84], bio:'Ksatria berjubah bulu dengan rantai emas yang menyala. Pedangnya ditempa dari bara pohon Natal pertama.' },
+  { id:'pink-nova', no:'07', name:'Pink Nova Christmas Idol', short:'Pink Nova', role:'Idola', el:'Bintang', from:'Panggung Nova', cat:'mystic', pal:['#E0789A','#9E1B32','#F4E9EC'], stats:[64,78,99], bio:'Idola paling bersinar di kota. Konser malam Natalnya selalu diakhiri hujan kembang api warna merah muda.' },
+  { id:'azure-dragon', no:'08', name:'Azure Dragon Frost', short:'Azure Dragon', role:'Penunggang Naga', el:'Es', from:'Puncak Biru', cat:'knight', pal:['#2E5D9F','#0F1626','#AFC9E6'], stats:[93,86,76], bio:'Penunggang naga es yang berpatroli di atas menara kota. Diam, setia, dan selalu datang tepat saat badai mencapai puncaknya.' },
+  { id:'amethyst-phoenix', no:'09', name:'Amethyst Phoenix Empress', short:'Amethyst Phoenix', role:'Ratu', el:'Api Phoenix', from:'Langit Ungu', cat:'royal', pal:['#7A3E9D','#E2803A','#1A1222'], stats:[88,89,92], bio:'Ratu yang bangkit setiap pergantian tahun bersama phoenix-nya. Api ungunya menghangatkan seluruh kota di malam paling dingin.' },
+  { id:'eternal-snow-queen', no:'10', name:'Eternal Snow Queen', short:'Snow Queen', role:'Ratu', el:'Salju Abadi', from:'Istana Biru', cat:'royal', pal:['#DDE3EE','#2B3F7A','#C9A25B'], stats:[85,93,90], bio:'Ratu salju abadi dengan mawar biru yang tak pernah layu. Musim dingin dimulai ketika ia membuka matanya.' }
+];
+const byId = id => CHARS.find(c => c.id === id);
+const img = (c, lg) => `./v6-art/${c.id}${lg ? '-lg' : ''}.jpg`;
+
+const settings = Object.assign({ snow: true, motion: true, intro: true }, store.get('settings', {}));
+const lib = Object.assign({ stories: [], chars: [], worlds: [] }, store.get('lib', {}));
+const saveLib = () => { store.set('lib', lib); renderStats() };
+
+/* Toast */
+let tt; const toast = m => { const t = $('#toast'); t.textContent = m; t.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('on'), 2200) };
+
+/* Navigation */
+const go = v => {
+  if (!$('#v-' + v)) return;
+  $$('.view').forEach(x => x.classList.toggle('active', x.id === 'v-' + v));
+  $$('.nav button').forEach(b => b.classList.toggle('on', b.dataset.go === v));
+  window.scrollTo({ top: 0, behavior: settings.motion ? 'smooth' : 'auto' });
+  if (v === 'library') renderLib();
+};
+document.addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) go(b.dataset.go) });
+
+/* Hero carousel */
+let hi = 0, timer;
+$('#slides').innerHTML = CHARS.map((c, i) => `<div class="slide${i ? '' : ' on'}"><img src="${img(c, true)}" alt="${esc(c.name)}" ${i ? 'loading="lazy"' : ''} /></div>`).join('');
+$('#bars').innerHTML = CHARS.map((c, i) => `<button role="tab" aria-label="${esc(c.short)}"><i></i></button>`).join('');
+const setHero = i => {
+  hi = (i + CHARS.length) % CHARS.length; const c = CHARS[hi];
+  $$('.slide').forEach((s, k) => s.classList.toggle('on', k === hi));
+  $$('#bars button').forEach((b, k) => { b.classList.toggle('done', k < hi); b.classList.remove('on'); b.setAttribute('aria-selected', k === hi) });
+  const cur = $$('#bars button')[hi]; void cur.offsetWidth; if (settings.motion) cur.classList.add('on'); else cur.classList.add('done');
+  $('#heroIdx').innerHTML = `${c.no} <span>/ 10</span>`;
+  $('#heroRole').textContent = `${c.role} · ${c.el}`;
+  $('#heroName').textContent = c.name;
+  $('#heroDesc').textContent = c.bio.split('. ')[0] + '.';
+  clearTimeout(timer); if (settings.motion) timer = setTimeout(() => setHero(hi + 1), 6000);
+};
+$$('#bars button').forEach((b, i) => b.addEventListener('click', () => setHero(i)));
+let sx = null;
+$('#hero').addEventListener('touchstart', e => sx = e.touches[0].clientX, { passive: true });
+$('#hero').addEventListener('touchend', e => { if (sx === null) return; const d = e.changedTouches[0].clientX - sx; if (Math.abs(d) > 40) setHero(hi + (d < 0 ? 1 : -1)); sx = null });
+$('#heroStory').onclick = () => { selectFace('storyFaces', CHARS[hi].id); go('story') };
+$('#heroProfile').onclick = () => openSheet(CHARS[hi].id);
+
+/* Strip + grid */
+$('#strip').innerHTML = CHARS.map(c => `<button class="mini" data-open="${c.id}"><div class="ph"><img src="${img(c)}" alt="" loading="lazy"/></div><div><b>${esc(c.short)}</b><span>No. ${c.no} · ${esc(c.role)}</span></div></button>`).join('');
+const FILTERS = [['all', 'Semua'], ['royal', 'Ratu & Bangsawan'], ['knight', 'Ksatria'], ['mystic', 'Mistik']];
+let filter = 'all';
+$('#charFilter').innerHTML = FILTERS.map(([k, l]) => `<button class="chip" data-f="${k}" aria-pressed="${k === 'all'}">${l}</button>`).join('');
+$('#charFilter').addEventListener('click', e => { const b = e.target.closest('[data-f]'); if (!b) return; filter = b.dataset.f; $$('#charFilter .chip').forEach(x => x.setAttribute('aria-pressed', x === b)); renderGrid() });
+const renderGrid = () => {
+  $('#charGrid').innerHTML = CHARS.filter(c => filter === 'all' || c.cat === filter).map(c => `
+    <button class="card" data-open="${c.id}">
+      <div class="ph"><img src="${img(c)}" alt="${esc(c.name)}" loading="lazy"/><span class="no">No. ${c.no}</span></div>
+      <div><b>${esc(c.name)}</b><div class="meta"><span>${esc(c.role)} · ${esc(c.el)}</span><span class="swatch">${c.pal.map(p => `<i style="background:${p}"></i>`).join('')}</span></div></div>
+    </button>`).join('');
+};
+renderGrid();
+document.addEventListener('click', e => { const b = e.target.closest('[data-open]'); if (b) openSheet(b.dataset.open) });
+
+/* Sheet */
+let sheetChar = null, lastFocus = null;
+const openSheet = id => {
+  const c = byId(id); if (!c) return; sheetChar = c; lastFocus = document.activeElement;
+  $('#sImg').src = img(c, true); $('#sImg').alt = c.name;
+  $('#sNo').textContent = `Karakter No. ${c.no} · Edisi Natal 2027`;
+  $('#sName').textContent = c.name; $('#sBio').textContent = c.bio;
+  $('#sRole').textContent = c.role; $('#sEl').textContent = c.el; $('#sFrom').textContent = c.from;
+  $('#sStats').innerHTML = ['Kekuatan', 'Kecerdasan', 'Karisma'].map((l, i) => `<div>${l}<i style="--v:${c.stats[i]}%"></i><em>${c.stats[i]}</em></div>`).join('');
+  $('#sPal').innerHTML = c.pal.map(p => `<div><i style="background:${p}"></i><code>${p}</code></div>`).join('');
+  $('#scrim').classList.add('on'); $('#sheet').classList.add('on'); $('#sheet').scrollTop = 0; $('#sClose').focus();
+};
+const closeSheet = () => { $('#scrim').classList.remove('on'); $('#sheet').classList.remove('on'); lastFocus && lastFocus.focus() };
+$('#sClose').onclick = closeSheet; $('#scrim').onclick = closeSheet;
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeSheet(); $('#ny').classList.remove('on') } });
+$('#sStory').onclick = () => { selectFace('storyFaces', sheetChar.id); closeSheet(); go('story') };
+$('#sVideo').onclick = () => { selectFace('vidFaces', sheetChar.id); setVideoChar(sheetChar.id); closeSheet(); go('video') };
+
+/* Face selectors */
+const faces = {};
+const buildFaces = (el, def, onPick) => {
+  faces[el] = def;
+  $('#' + el).innerHTML = CHARS.map(c => `<button type="button" data-id="${c.id}" aria-pressed="${c.id === def}" aria-label="${esc(c.name)}"><img src="${img(c)}" alt="" loading="lazy"/></button>`).join('');
+  $('#' + el).addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; selectFace(el, b.dataset.id); onPick && onPick(b.dataset.id) });
+};
+const selectFace = (el, id) => { faces[el] = id; $$('#' + el + ' button').forEach(b => b.setAttribute('aria-pressed', b.dataset.id === id)) };
+buildFaces('storyFaces', 'crimson-empress');
+buildFaces('charFaces', 'eternal-snow-queen');
+buildFaces('vidFaces', 'azure-dragon', id => setVideoChar(id));
+
+/* Chips */
+const chipGroup = (el, items, def) => {
+  let val = def; $('#' + el).innerHTML = items.map(i => `<button type="button" class="chip" aria-pressed="${i === def}">${i}</button>`).join('');
+  $('#' + el).addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; val = b.textContent; $$('#' + el + ' .chip').forEach(x => x.setAttribute('aria-pressed', x === b)) });
+  return () => val;
+};
+const genre = chipGroup('genreChips', ['Fantasi', 'Romansa', 'Misteri', 'Petualangan', 'Komedi'], 'Fantasi');
+const climate = chipGroup('climateChips', ['Salju abadi', 'Tundra', 'Kota hujan', 'Kepulauan es'], 'Salju abadi');
+
+/* Story */
+const LEN = ['Pendek', 'Sedang', 'Panjang'];
+$('#storyLen').oninput = e => $('#lenVal').textContent = LEN[e.target.value - 1];
+const OPEN = {
+  Fantasi: ['Salju turun tanpa suara di atas menara-menara kota ketika {n} membuka gerbang istana.', 'Lonceng tengah malam belum berbunyi, tetapi {n} sudah tahu ada yang salah dengan langit malam ini.'],
+  Romansa: ['{n} tidak pernah percaya pada keajaiban Natal, sampai seseorang meninggalkan setangkai mawar beku di jendelanya.', 'Di bawah lampu pasar musim dingin, {n} bertemu tatapan yang terasa seperti rumah.'],
+  Misteri: ['Bintang di puncak pohon Natal kota menghilang, dan satu-satunya saksi adalah {n}.', 'Pesan terenkripsi itu tiba pukul 23.47, tiga belas menit sebelum pergantian hari, ditujukan langsung kepada {n}.'],
+  Petualangan: ['Peta lama itu hanya menunjukkan satu jalan menuju utara, dan {n} memutuskan menempuhnya malam ini juga.', 'Dengan jubah bulu dan tekad bulat, {n} melompat dari menara tertinggi menembus badai salju.'],
+  Komedi: ['Rencana {n} sederhana: menyiapkan pesta Natal paling megah. Kenyataannya, oven istana meledak sebelum pukul tujuh.', 'Tidak ada yang memberi tahu {n} bahwa kostum Santa sewaan itu bisa berbicara.']
+};
+const MID = ['Ingatannya kembali pada janji lama yang belum ditepati: "{p}"', 'Semua petunjuk mengarah pada satu hal: {p}', 'Kota berbisik tentang kabar yang sama, {p}, dan kali ini {n} tidak bisa berpura-pura tidak mendengar.', 'Di balik jendela beku, bayangan lain bergerak. {n} menggenggam erat kekuatan {e} miliknya.', 'Udara berubah. Kristal salju berhenti di udara, seolah waktu sendiri menahan napas.', 'Ia sadar, malam ini bukan tentang menang atau kalah, melainkan tentang siapa yang ia pilih untuk dilindungi.'];
+const END = ['Ketika lonceng akhirnya berdentang dua belas kali, {n} tersenyum. Tahun baru dimulai, dan kisahnya baru saja dimulai.', 'Fajar pertama tahun 2027 menyentuh menara kota. {n} menatapnya lama, lalu melangkah pulang.', 'Salju kembali turun dengan tenang. Hanya {n} yang tahu betapa dekat dunia ini dengan kehilangan keajaibannya.'];
+const TITLES = ['Malam Terakhir di {f}', 'Lonceng untuk {s}', 'Salju di Atas {f}', '{s} dan Bintang yang Hilang', 'Sebelum Tengah Malam'];
+let lastStory = null;
+const writeStory = () => {
+  const c = byId(faces.storyFaces), p = $('#storyPrompt').value.trim(), g = genre(), L = +$('#storyLen').value;
+  const f = s => s.replaceAll('{n}', c.short).replaceAll('{s}', c.short).replaceAll('{f}', c.from).replaceAll('{e}', c.el.toLowerCase()).replaceAll('{p}', p.replace(/[.!?]+$/, '').toLowerCase());
+  const mids = [...MID].sort(() => Math.random() - .5).slice(0, L + 1);
+  const paras = [f(pick(OPEN[g])) + ' ' + f(mids[0])];
+  for (let i = 1; i < mids.length; i++) paras.push(f(mids[i]) + (i === 1 ? ` Malam itu, sebagai ${c.role.toLowerCase()} dari ${c.from}, ia harus memilih.` : ''));
+  paras.push(f(pick(END)));
+  return { title: f(pick(TITLES)), text: paras.join('\n\n'), char: c.id, genre: g, date: Date.now() };
+};
+let typing;
+const typeOut = (el, txt) => new Promise(res => {
+  clearInterval(typing); el.textContent = ''; el.classList.add('caret');
+  if (!settings.motion) { el.textContent = txt; el.classList.remove('caret'); return res() }
+  let i = 0; typing = setInterval(() => { i += 3; el.textContent = txt.slice(0, i); if (i >= txt.length) { clearInterval(typing); el.classList.remove('caret'); res() } }, 14);
+});
+const runStory = async () => {
+  const btn = $('#storyBtn'); btn.disabled = true; btn.lastChild.textContent = 'Menulis...';
+  lastStory = writeStory(); const c = byId(lastStory.char);
+  $('#storyOut').classList.add('show'); $('#storyMeta').textContent = `${lastStory.genre} · ${c.short}`;
+  $('#storyTitle').textContent = lastStory.title;
+  await new Promise(r => setTimeout(r, settings.motion ? 500 : 0));
+  await typeOut($('#storyText'), lastStory.text);
+  btn.disabled = false; btn.lastChild.textContent = 'Tulis cerita';
+};
+$('#storyForm').onsubmit = e => { e.preventDefault(); runStory(); setTimeout(() => $('#storyOut').scrollIntoView({ behavior: 'smooth', block: 'start' }), 80) };
+$('#regenStory').onclick = runStory;
+$('#saveStory').onclick = () => { if (!lastStory) return; lib.stories.unshift(lastStory); saveLib(); toast('Cerita tersimpan di Library') };
+$('#copyStory').onclick = async () => { if (!lastStory) return; try { await navigator.clipboard.writeText(lastStory.title + '\n\n' + lastStory.text); toast('Cerita disalin') } catch { toast('Tidak dapat menyalin di sini') } };
+
+/* Character create */
+$('#charForm').onsubmit = e => {
+  e.preventDefault();
+  lib.chars.unshift({ name: $('#cName').value.trim(), role: $('#cRole').value, el: $('#cEl').value, trait: $('#cTrait').value.trim(), ref: faces.charFaces, date: Date.now() });
+  saveLib(); e.target.reset(); toast('Karakter tersimpan di Library');
+};
+
+/* Video */
+const setVideoChar = id => { const c = byId(id); $('#vidImg').src = img(c, true); $('#vidName').textContent = c.short.toUpperCase() };
+let vt;
+$('#videoForm').onsubmit = e => {
+  e.preventDefault(); const dur = +$('#vDur').value, btn = $('#vidBtn'), sc = $('#screen');
+  btn.disabled = true; sc.classList.add('rendering'); $('#vidState').textContent = 'RENDER';
+  let p = 0; clearInterval(vt);
+  vt = setInterval(() => {
+    p = Math.min(100, p + 2.2 + Math.random() * 2); $('#vidProg').style.width = p + '%';
+    const s = Math.round(dur * p / 100); $('#vidTime').textContent = `00:${String(s).padStart(2, '0')}`;
+    if (p >= 100) { clearInterval(vt); $('#vidState').textContent = 'SELESAI'; btn.disabled = false; toast(`Video ${dur} detik siap`); setTimeout(() => sc.classList.remove('rendering'), 2500) }
+  }, 90);
+};
+
+/* World */
+$('#wTech').oninput = e => $('#techVal').textContent = e.target.value + '%';
+let lastWorld = null;
+$('#worldForm').onsubmit = e => {
+  e.preventDefault();
+  const n = $('#wName').value.trim(), cl = climate(), t = +$('#wTech').value;
+  const fac = ($('#wFaction').value || 'Ordo Salju, Sindikat Crimson').split(',').map(s => s.trim()).filter(Boolean).slice(0, 5);
+  const era = t > 75 ? 'era hologram, kereta magnet melintas di antara menara es' : t > 40 ? 'campuran sihir kuno dan mesin uap yang berembun' : 'dunia lentera dan rune, nyaris tanpa mesin';
+  const text = `Iklim: ${cl}. ${n} adalah ${era}.\n\nMalam Natal di sini berlangsung tiga hari penuh. Selama itu, gerbang kota dibuka dan semua faksi wajib meletakkan senjata.\n\nFaksi utama:\n${fac.map((f, i) => `— ${f}: ${['menguasai jalur dagang di utara', 'bergerak dari bayang-bayang pasar malam', 'menjaga arsip cahaya kuno', 'menyembah naga es di puncak gunung', 'mengendalikan jaringan lampu kota'][i]}.`).join('\n')}\n\nKonflik: ketika lonceng tahun baru berbunyi, gencatan senjata berakhir, dan siapa pun yang memegang Bintang Pertama akan menentukan arah tahun berikutnya.`;
+  lastWorld = { name: n, climate: cl, tech: t, text, date: Date.now() };
+  $('#worldTitle').textContent = n; $('#worldOut').classList.add('show');
+  typeOut($('#worldText'), text);
+  setTimeout(() => $('#worldOut').scrollIntoView({ behavior: 'smooth', block: 'start' }), 80);
+};
+$('#saveWorld').onclick = () => { if (!lastWorld) return; lib.worlds.unshift(lastWorld); saveLib(); toast('Dunia tersimpan di Library') };
+
+/* Library */
+let tab = 'stories';
+$('#libTabs').addEventListener('click', e => { const b = e.target.closest('[data-tab]'); if (!b) return; tab = b.dataset.tab; $$('#libTabs button').forEach(x => x.setAttribute('aria-selected', x === b)); renderLib() });
+const fmt = d => new Date(d).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', timeZone: 'Asia/Jakarta' });
+const renderLib = () => {
+  const items = lib[tab], el = $('#libList');
+  if (!items.length) { el.innerHTML = `<div class="panel empty"><i data-lucide="inbox"></i><span>Belum ada ${({ stories: 'cerita', chars: 'karakter', worlds: 'dunia' })[tab]} tersimpan.</span><button class="btn btn-ghost" data-go="${({ stories: 'story', chars: 'characters', worlds: 'world' })[tab]}" style="height:36px;font-size:13px;margin-top:6px">Mulai buat</button></div>`; lucide.createIcons(); return }
+  el.innerHTML = items.map((it, index) => {
+    const ref = it.char || it.ref; const th = ref ? `<img src="${img(byId(ref))}" alt=""/>` : '<i data-lucide="mountain-snow"></i>';
+    const sub = tab === 'stories' ? `${it.genre} · ${fmt(it.date)}` : tab === 'chars' ? `${it.role} · ${it.el} · ${fmt(it.date)}` : `${it.climate} · Teknologi ${it.tech}% · ${fmt(it.date)}`;
+    return `<div class="panel item" ${tab === 'stories' ? `data-story-index="${index}" role="button" tabindex="0"` : ''}><div class="thumb">${th}</div><div class="txt"><b>${esc(it.title || it.name)}</b><span>${esc(sub)}</span></div></div>`;
+  }).join('');
+  lucide.createIcons();
+};
+const renderStats = () => { $('#stStory').textContent = lib.stories.length; $('#stChar').textContent = lib.chars.length; $('#stWorld').textContent = lib.worlds.length };
+renderStats();
+
+/* Settings */
+const applySettings = () => {
+  $$('[data-set]').forEach(s => s.setAttribute('aria-checked', settings[s.dataset.set]));
+  document.body.classList.toggle('calm', !settings.motion);
+  $('#snow').style.display = settings.snow ? '' : 'none';
+};
+$$('[data-set]').forEach(s => s.addEventListener('click', () => { const k = s.dataset.set; settings[k] = !settings[k]; store.set('settings', settings); applySettings(); if (k === 'motion') setHero(hi) }));
+applySettings();
+$('#resetData').onclick = () => { lib.stories = []; lib.chars = []; lib.worlds = []; saveLib(); toast('Library dikosongkan') };
+
+/* Clock + countdown */
+const TARGET = Date.parse('2027-01-01T00:00:00+07:00');
+const tf = new Intl.DateTimeFormat('id-ID', { hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false, timeZone: 'Asia/Jakarta' });
+const df = new Intl.DateTimeFormat('id-ID', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' });
+const pad = n => String(n).padStart(2, '0');
+const tick = () => {
+  const now = new Date(), parts = Object.fromEntries(tf.formatToParts(now).map(p => [p.type, p.value]));
+  $('#clock').firstChild.nodeValue = `${parts.hour}:${parts.minute}`; $('#sec').textContent = parts.second;
+  $('#date').textContent = df.format(now);
+  let d = Math.max(0, TARGET - now.getTime());
+  const D = Math.floor(d / 864e5), H = Math.floor(d / 36e5) % 24, M = Math.floor(d / 6e4) % 60, S = Math.floor(d / 1e3) % 60;
+  $('#cdD').textContent = pad(D); $('#cdH').textContent = pad(H); $('#cdM').textContent = pad(M); $('#cdS').textContent = pad(S);
+  if (d === 0 && !store.get('nyShown', false)) { store.set('nyShown', true); celebrate() }
+  if (now.getSeconds() % 5 === 0) $('#lat').textContent = (36 + Math.floor(Math.random() * 14)) + ' ms';
+};
+tick(); setInterval(tick, 1000);
+
+/* Snow */
+const sc = $('#snow'), sx2 = sc.getContext('2d'); let flakes = [], W, Hh;
+const sizeSnow = () => { const r = devicePixelRatio || 1; W = innerWidth; Hh = innerHeight; sc.width = W * r; sc.height = Hh * r; sx2.setTransform(r, 0, 0, r, 0, 0) };
+sizeSnow(); addEventListener('resize', sizeSnow);
+flakes = Array.from({ length: 38 }, () => ({ x: Math.random() * W, y: Math.random() * Hh, r: .6 + Math.random() * 1.6, v: .25 + Math.random() * .6, w: Math.random() * 6.28, a: .15 + Math.random() * .35 }));
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const snow = () => {
+  if (settings.snow && settings.motion && !reduce) {
+    sx2.clearRect(0, 0, W, Hh);
+    for (const f of flakes) { f.y += f.v; f.w += .01; f.x += Math.sin(f.w) * .3; if (f.y > Hh + 4) { f.y = -4; f.x = Math.random() * W }
+      sx2.globalAlpha = f.a; sx2.fillStyle = '#ECE8E1'; sx2.beginPath(); sx2.arc(f.x, f.y, f.r, 0, 6.28); sx2.fill() }
+  } else sx2.clearRect(0, 0, W, Hh);
+  requestAnimationFrame(snow);
+};
+snow();
+
+/* Fireworks */
+const fw = $('#fw'), fx = fw.getContext('2d'); let parts = [], fwOn = false;
+const COLORS = ['#ECE8E1', '#C9A25B', '#B3263E'];
+const burst = () => { const x = fw.width * (.2 + Math.random() * .6), y = fw.height * (.15 + Math.random() * .35), c = pick(COLORS);
+  for (let i = 0; i < 60; i++) { const a = Math.random() * 6.28, s = 1 + Math.random() * 3.5; parts.push({ x, y, vx: Math.cos(a) * s, vy: Math.sin(a) * s, l: 1, c }) } };
+const fwLoop = () => { if (!fwOn) return; fx.fillStyle = 'rgba(8,9,12,.22)'; fx.fillRect(0, 0, fw.width, fw.height);
+  if (Math.random() < .05) burst();
+  parts = parts.filter(p => p.l > 0); for (const p of parts) { p.x += p.vx; p.y += p.vy; p.vy += .04; p.vx *= .985; p.l -= .012; fx.globalAlpha = Math.max(0, p.l); fx.fillStyle = p.c; fx.fillRect(p.x, p.y, 2, 2) }
+  fx.globalAlpha = 1; requestAnimationFrame(fwLoop) };
+const celebrate = () => { fw.width = innerWidth; fw.height = innerHeight; $('#ny').classList.add('on'); if (!reduce && settings.motion) { fwOn = true; burst(); burst(); fwLoop() } $('#nyClose').focus() };
+$('#nyClose').onclick = () => { $('#ny').classList.remove('on'); fwOn = false; parts = [] };
+$('#previewNY').onclick = celebrate;
+$('#btnPrime').onclick = () => toast('Promo Prime Natal diklaim');
+
+
+/* STORYVERSE V8 ADAPTER ACTIVE */
+
+/* Intro V8 + navigasi V6 */
+const introScreen = $('#intro-screen');
+const introVideo = $('#intro-video');
+const introStart = $('#intro-start');
+const introStatus = $('#intro-status');
+
+const enterStoryverse = () => {
+  if (introVideo) {
+    introVideo.pause();
+    introVideo.currentTime = 0;
+  }
+  if (introScreen) {
+    introScreen.style.opacity = '0';
+    introScreen.style.transition = 'opacity .5s ease';
+    setTimeout(() => { introScreen.style.display = 'none'; }, 520);
+  }
+  go('home');
+  setHero(0);
+};
+
+window.enterStoryverse = enterStoryverse;
+
+if (introScreen && introVideo && introStart) {
+  if (!settings.intro) {
+    introScreen.style.display = 'none';
+    setHero(0);
+  } else {
+    introVideo.addEventListener('ended', () => {
+      introStatus.textContent = 'INTRO SELESAI';
+      introStart.classList.add('visible');
+    });
+    introVideo.addEventListener('error', () => {
+      introStatus.textContent = 'VIDEO TIDAK DAPAT DIMUAT';
+      introStart.classList.add('visible');
+    });
+    introVideo.addEventListener('playing', () => {
+      introStatus.textContent = 'STORYVERSE AI';
+    });
+    introVideo.play().catch(() => {
+      introStatus.textContent = 'TEKAN MULAI UNTUK MASUK';
+      introStart.classList.add('visible');
+    });
+    introStart.addEventListener('click', enterStoryverse);
+  }
+} else {
+  setHero(0);
 }
-function enterStoryverse() {
-  const intro = document.getElementById('intro-screen');
-  const video = document.getElementById('intro-video');
-  if (video) video.pause();
-  if (intro) intro.remove();
-  showPage('home');
-}
-(function setupStoryverseIntro() {
-  const video = document.getElementById('intro-video');
-  if (!video) return;
-  video.addEventListener('ended', () => {
-    revealIntroStart('PETUALANGAN SIAP DIMULAI');
+
+/* AI Character Studio V8 - memakai Library V6 */
+let svCharacterStyle = '2d';
+let svLastCharacterPrompt = '';
+let svLastVideoPrompts = [];
+let svActiveStoryIndex = -1;
+
+const svStylePrompts = {
+  '2d': 'original 2D flat cartoon character, clear bold silhouette, expressive face, clean shapes, cohesive color palette',
+  '3d': 'premium high detail 3D character render, detailed materials, cinematic lighting, dimensional form, polished 3D animation look',
+  realistic: 'photorealistic original character portrait, natural proportions, realistic skin and fabric texture, lifelike cinematic lighting',
+  anime: 'original anime character illustration, expressive eyes, clean line art, dynamic hair, detailed outfit, vibrant controlled colors'
+};
+
+const svStyleLabels = {
+  '2d': '2D DATAR',
+  '3d': '3D HD',
+  realistic: 'REALISTIS',
+  anime: 'ANIME'
+};
+
+const svMakeCharacterPrompt = c =>
+  `${svStylePrompts[c.style]}. Character name: ${c.name}. Character role: ${c.role}. Visual concept: ${c.prompt}. Color palette: ${c.palette}. Full-body character design, centered composition, consistent recognizable face and outfit, professional character reference art, no lettering, no watermark.`;
+
+const svRefreshCharacterStyles = () => {
+  $$('[data-sv-style]').forEach(b => {
+    const active = b.dataset.svStyle === svCharacterStyle;
+    b.classList.toggle('active', active);
+    b.setAttribute('aria-pressed', String(active));
   });
-  video.addEventListener('error', () => {
-    revealIntroStart('VIDEO TIDAK DAPAT DIPUTAR • KETUK UNTUK MASUK');
-  });
-  video.addEventListener('playing', () => {
-    const status = document.getElementById('intro-status');
-    if (status) status.textContent = 'INTRO SEDANG DIPUTAR';
-  });
-  video.play().catch(() => {
-    revealIntroStart('KETUK UNTUK MASUK');
-  });
-})();
+};
 
-const DBKEY='storyverse-local-v1';let db={stories:[],characters:[],worlds:[]};try{db={...db,...JSON.parse(localStorage.getItem(DBKEY)||'{}')}}catch(e){}
-let selectedGenre='Fantasi',activeStory=null;
-function persist(){localStorage.setItem(DBKEY,JSON.stringify(db));updateStats()}
-function toast(t){const x=document.getElementById('toast');x.textContent=t;x.style.display='block';setTimeout(()=>x.style.display='none',1900);if(window.Android)Android.showToast(t)}
-function showPage(id){document.querySelectorAll('.page').forEach(x=>x.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('.nav button').forEach(x=>x.classList.toggle('active',x.dataset.page===id));if(id==='library')renderLibrary();if(id==='characters')renderCharacterDeck();if(id==='video')refreshVideoOptions();updateStats();window.scrollTo(0,0)}
-document.querySelectorAll('#genres .chip').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('#genres .chip').forEach(x=>x.classList.remove('active'));b.classList.add('active');selectedGenre=b.dataset.v}));
-function safe(v){return String(v||'').trim()}
-function pick(a,s){return a[s%a.length]}
-function generateStory(){
- let title=safe(document.getElementById('storyTitle').value)||'Kisah Tanpa Nama',name=safe(document.getElementById('heroName').value)||'Arka',prem=safe(document.getElementById('premise').value)||'Sebuah kejadian aneh mengubah kehidupan tokoh utama.',tone=document.getElementById('tone').value,len=document.getElementById('length').value,g=selectedGenre;
- const openers={
- 'Fantasi':`${name} tidak pernah percaya bahwa dunia menyimpan keajaiban. Namun, semua keyakinan itu berubah ketika ${prem.toLowerCase()}`,
- 'Horor misteri':`Malam itu terasa terlalu sunyi. ${name} sedang mencoba memahami satu hal: ${prem.toLowerCase()}`,
- 'Petualangan':`Tidak ada peta yang benar-benar bisa menunjukkan akhir perjalanan. Bagi ${name}, semuanya bermula ketika ${prem.toLowerCase()}`,
- 'Sci-fi':`Di masa ketika teknologi menjadi bagian dari setiap napas manusia, ${name} menemukan anomali yang tak seharusnya ada: ${prem.toLowerCase()}`,
- 'Komedi absurd':`Hari itu seharusnya berjalan normal. Sayangnya, semesta punya selera humor yang buruk. ${name} mendapati bahwa ${prem.toLowerCase()}`,
- 'Drama':`Ada keputusan yang terlihat sederhana, tetapi mengubah segalanya. Bagi ${name}, titik awal itu adalah saat ${prem.toLowerCase()}`
- };
- let paragraphs=[pick(['Langit di atas kota berubah warna, sementara suara-suara jauh terdengar seperti pesan yang sengaja disembunyikan.','Angin membawa aroma hujan dan sesuatu yang sulit dijelaskan. Jalanan yang biasanya ramai kini terasa seperti panggung yang menunggu pemeran utamanya.','Di kejauhan, cahaya kecil berkedip tiga kali. Tidak ada orang lain yang tampak menyadarinya.'],title.length),
- `Dengan ${tone.toLowerCase()}, ${name} memutuskan untuk tidak mengabaikan kejadian tersebut. Setiap petunjuk terasa saling terhubung, meski jawabannya justru memunculkan pertanyaan baru.`,
- `Di tempat itu, ${name} menemukan sebuah tanda yang tidak tercatat dalam buku mana pun. Tanda tersebut seolah mengenali kehadirannya. Untuk pertama kalinya, ${name} merasa bahwa perjalanan ini bukan kebetulan.`,
- `Sebuah suara pelan memecah keheningan. “Kalau kamu sudah sampai di sini, berarti ceritanya telah memilihmu.” ${name} menoleh, tetapi hanya menemukan jejak yang perlahan menghilang.`,
- `Kini ada dua hal yang jelas: jalan pulang masih terbuka, dan rahasia di depan sana belum selesai menunggu. ${name} menarik napas, lalu melangkah menuju bab berikutnya.`];
- if(len==='short')paragraphs=paragraphs.slice(0,2);if(len==='long')paragraphs=paragraphs.concat(['Malam semakin larut. Potongan-potongan kejadian mulai membentuk gambaran yang lebih besar. Namun, setiap jawaban memiliki harga yang harus dibayar.',`Saat fajar tiba, dunia terlihat sama seperti sebelumnya. Hanya ${name} yang tahu bahwa sesuatu telah berubah selamanya.`]);
- let body=openers[g]+ '\n\n'+paragraphs.join('\n\n');
- let s={id:Date.now(),title,genre:g,hero:name,premise:tone+' • '+prem,body,episodes:[],created:new Date().toLocaleDateString('id-ID')};
- db.stories.unshift(s);persist();activeStory=s;showReader(s);toast('Cerita berhasil dibuat!');
-}
-function showReader(s){activeStory=s;document.getElementById('readerContent').innerHTML=`<div class="storycard"><div class="meta">${esc(s.genre.toUpperCase())} • ${esc(s.created)}</div><div class="storytitle">${esc(s.title)}</div><div class="tiny">TOKOH UTAMA: ${esc(s.hero)}</div><hr style="border:0;border-top:1px solid #34374b;margin:14px 0"><div class="storytext">${esc(s.body)}</div>${s.episodes.map((e,i)=>`<hr style="border:0;border-top:1px solid #34374b;margin:16px 0"><div class="meta">EPISODE ${i+2}</div><div class="storytext">${esc(e)}</div>`).join('')}</div><div class="row"><button class="btn secondary" onclick="copyStory()">SALIN TEKS</button><button class="btn ghost" onclick="shareStory()">BAGIKAN</button></div>`;showPage('reader')}
-function continueStory(n){if(!activeStory)return;let start=activeStory.hero,branches=[`${start} memilih menghadapi misteri itu secara langsung. Keputusan tersebut membuka jalan yang lebih berbahaya, tetapi juga memperlihatkan sesuatu yang selama ini tersembunyi.`,`Alih-alih terburu-buru, ${start} mengumpulkan petunjuk. Satu detail kecil ternyata mengubah seluruh pemahaman tentang kejadian sebelumnya.`,`Seorang sekutu mengambil keputusan yang tidak diduga. Pilihan itu mengubah hubungan mereka dan membawa kisah menuju arah baru.`];let extra=branches[n]+'\n\nLangkah berikutnya tidak lagi terasa seperti kebetulan. Ada konsekuensi dari setiap pilihan, dan hanya perjalanan yang akan menunjukkan jawabannya.';activeStory.episodes.push(extra);persist();showReader(activeStory);toast('Episode baru ditambahkan')}
-let characterStyle='2d',lastCharacterPrompt='',selectedCharacterId=null,lastVideoPrompts=[];
-const styleLabels={'2d':'2D DATAR','3d':'3D HD',realistic:'REALISTIS','anime':'ANIME'};
-const stylePrompts={'2d':'original 2D flat cartoon character, clear bold silhouette, expressive face, clean shapes, cohesive color palette','3d':'premium high detail 3D character render, detailed materials and fabric, cinematic lighting, dimensional form, polished 3D animation look',realistic:'photorealistic original character portrait, natural proportions, realistic skin and fabric texture, lifelike lighting, cinematic photography','anime':'original anime character illustration, expressive anime eyes, clean line art, dynamic hair, detailed outfit, vibrant controlled colors'};
-function setCharacterStyle(style){characterStyle=style;document.querySelectorAll('[data-style]').forEach(x=>x.classList.toggle('active',x.dataset.style===style))}
-function makeCharacterPrompt(c){return `${stylePrompts[c.style]}. Character name: ${c.name}. Character role: ${c.role}. Visual concept: ${c.prompt}. Color palette: ${c.palette}. Full-body character design, centered composition, consistent recognizable face and outfit, professional character reference art, no lettering, no watermark.`}
-const CHARACTER_API = 'https://storyverse-ai.kiyyid182.workers.dev/api/character/generate';
-async function createCharacter(){
- let prompt=safe(document.getElementById('charPromptInput').value),name=safe(document.getElementById('charName').value);
- if(!prompt){toast('Masukkan prompt karakter terlebih dahulu');return}
- if(!name)name='Karakter '+(db.characters.length+1);
- const button=document.querySelector('#characters .panel .btn.full');
- const originalLabel=button?button.textContent:'✦ BUAT KARTU KARAKTER';
- if(button){button.disabled=true;button.textContent='⏳ SEDANG MEMBUAT GAMBAR AI…'}
- const c={id:Date.now(),name,role:document.getElementById('charRole').value,palette:document.getElementById('charPalette').value,style:characterStyle,prompt,trait:'Dibuat dari prompt',look:prompt,power:'Sesuai konsep prompt',back:'Dibuat di Character Studio',imageData:''};
- lastCharacterPrompt=makeCharacterPrompt(c);
- document.getElementById('characterPrompt').textContent=lastCharacterPrompt;
- try{
-   const response=await fetch(CHARACTER_API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({prompt:lastCharacterPrompt,style:characterStyle})});
-   const result=await response.json();
-   if(!response.ok||!result.success||!result.dataURI)throw new Error(result.error||'AI tidak mengembalikan gambar.');
-   c.imageData=result.dataURI;
-   db.characters.unshift(c);selectedCharacterId=c.id;persist();renderCharacterDeck();
-   document.getElementById('selectedCharacterInfo').innerHTML=`<b>TERPILIH: ${esc(c.name)}</b><br>Gaya: ${esc(styleLabels[c.style]||c.style)}<br>Gambar dibuat menggunakan Cloudflare Workers AI.`;
-   refreshVideoOptions();toast('Gambar AI berhasil dibuat dan kartu disimpan!');
- }catch(error){
-   console.error(error);
-   toast('Gagal membuat gambar: '+(error.message||'Periksa koneksi dan kuota AI'));
- }finally{if(button){button.disabled=false;button.textContent=originalLabel}}
-}
-function renameCharacter(id,value){let c=db.characters.find(x=>x.id===id);if(!c)return;c.name=value.trim()||'Karakter';persist();renderCharacterDeck()}
-function selectCharacter(id){selectedCharacterId=id;let c=db.characters.find(x=>x.id===id);if(!c)return;lastCharacterPrompt=makeCharacterPrompt(c);document.getElementById('characterPrompt').textContent=lastCharacterPrompt;document.getElementById('selectedCharacterInfo').innerHTML=`<b>TERPILIH: ${esc(c.name)}</b><br>Gaya: ${esc(styleLabels[c.style]||c.style)}<br>Kartu ini siap digunakan dalam adegan video.`;renderCharacterDeck();refreshVideoOptions();toast('Karakter dipilih')}
-function renderCharacterDeck(){let el=document.getElementById('characterDeck');if(!el)return;if(!db.characters.length){el.innerHTML='<div class="empty">Belum ada kartu. Buat karakter dari prompt terlebih dahulu.</div>';return}el.innerHTML=db.characters.map(c=>`<div class="charcard ${selectedCharacterId===c.id?'selected':''}"><span class="ribbon">${esc(styleLabels[c.style]||c.style)}</span><div class="art">${c.imageData?`<img src="${c.imageData}" alt="${esc(c.name)}">`:`<span class="sil">${c.style==='anime'?'🌸':c.style==='realistic'?'🧑':c.style==='3d'?'🧙':'🧩'}</span>`}</div><input class="cardedit" aria-label="Nama kartu" value="${esc(c.name)}" onchange="renameCharacter(${c.id},this.value)"><div class="cardtype">${esc(c.role)} • KARTU STORYVERSE</div><button class="pick" onclick="selectCharacter(${c.id})">${selectedCharacterId===c.id?'✓ DIPILIH':'PILIH KARTU'}</button></div>`).join('')}
-function copyCharacterPrompt(){if(!lastCharacterPrompt){toast('Pilih atau buat karakter terlebih dahulu');return}if(window.Android)Android.copyText(lastCharacterPrompt);else if(navigator.clipboard)navigator.clipboard.writeText(lastCharacterPrompt).then(()=>toast('Prompt disalin'));else toast('Salin tidak tersedia')}
-function refreshVideoOptions(){let ss=document.getElementById('videoStory'),cs=document.getElementById('videoCharacter');if(!ss||!cs)return;ss.innerHTML=db.stories.length?db.stories.map(s=>`<option value="${s.id}">${esc(s.title)}</option>`).join(''):'<option value="">Belum ada cerita</option>';cs.innerHTML='<option value="">Tanpa karakter khusus</option>'+db.characters.map(c=>`<option value="${c.id}" ${c.id===selectedCharacterId?'selected':''}>${esc(c.name)} (${esc(styleLabels[c.style]||c.style)})</option>`).join('')}
-function splitStoryToScenes(story,count){let chunks=(story.body||'').split(/(?<=[.!?])\s+/).filter(Boolean);let extra=(story.episodes||[]).join(' ').split(/(?<=[.!?])\s+/).filter(Boolean);chunks=chunks.concat(extra);if(!chunks.length)chunks=[story.premise||story.title];let scenes=[];for(let i=0;i<count;i++){let start=Math.floor(i*chunks.length/count),end=Math.max(start+1,Math.floor((i+1)*chunks.length/count));scenes.push(chunks.slice(start,end).join(' ')||chunks[i%chunks.length])}return scenes}
-function buildVideoStoryboard(){refreshVideoOptions();let id=Number(document.getElementById('videoStory').value),s=db.stories.find(x=>x.id===id);if(!s){toast('Buat cerita dahulu di Story Generator');return}let char=db.characters.find(x=>x.id===Number(document.getElementById('videoCharacter').value)),count=Number(document.getElementById('sceneCount').value),duration=Number(document.getElementById('sceneDuration').value),ratio=document.getElementById('videoRatio').value;let parts=splitStoryToScenes(s,count);lastVideoPrompts=parts.map((part,i)=>`Scene ${i+1}, duration ${duration} seconds, aspect ratio ${ratio}. Story: ${s.title}. Visual action: ${part}. ${char?'Main character: '+char.name+'. Character appearance must match this design: '+char.prompt+'. Style: '+stylePrompts[char.style]+'.':'Use consistent original character design throughout.'} Cinematic composition, coherent movement, stable character identity, suitable camera motion, clear scene continuity, no subtitles, no watermark.`);let el=document.getElementById('videoStoryboard');el.innerHTML=`<div class="storycard"><div class="meta">PAPAN ADEGAN OTOMATIS • ${count} SCENES</div><div class="storytitle">${esc(s.title)}</div><p class="tiny">Estimasi durasi: ${count*duration} detik • ${ratio} • ${char?esc(char.name):'Karakter belum dipilih'}</p></div>`+lastVideoPrompts.map((p,i)=>`<div class="video-scene"><b>ADEGAN ${i+1} • ${duration} DETIK</b><p>${esc(parts[i])}</p><textarea class="control" id="vp${i}">${esc(p)}</textarea></div>`).join('')+'<div class="frame-note">Papan adegan berhasil disusun. Pembuatan MP4 memerlukan layanan AI video yang terhubung ke backend.</div>';toast('Storyboard video berhasil dibuat')}
-function copyVideoPrompts(){if(!lastVideoPrompts.length){toast('Susun storyboard terlebih dahulu');return}let all=lastVideoPrompts.map((_,i)=>document.getElementById('vp'+i)?.value||lastVideoPrompts[i]).join('\n\n');if(window.Android)Android.copyText(all);else if(navigator.clipboard)navigator.clipboard.writeText(all).then(()=>toast('Semua prompt disalin'))}
-function exportVideoPlan(){if(!lastVideoPrompts.length){toast('Susun storyboard terlebih dahulu');return}let all=lastVideoPrompts.map((_,i)=>`SCENE ${i+1}\n${document.getElementById('vp'+i)?.value||lastVideoPrompts[i]}`).join('\n\n');if(window.Android)Android.shareText(all);else if(navigator.share)navigator.share({title:'Storyverse Video Plan',text:all});else if(navigator.clipboard)navigator.clipboard.writeText(all).then(()=>toast('Video plan disalin'))}
-function createWorld(){let name=safe(document.getElementById('worldName').value);if(!name){toast('Isi nama dunia dahulu');return}let w={id:Date.now(),name,type:document.getElementById('worldType').value,mood:document.getElementById('worldMood').value,rule:safe(document.getElementById('worldRule').value)||'Aturan dunia masih belum ditentukan.'};db.worlds.unshift(w);persist();document.getElementById('worldResult').innerHTML=`<div class="storycard"><div class="meta">DUNIA BERHASIL DIBUAT</div><div class="storytitle">${esc(w.name)}</div><p class="storytext">Tipe: ${esc(w.type)}\nSuasana: ${esc(w.mood)}\nAturan: ${esc(w.rule)}</p></div>`;toast('Dunia berhasil dibuat')}
-function renderLibrary(){renderList('storyLibrary',db.stories,'story');renderList('characterLibrary',db.characters,'character');renderList('worldLibrary',db.worlds,'world')}
-function renderList(id,items,type){let el=document.getElementById(id);if(!items.length){el.innerHTML='<div class="empty">Belum ada koleksi di sini.</div>';return}el.innerHTML=items.map(x=>{let title=x.title||x.name,sub=type==='story'?x.genre:type==='character'?x.role:x.type,desc=type==='story'?x.premise:type==='character'?x.trait:x.mood;return `<div class="listitem"><b>${esc(title)}</b><p>${esc(sub)} • ${esc(desc)}</p><div class="row"><button class="btn secondary" onclick="openItem('${type}',${x.id})">BUKA</button><button class="btn ghost" onclick="deleteItem('${type}',${x.id})">HAPUS</button></div></div>`}).join('')}
-function openItem(t,id){if(t==='story'){let s=db.stories.find(x=>x.id===id);if(s)showReader(s)}else{let a=t==='character'?db.characters:db.worlds,x=a.find(v=>v.id===id);if(!x)return;let text=t==='character'?`${x.name}\n${x.role}\n${x.trait}\nKemampuan: ${x.power}\nLatar belakang: ${x.back}`:`${x.name}\n${x.type}\n${x.mood}\nAturan: ${x.rule}`;document.getElementById(t==='character'?'characterResult':'worldResult').innerHTML=`<div class="storycard"><div class="storytext">${esc(text)}</div></div>`;showPage(t==='character'?'characters':'world')}}
-function deleteItem(t,id){if(!confirm('Hapus item ini dari koleksi?'))return;let k=t==='story'?'stories':t==='character'?'characters':'worlds';db[k]=db[k].filter(x=>x.id!==id);persist();renderLibrary();toast('Item dihapus')}
-function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function storyText(){return activeStory?activeStory.title+'\n\n'+activeStory.body+activeStory.episodes.map((e,i)=>'\n\nEPISODE '+(i+2)+'\n'+e).join(''):''}
-function copyStory(){let t=storyText();if(window.Android)Android.copyText(t);else if(navigator.clipboard)navigator.clipboard.writeText(t);else toast('Fitur salin tidak tersedia')}
-function shareStory(){let t=storyText();if(window.Android)Android.shareText(t);else if(navigator.share)navigator.share({title:activeStory.title,text:t}).catch(()=>{});else copyStory()}
-function updateStats(){document.getElementById('storyCount').textContent=db.stories.length;document.getElementById('charCount').textContent=db.characters.length;document.getElementById('worldCount').textContent=db.worlds.length;let n=db.stories.length+db.characters.length+db.worlds.length;document.getElementById('progressBar').style.width=Math.min(100,n*8)+'%'}
+$('#svCharStyles').addEventListener('click', e => {
+  const b = e.target.closest('[data-sv-style]');
+  if (!b) return;
+  svCharacterStyle = b.dataset.svStyle;
+  svRefreshCharacterStyles();
+});
 
-const UPDATE_CONFIG_KEY='storyverse-update-config-v1';
-let updateManifest=null;
-function loadUpdateConfig(){try{const cfg=JSON.parse(localStorage.getItem(UPDATE_CONFIG_KEY)||'{}');const input=document.getElementById('manifestUrl');if(input)input.value=cfg.manifestUrl||''}catch(e){}}
-function saveUpdateConfig(){const url=safe(document.getElementById('manifestUrl').value);if(!/^https:\/\/.+/i.test(url)){toast('Gunakan URL HTTPS yang valid');return}localStorage.setItem(UPDATE_CONFIG_KEY,JSON.stringify({manifestUrl:url}));toast('URL update disimpan');checkForUpdates()}
-function getManifestUrl(){try{return JSON.parse(localStorage.getItem(UPDATE_CONFIG_KEY)||'{}').manifestUrl||''}catch(e){return ''}}
-function checkForUpdates(){
- const url=getManifestUrl(),status=document.getElementById('updateStatus'),checked=document.getElementById('updateChecked'),details=document.getElementById('updateDetails');
- if(!url){status.textContent='URL manifest belum diatur. Masukkan URL version.json pada Pengaturan Update.';details.style.display='none';return}
- status.textContent='Menghubungi server update…';checked.textContent='MEMERIKSA';
- fetch(url,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(data=>{
-  if(!data||!Number.isFinite(Number(data.versionCode))||!/^https:\/\/.+/i.test(data.apkUrl||''))throw new Error('Format manifest tidak valid');
-  updateManifest=data;const latest=Number(data.versionCode),current=4;
-  document.getElementById('latestVersion').textContent=data.versionName||('Build '+latest);
-  document.getElementById('updateNotes').textContent=Array.isArray(data.changelog)?data.changelog.join(' • '):(data.changelog||'Tidak ada catatan pembaruan.');
-  document.getElementById('currentVersion').textContent='1.3.0';
-  if(latest>current){status.textContent='Versi baru tersedia. Unduh APK terbaru melalui tombol di bawah.';details.style.display='block';checked.textContent='UPDATE TERSEDIA'}
-  else{status.textContent='Aplikasi sudah menggunakan versi terbaru.';details.style.display='block';checked.textContent='TERBARU'}
- }).catch(err=>{status.textContent='Gagal memeriksa update: '+err.message+'. Periksa URL manifest dan koneksi internet.';details.style.display='none';checked.textContent='GAGAL'});
-}
-function downloadLatestApk(){if(!updateManifest?.apkUrl){toast('Tautan APK belum tersedia');return}if(window.Android)Android.openUrl(updateManifest.apkUrl);else window.open(updateManifest.apkUrl,'_blank')}
-function shareLatestApk(){if(!updateManifest?.apkUrl){toast('Periksa update terlebih dahulu');return}const link=updateManifest.apkUrl;if(window.Android)Android.shareText('Download STORYVERSE AI versi '+(updateManifest.versionName||'terbaru')+': '+link);else if(navigator.share)navigator.share({title:'STORYVERSE AI APK Terbaru',text:'Download APK terbaru:',url:link}).catch(()=>{});else if(navigator.clipboard)navigator.clipboard.writeText(link).then(()=>toast('Tautan APK disalin'))}
+svRefreshCharacterStyles();
 
+const svRenderCharacterDeck = () => {
+  const el = $('#svCharacterDeck');
+  const chars = lib.chars.filter(c => c.aiCreated);
+  if (!chars.length) {
+    el.innerHTML = '<div class="panel empty">Belum ada karakter AI. Buat karakter pertamamu.</div>';
+    return;
+  }
+  el.innerHTML = chars.map(c => `
+    <div class="panel item">
+      <div class="thumb"><i data-lucide="user-round"></i></div>
+      <div class="txt">
+        <b>${esc(c.name)}</b>
+        <span>${esc(c.role)} · ${esc(c.styleLabel || 'AI Character')}</span>
+      </div>
+    </div>`).join('');
+  if (window.lucide) lucide.createIcons();
+};
 
-function initSVClock(){
-  const ids=['svClock','svSeconds','svDate','svDays','svHours','svMinutes','svSecs'];
-  if(ids.some(id=>!document.getElementById(id))) return;
+svRenderCharacterDeck();
 
-  const get=id=>document.getElementById(id);
-  const target=Date.parse('2027-01-01T00:00:00+07:00');
-  const timeFormat=new Intl.DateTimeFormat('id-ID',{
-    timeZone:'Asia/Jakarta',hour:'2-digit',minute:'2-digit',
-    second:'2-digit',hour12:false
-  });
-  const dateFormat=new Intl.DateTimeFormat('id-ID',{
-    timeZone:'Asia/Jakarta',weekday:'long',day:'numeric',
-    month:'long',year:'numeric'
-  });
-  const pad=n=>String(n).padStart(2,'0');
+const svCreateCharacter = async () => {
+  const name = $('#svCharName').value.trim() || 'Karakter AI';
+  const role = $('#svCharRole').value.trim() || 'Karakter';
+  const prompt = $('#svCharPrompt').value.trim();
+  const palette = $('#svCharPalette').value.trim() || 'Warna sinematik';
 
-  function tick(){
-    const now=new Date();
-    const parts=Object.fromEntries(
-      timeFormat.formatToParts(now).map(p=>[p.type,p.value])
-    );
-
-    get('svClock').textContent=parts.hour+':'+parts.minute;
-    get('svSeconds').textContent=parts.second;
-    get('svDate').textContent=dateFormat.format(now);
-
-    let diff=Math.max(0,target-now.getTime());
-    const values=[
-      Math.floor(diff/86400000),
-      Math.floor(diff/3600000)%24,
-      Math.floor(diff/60000)%60,
-      Math.floor(diff/1000)%60
-    ];
-    ['svDays','svHours','svMinutes','svSecs'].forEach(
-      (id,i)=>get(id).textContent=pad(values[i])
-    );
+  if (!prompt) {
+    toast('Isi konsep visual karakter terlebih dahulu.');
+    return;
   }
 
-  tick();
-  if(window.svClockTimer) clearInterval(window.svClockTimer);
-  window.svClockTimer=setInterval(tick,1000);
-}
+  const btn = $('#svCreateCharacter');
+  const resultBox = $('#svCharacterResult');
+  btn.disabled = true;
+  btn.textContent = 'Membuat gambar AI...';
+  resultBox.textContent = 'Menghubungi Cloudflare Workers AI...';
 
-loadUpdateConfig();renderCharacterDeck();refreshVideoOptions();updateStats();initSVClock();
-</script><script src="christmas-cyber.js"></script>
-</body></html>
+  const character = {
+    id: 'svchar-' + Date.now() + '-' + Math.random().toString(36).slice(2, 9),
+    name, role, prompt, palette,
+    style: svCharacterStyle,
+    styleLabel: svStyleLabels[svCharacterStyle],
+    trait: prompt,
+    el: 'AI',
+    ref: '',
+    date: Date.now(),
+    aiCreated: true
+  };
+
+  svLastCharacterPrompt = svMakeCharacterPrompt(character);
+
+  try {
+    const response = await fetch(
+      'https://storyverse-ai.kiyyid182.workers.dev/api/character/generate',
+      {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          prompt: svLastCharacterPrompt,
+          style: svCharacterStyle
+        })
+      }
+    );
+
+    const data = await response.json();
+    if (!response.ok || !data.success || !data.dataURI) {
+      throw new Error(data.error || 'Gambar AI tidak berhasil dibuat.');
+    }
+
+    lib.chars.unshift(character);
+    saveLib();
+    svRefreshVideoOptions();
+
+    resultBox.innerHTML = `
+      <div class="panel">
+        <p><b>${esc(name)}</b> · ${esc(svStyleLabels[svCharacterStyle])}</p>
+        <img src="${data.dataURI}" alt="${esc(name)}"
+          style="width:100%;height:auto;max-height:480px;object-fit:contain;border-radius:14px">
+        <p class="muted">Metadata karakter disimpan di Library. Gambar ini merupakan pratinjau sesi.</p>
+      </div>`;
+
+    svRenderCharacterDeck();
+    toast('Karakter AI berhasil dibuat dan metadata disimpan.');
+  } catch (error) {
+    console.error(error);
+    resultBox.textContent = 'Gagal membuat karakter: ' + error.message;
+    toast('Pembuatan karakter AI gagal.');
+  } finally {
+    btn.disabled = false;
+    btn.textContent = 'Buat karakter AI';
+  }
+};
+
+$('#svCreateCharacter').addEventListener('click', svCreateCharacter);
+
+/* Reader V8 yang kompatibel dengan format cerita V6 */
+const svOpenReader = index => {
+  const story = lib.stories[index];
+  if (!story) {
+    toast('Cerita tidak ditemukan di Library.');
+    return;
+  }
+
+  svActiveStoryIndex = index;
+  $('#svReaderTitle').textContent = story.title || 'Ruang Cerita';
+  $('#svReaderMeta').textContent =
+    `${story.genre || 'Cerita'} · ${fmt(story.date)}`;
+
+  $('#readerContent').innerHTML = `
+    <div class="text" style="white-space:pre-wrap">${esc(story.text || '')}</div>`;
+
+  go('reader');
+};
+
+const svOpenLibraryStory = item => {
+  if (!item || tab !== 'stories') return;
+  const index = Number(item.dataset.storyIndex);
+  if (!Number.isInteger(index) || index < 0) return;
+  svOpenReader(index);
+};
+
+$('#libList').addEventListener('click', e => {
+  svOpenLibraryStory(e.target.closest('[data-story-index]'));
+});
+
+$('#libList').addEventListener('keydown', e => {
+  if (e.key !== 'Enter' && e.key !== ' ') return;
+  const item = e.target.closest('[data-story-index]');
+  if (!item) return;
+  e.preventDefault();
+  svOpenLibraryStory(item);
+});
+
+$('#storyOut .actions').insertAdjacentHTML(
+  'beforeend',
+  '<button class="btn btn-ghost" type="button" id="svOpenLatestStory">Baca cerita</button>'
+);
+
+$('#svOpenLatestStory').addEventListener('click', () => {
+  if (!lastStory) {
+    toast('Buat cerita terlebih dahulu.');
+    return;
+  }
+  let index = lib.stories.indexOf(lastStory);
+  if (index < 0) {
+    lib.stories.unshift(lastStory);
+    saveLib();
+    index = 0;
+  }
+  svOpenReader(index);
+});
+
+$('#svContinueStory').addEventListener('click', () => {
+  const story = lib.stories[svActiveStoryIndex];
+  if (!story) {
+    toast('Pilih cerita dari Library terlebih dahulu.');
+    return;
+  }
+
+  const continuation =
+    `\n\nEpisode lanjutan\n${story.title} memasuki babak baru. ` +
+    `Tokoh utama menghadapi konsekuensi dari keputusan sebelumnya. ` +
+    `Petunjuk baru muncul dan membuka kemungkinan perjalanan berikutnya.`;
+
+  story.text = (story.text || '') + continuation;
+  story.date = Date.now();
+  saveLib();
+  svOpenReader(svActiveStoryIndex);
+  toast('Episode lanjutan ditambahkan.');
+});
+
+/* Video Storyboard V8 - sumber data Library V6 */
+const svRefreshVideoOptions = () => {
+  let migrated = false;
+  lib.chars.forEach(c => {
+    if (!c.id) {
+      c.id = 'svchar-' + Date.now() + '-' + Math.random().toString(36).slice(2, 9);
+      migrated = true;
+    }
+  });
+  if (migrated) saveLib();
+
+  const storySelect = $('#svVideoStory');
+  const charSelect = $('#svVideoCharacter');
+  const previousStory = storySelect.value;
+  const previousCharacter = charSelect.value;
+
+  storySelect.innerHTML =
+    '<option value="">Pilih cerita tersimpan</option>' +
+    lib.stories.map((s, i) =>
+      `<option value="${i}">${esc(s.title || 'Cerita ' + (i + 1))}</option>`
+    ).join('');
+
+  charSelect.innerHTML =
+    '<option value="">Pilih karakter</option>' +
+    CHARS.map(c =>
+      `<option value="official:${esc(c.id)}">${esc(c.short)}</option>`
+    ).join('') +
+    lib.chars.map(c =>
+      `<option value="custom-id:${esc(c.id)}">${esc(c.name)}</option>`
+    ).join('');
+
+  if ([...storySelect.options].some(o => o.value === previousStory)) {
+    storySelect.value = previousStory;
+  }
+
+  if ([...charSelect.options].some(o => o.value === previousCharacter)) {
+    charSelect.value = previousCharacter;
+  }
+};
+
+const svSplitScenes = (story, count) => {
+  const chunks = (story.text || '')
+    .split(/(?<=[.!?])\s+|\n+/)
+    .map(x => x.trim())
+    .filter(Boolean);
+
+  const source = chunks.length ? chunks : [story.title || 'Adegan cerita'];
+  const scenes = [];
+
+  for (let i = 0; i < count; i++) {
+    const start = Math.floor(i * source.length / count);
+    const end = Math.max(start + 1, Math.floor((i + 1) * source.length / count));
+    scenes.push(source.slice(start, end).join(' '));
+  }
+  return scenes;
+};
+
+const svBuildStoryboard = () => {
+  svRefreshVideoOptions();
+
+  const selectedStory = $('#svVideoStory').value;
+
+  if (selectedStory === '') {
+    toast('Pilih cerita terlebih dahulu.');
+    return;
+  }
+
+  const storyIndex = Number(selectedStory);
+  const story = lib.stories[storyIndex];
+
+  if (!Number.isInteger(storyIndex) || !story) {
+    toast('Cerita tidak ditemukan. Periksa Library.');
+    return;
+  }
+
+  const count = Number($('#svSceneCount').value);
+  const duration = Number($('#svSceneDuration').value);
+  const ratio = $('#svVideoRatio').value;
+  const selected = $('#svVideoCharacter').value;
+
+  let character = null;
+  if (selected.startsWith('official:')) {
+    character = byId(selected.slice(9));
+  } else if (selected.startsWith('custom-id:')) {
+    const characterId = selected.slice(10);
+    character = lib.chars.find(c => c.id === characterId) || null;
+  }
+
+  const scenes = svSplitScenes(story, count);
+  svLastVideoPrompts = scenes.map((part, i) => {
+    const characterText = character
+      ? `Main character: ${character.name}. Role: ${character.role}. Visual concept: ${character.prompt || character.trait || character.bio || ''}.`
+      : 'Use a consistent original character design throughout.';
+
+    return `Scene ${i + 1}, duration ${duration} seconds, aspect ratio ${ratio}. Story: ${story.title}. Visual action: ${part}. ${characterText} Cinematic composition, coherent movement, stable character identity, clear scene continuity, no subtitles, no watermark.`;
+  });
+
+  $('#svVideoStoryboard').innerHTML =
+    `<div class="panel">
+      <b>${esc(story.title)}</b>
+      <p class="muted">${count} adegan · ${count * duration} detik · ${ratio}</p>
+    </div>` +
+    svLastVideoPrompts.map((prompt, i) =>
+      `<div class="panel">
+        <b>ADEGAN ${i + 1} · ${duration} DETIK</b>
+        <p>${esc(scenes[i])}</p>
+        <textarea class="textarea" id="sv-vp-${i}">${esc(prompt)}</textarea>
+      </div>`
+    ).join('');
+
+  toast('Storyboard berhasil disusun.');
+};
+
+$('#svBuildStoryboard').addEventListener('click', svBuildStoryboard);
+
+$('#svCopyVideoPrompts').addEventListener('click', async () => {
+  if (!svLastVideoPrompts.length) {
+    toast('Susun storyboard terlebih dahulu.');
+    return;
+  }
+  const all = svLastVideoPrompts.map((_, i) =>
+    $(`#sv-vp-${i}`)?.value || svLastVideoPrompts[i]
+  ).join('\n\n');
+
+  try {
+    if (window.Android?.copyText) Android.copyText(all);
+    else await navigator.clipboard.writeText(all);
+    toast('Prompt storyboard disalin.');
+  } catch {
+    toast('Tidak dapat menyalin prompt.');
+  }
+});
+
+$('#svExportVideoPlan').addEventListener('click', () => {
+  if (!svLastVideoPrompts.length) {
+    toast('Susun storyboard terlebih dahulu.');
+    return;
+  }
+  const all = svLastVideoPrompts.map((_, i) =>
+    `SCENE ${i + 1}\n${$(`#sv-vp-${i}`)?.value || svLastVideoPrompts[i]}`
+  ).join('\n\n');
+
+  if (window.Android?.shareText) Android.shareText(all);
+  else {
+    const blob = new Blob([all], { type: 'text/plain;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'STORYVERSE-VIDEO-STORYBOARD.txt';
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+});
+
+svRefreshVideoOptions();
+
+
+/* V8 Update Checker adapted for V6 */
+const UPDATE_CONFIG_KEY = 'storyverse-update-config-v1';
+const UPDATE_CURRENT_CODE = 4;
+const UPDATE_CURRENT_NAME = '1.3.0';
+let updateManifest = null;
+let updateRequest = false;
+
+const updateEl = id => document.getElementById(id);
+
+const updateHttpsUrl = value => {
+  try {
+    const u = new URL(String(value || '').trim());
+    if (u.protocol !== 'https:' || !u.hostname || u.username || u.password) return null;
+    return u.href;
+  } catch {
+    return null;
+  }
+};
+
+const updateStatus = (message, label) => {
+  updateEl('updateStatus').textContent = message;
+  updateEl('updateChecked').textContent = label;
+};
+
+const loadUpdateConfig = () => {
+  try {
+    const config = JSON.parse(localStorage.getItem(UPDATE_CONFIG_KEY) || '{}');
+    if (typeof config.manifestUrl === 'string') {
+      updateEl('manifestUrl').value = config.manifestUrl;
+    }
+  } catch {
+    updateStatus('Konfigurasi update tidak dapat dibaca.', 'KONFIGURASI ERROR');
+  }
+};
+
+const saveUpdateConfig = () => {
+  const input = updateEl('manifestUrl');
+  const url = updateHttpsUrl(input.value);
+
+  if (!url) {
+    toast('Masukkan URL manifest HTTPS yang valid.');
+    return;
+  }
+
+  try {
+    localStorage.setItem(UPDATE_CONFIG_KEY, JSON.stringify({ manifestUrl: url }));
+    input.value = url;
+    updateManifest = null;
+    updateEl('updateDetails').style.display = 'none';
+    toast('Konfigurasi update disimpan.');
+    checkForUpdates();
+  } catch {
+    toast('Konfigurasi gagal disimpan.');
+  }
+};
+
+const getManifestUrl = () => {
+  try {
+    const config = JSON.parse(localStorage.getItem(UPDATE_CONFIG_KEY) || '{}');
+    return updateHttpsUrl(config.manifestUrl);
+  } catch {
+    return null;
+  }
+};
+
+const checkForUpdates = async () => {
+  if (updateRequest) return;
+
+  const button = updateEl('checkForUpdates');
+  const details = updateEl('updateDetails');
+  const url = getManifestUrl();
+
+  updateManifest = null;
+  details.style.display = 'none';
+
+  if (!url) {
+    updateStatus('URL manifest belum diatur atau tidak valid. Masukkan URL HTTPS pada konfigurasi update.', 'BELUM DIATUR');
+    return;
+  }
+
+  updateRequest = true;
+  button.disabled = true;
+  updateStatus('Sedang memeriksa versi terbaru...', 'MEMERIKSA');
+
+  try {
+    const response = await fetch(url, { cache: 'no-store' });
+    if (!response.ok) throw new Error('Server merespons HTTP ' + response.status);
+
+    const data = await response.json();
+    const latest = Number(data?.versionCode);
+    const apkUrl = updateHttpsUrl(data?.apkUrl);
+
+    if (!Number.isSafeInteger(latest) || latest < 1 || !apkUrl) {
+      throw new Error('Format manifest tidak valid.');
+    }
+    if (typeof data.versionName !== 'string' || !data.versionName.trim()) {
+      throw new Error('versionName tidak tersedia.');
+    }
+
+    updateManifest = {
+      versionCode: latest,
+      versionName: data.versionName.trim().slice(0, 60),
+      apkUrl
+    };
+
+    updateEl('latestVersion').textContent = updateManifest.versionName;
+
+    let notes = 'Tidak ada catatan pembaruan.';
+    if (Array.isArray(data.changelog)) {
+      notes = data.changelog
+        .filter(item => typeof item === 'string')
+        .slice(0, 20)
+        .map(item => item.slice(0, 300))
+        .join(' • ') || notes;
+    } else if (typeof data.changelog === 'string') {
+      notes = data.changelog.slice(0, 3000);
+    }
+
+    updateEl('updateNotes').textContent = notes;
+    details.style.display = 'block';
+
+    if (latest > UPDATE_CURRENT_CODE) {
+      updateStatus('Versi baru tersedia. Gunakan tombol unduh untuk membuka tautan APK.', 'UPDATE TERSEDIA');
+    } else if (latest === UPDATE_CURRENT_CODE) {
+      updateStatus('Aplikasi sudah menggunakan versi terbaru.', 'VERSI TERBARU');
+    } else {
+      updateStatus('Manifest menunjukkan versi lebih lama daripada aplikasi terpasang.', 'VERSI MANIFEST LAMA');
+    }
+  } catch (error) {
+    updateManifest = null;
+    details.style.display = 'none';
+    updateStatus('Pemeriksaan gagal: ' + String(error.message || 'Kesalahan tidak diketahui'), 'GAGAL');
+  } finally {
+    updateRequest = false;
+    button.disabled = false;
+  }
+};
+
+const downloadLatestApk = () => {
+  if (!updateManifest?.apkUrl) {
+    toast('Periksa pembaruan terlebih dahulu.');
+    return;
+  }
+  if (window.Android?.openUrl) {
+    Android.openUrl(updateManifest.apkUrl);
+  } else {
+    window.open(updateManifest.apkUrl, '_blank', 'noopener');
+  }
+};
+
+const shareLatestApk = () => {
+  if (!updateManifest?.apkUrl) {
+    toast('Tautan APK belum tersedia.');
+    return;
+  }
+
+  const message = 'STORYVERSE AI ' + updateManifest.versionName + ': ' + updateManifest.apkUrl;
+
+  if (window.Android?.shareText) {
+    Android.shareText(message);
+  } else if (navigator.share) {
+    navigator.share({ title: 'STORYVERSE AI APK', text: message }).catch(() => {});
+  } else if (navigator.clipboard?.writeText) {
+    navigator.clipboard.writeText(message)
+      .then(() => toast('Tautan APK disalin.'))
+      .catch(() => toast('Tidak dapat menyalin tautan.'));
+  } else {
+    toast('Fitur berbagi tidak tersedia.');
+  }
+};
+
+updateEl('checkForUpdates').addEventListener('click', checkForUpdates);
+updateEl('saveUpdateConfig').addEventListener('click', saveUpdateConfig);
+updateEl('downloadLatestApk').addEventListener('click', downloadLatestApk);
+updateEl('shareLatestApk').addEventListener('click', shareLatestApk);
+updateEl('currentVersion').textContent = UPDATE_CURRENT_NAME;
+loadUpdateConfig();
+
+
+if (window.lucide) lucide.createIcons();
+})();
+</script>
+</body>
+</html>
