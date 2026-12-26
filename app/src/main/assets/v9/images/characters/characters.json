@@ -1,0 +1,8 @@
+[
+  {"id":"astral-knight","name":"Astral Knight","file":"astral-knight.jpg","theme":"celestial","description":"Ksatria astral dengan cahaya emas dan zirah putih."},
+  {"id":"verdant-elf-mage","name":"Verdant Elf Mage","file":"verdant-elf-mage.jpg","theme":"nature","description":"Penyihir elf dengan sihir alam dan dedaunan hijau."},
+  {"id":"azure-dragon-knight","name":"Azure Dragon Knight","file":"azure-dragon-knight.jpg","theme":"ice-dragon","description":"Ksatria gelap dengan aura naga biru."},
+  {"id":"arcane-scholar","name":"Arcane Scholar","file":"arcane-scholar.jpg","theme":"arcane","description":"Cendekia sihir dengan kristal ungu."},
+  {"id":"crimson-noble","name":"Crimson Noble","file":"crimson-noble.jpg","theme":"crimson","description":"Pejuang bangsawan berjubah merah dan emas."},
+  {"id":"frost-queen","name":"Frost Queen","file":"frost-queen.jpg","theme":"frost","description":"Ratu es dengan gaun kristal dan sihir salju."}
+]

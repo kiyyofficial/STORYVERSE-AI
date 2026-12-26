@@ -1,0 +1,1 @@
+import{T as e}from"./index-Bdv-u2Y4.js";var t=e;export{t as component};

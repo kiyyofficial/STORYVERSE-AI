@@ -1,0 +1,1 @@
+import{T as e}from"./index-ncSacREB.js";var t=e;export{t as component};

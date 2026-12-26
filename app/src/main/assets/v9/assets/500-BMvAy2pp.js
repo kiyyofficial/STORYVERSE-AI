@@ -1,0 +1,1 @@
+import{t as e}from"./general-error-C1V72LY2.js";var t=e;export{t as component};

@@ -10,15 +10,44 @@ import android.net.Uri
 import android.webkit.JavascriptInterface
 import android.webkit.WebChromeClient
 import android.webkit.WebView
-import android.webkit.WebViewClient
+import android.webkit.WebResourceRequest
+import android.webkit.WebResourceResponse
+import androidx.webkit.WebViewAssetLoader
+import androidx.webkit.WebViewClientCompat
 import android.widget.Toast
 import android.graphics.Color
 import android.view.View
 
 class MainActivity : Activity() {
+    private var pendingAuthCode: String? = null
+
+    private fun extractAuthCode(intent: Intent?): String? {
+        val uri = intent?.data ?: return null
+        if (uri.scheme != "storyverse" ||
+            uri.host != "auth" ||
+            uri.path != "/callback"
+        ) return null
+
+        return uri.getQueryParameter("code")
+            ?.takeIf { it.isNotBlank() }
+    }
+
+    internal fun consumePendingAuthCode(): String? {
+        val code = pendingAuthCode
+        pendingAuthCode = null
+        return code
+    }
+
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        setIntent(intent)
+        pendingAuthCode = extractAuthCode(intent)
+    }
+
     @Suppress("SetJavaScriptEnabled")
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        pendingAuthCode = extractAuthCode(intent)
         window.statusBarColor = Color.rgb(9, 10, 17)
         window.navigationBarColor = Color.rgb(9, 10, 17)
         window.decorView.systemUiVisibility = View.SYSTEM_UI_FLAG_LAYOUT_STABLE
@@ -32,14 +61,49 @@ class MainActivity : Activity() {
         web.settings.loadsImagesAutomatically = true
         web.settings.javaScriptCanOpenWindowsAutomatically = false
         web.settings.setSupportMultipleWindows(false)
-        web.webViewClient = WebViewClient()
+        val assetLoader = WebViewAssetLoader.Builder()
+            .addPathHandler(
+                "/assets/",
+                WebViewAssetLoader.AssetsPathHandler(this)
+            )
+            .build()
+
+        web.webViewClient = object : WebViewClientCompat() {
+            override fun shouldInterceptRequest(
+                view: WebView,
+                request: WebResourceRequest
+            ): WebResourceResponse? {
+                return assetLoader.shouldInterceptRequest(request.url)
+            }
+
+            override fun shouldInterceptRequest(
+                view: WebView,
+                url: String
+            ): WebResourceResponse? {
+                return assetLoader.shouldInterceptRequest(Uri.parse(url))
+            }
+        }
         web.webChromeClient = WebChromeClient()
         web.addJavascriptInterface(AndroidBridge(this), "Android")
         setContentView(web)
-        web.loadUrl("file:///android_asset/index.html")
+        // Tetap gunakan UI lama sampai preview V9 lolos pengujian.
+        val useV9Preview = true
+
+        if (useV9Preview) {
+            web.loadUrl("https://appassets.androidplatform.net/assets/v9/index.html")
+        } else {
+            web.loadUrl("file:///android_asset/index.html")
+        }
     }
 
     class AndroidBridge(private val activity: Activity) {
+        @JavascriptInterface
+        fun consumeAuthCode(): String {
+            return (activity as? MainActivity)
+                ?.consumePendingAuthCode()
+                .orEmpty()
+        }
+
         @JavascriptInterface
         fun copyText(value: String) {
             val clipboard = activity.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
